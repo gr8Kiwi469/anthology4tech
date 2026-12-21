@@ -1,0 +1,54 @@
+<div class="toc-mobile">
+
+  {{ range $section, $pagesBySection := .Site.RegularPages.GroupByParam "Section" }}
+
+    <h2 class="toc-section">{{ $section }}</h2>
+
+    {{ range $topic, $pagesByTopic := $pagesBySection.Pages.GroupByParam "Topic" }}
+
+      <h3 class="toc-topic">{{ $topic }}</h3>
+
+      {{ range $pagesByTopic.Pages }}
+        <div class="toc-item">
+
+          <button class="toc-toggle">▶</button>
+
+          <a class="toc-title" href="{{ .Params.articleUrl }}">
+            {{ .Params.Headline }}
+          </a>
+
+          <span class="toc-presenter">{{ .Params.PresenterName }}</span>
+
+          <span class="toc-tags">
+            {{ range $i, $t := .Params.Tags }}
+              {{ $t }}{{ if lt $i (sub (len .Params.Tags) 1) }}, {{ end }}
+            {{ end }}
+          </span>
+
+          <div class="toc-summary" style="display:none;">
+            {{ .Summary }}
+          </div>
+
+        </div>
+      {{ end }}
+
+    {{ end }}
+
+  {{ end }}
+
+</div>
+
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+  document.querySelectorAll(".toc-item").forEach(function(item) {
+    const btn = item.querySelector(".toc-toggle");
+    const summary = item.querySelector(".toc-summary");
+
+    btn.addEventListener("click", function() {
+      const visible = summary.style.display !== "none";
+      summary.style.display = visible ? "none" : "block";
+      btn.textContent = visible ? "▶" : "▼";
+    });
+  });
+});
+</script>

@@ -10,7 +10,36 @@
 
   {{ $bodyLayout := "flex flex-col h-screen m-auto leading-7 max-w-7xl px-6 sm:px-14 md:px-24 lg:px-32" }}
   {{ $bodyColor := "text-lg bg-neutral text-neutral-900 dark:bg-neutral-800 dark:text-neutral" }}
-  <body class="{{ $bodyLayout }} {{ $bodyColor }} {{ if site.Params.enableStyledScrollbar | default true }}bf-scrollbar{{ end }}">
+
+  {{ $sectionColors := dict
+    "devops" "#0078D4"
+    "security" "#D13438"
+    "infrastructure" "#5D5A58"
+    "ai" "#886CE4"
+    "tools" "#0099BC"
+    "leadership" "#C239B3"
+  }}
+  {{ $sectionColor := index $sectionColors .Section | default "#A855F7" }}
+
+  {{ $pageBg := dict
+    "devops"        "bg-[rgba(0,120,212,0.06)]"
+    "security"      "bg-[rgba(209,52,56,0.06)]"
+    "infrastructure" "bg-[rgba(93,90,88,0.06)]"
+    "ai"            "bg-[rgba(136,108,228,0.06)]"
+    "tools"         "bg-[rgba(0,153,188,0.06)]"
+    "leadership"    "bg-[rgba(194,57,179,0.06)]"
+  }}
+  {{ $pageBgClass := index $pageBg .Section | default "bg-slate-900" }}
+  <body class="{{ $bodyLayout }} {{ $bodyColor }} {{ $pageBgClass }} {{ if site.Params.enableStyledScrollbar | default true }}bf-scrollbar{{ end }}">
+
+    <div class="absolute inset-0 pointer-events-none opacity-[0.10]"
+         style="background: linear-gradient(180deg, {{ $sectionColor }}11, transparent);">
+    </div>
+
+    <div class="absolute inset-0 pointer-events-none opacity-[0.12]">
+      {{ partial "mesh.html" (dict "type" .Section) }}
+    </div>
+
     <div id="the-top" class="absolute flex self-center">
       <a
         class="px-3 py-1 text-sm -translate-y-8 rounded-b-lg bg-primary-200 focus:translate-y-0 dark:bg-neutral-600"
@@ -19,7 +48,6 @@
         {{ i18n "nav.skip_to_main" }}
       </a>
     </div>
-
     <header>
       {{ $header := print "header/" site.Params.header.layout ".html" }}
       {{ if templates.Exists ( printf "partials/%s" $header ) }}
@@ -62,5 +90,255 @@
         </div>
       {{ end }}
     {{ end }}
+	
+    <div id="search-modal"
+         class="fixed inset-0 z-[60] hidden bg-black/40 backdrop-blur-sm flex items-start justify-center pt-24">
+      <div class="w-full max-w-xl bg-slate-900 border border-white/10 rounded-xl shadow-2xl overflow-hidden">
+        <div class="flex items-center justify-between px-4 py-3 border-b border-white/10">
+          <span class="text-xs font-semibold text-white/70">Command Palette</span>
+          <span class="text-[11px] text-white/50">Press Esc to close</span>
+        </div>
+
+        <div class="px-4 py-3 border-b border-white/10">
+          <input id="search-input"
+                 type="text"
+                 class="w-full bg-slate-800 text-sm text-white px-3 py-2 rounded outline-none border border-slate-700 focus:border-purple-400"
+                 placeholder="Search sections, topics, presenters, articles…"/>
+        </div>
+
+        <div id="search-results"
+             class="max-h-72 overflow-y-auto text-sm text-white/80">
+          <!-- Filled by JS -->
+        </div>
+      </div>
+    </div>
+	
+	<script>
+      // --- CONFIG: localStorage keys ---
+      const PINNED_KEY = 'a4t_pinned';
+      const RECENT_KEY = 'a4t_recent';
+
+      // --- UTIL: get current article context from Hugo ---
+      const currentArticle = {
+        title: '{{ .Title | js }}',
+        url: '{{ .RelPermalink | relURL | js }}',
+        section: '{{ .Section | js }}',
+        topic: '{{ with .Params.topic }}{{ . | js }}{{ end }}',
+        presenter: '{{ with .Params.presenter }}{{ . | js }}{{ end }}'
+      };
+
+      // --- PINNED ARTICLES ---
+      function getPinned() {
+        try { return JSON.parse(localStorage.getItem(PINNED_KEY) || '[]'); }
+        catch { return []; }
+      }
+      function setPinned(list) {
+        localStorage.setItem(PINNED_KEY, JSON.stringify(list));
+      }
+      function togglePinCurrent() {
+        const pinned = getPinned();
+        const exists = pinned.find(p => p.url === currentArticle.url);
+        let next;
+        if (exists) {
+          next = pinned.filter(p => p.url !== currentArticle.url);
+        } else {
+          next = [{ ...currentArticle }, ...pinned].slice(0, 50);
+        }
+        setPinned(next);
+        renderPinnedMenu();
+      }
+      function renderPinnedMenu() {
+        const container = document.getElementById('pinned-menu');
+        if (!container) return;
+        const pinned = getPinned();
+        container.innerHTML = '';
+        if (!pinned.length) {
+          container.innerHTML = '<div class="px-3 py-2 text-white/50">No pinned articles yet.</div>';
+          return;
+        }
+        pinned.forEach(item => {
+          const el = document.createElement('a');
+          el.href = item.url;
+          el.className = 'block px-3 py-2 text-white/80 hover:text-purple-300 hover:bg-slate-700';
+          el.textContent = item.title;
+          container.appendChild(el);
+        });
+      }
+
+      // --- RECENT ARTICLES ---
+      function getRecent() {
+        try { return JSON.parse(localStorage.getItem(RECENT_KEY) || '[]'); }
+        catch { return []; }
+      }
+      function setRecent(list) {
+        localStorage.setItem(RECENT_KEY, JSON.stringify(list));
+      }
+      function trackRecent() {
+        if (!currentArticle.url) return;
+        const recent = getRecent().filter(r => r.url !== currentArticle.url);
+        const next = [{ ...currentArticle, ts: Date.now() }, ...recent].slice(0, 10);
+        setRecent(next);
+      }
+      function renderRecentMenu() {
+        const container = document.getElementById('recent-menu');
+        if (!container) return;
+        const recent = getRecent();
+        container.innerHTML = '';
+        if (!recent.length) {
+          container.innerHTML = '<div class="px-3 py-2 text-white/50">No recent articles yet.</div>';
+          return;
+        }
+        recent.forEach(item => {
+          const el = document.createElement('a');
+          el.href = item.url;
+          el.className = 'block px-3 py-2 text-white/80 hover:text-purple-300 hover:bg-slate-700';
+          el.textContent = item.title;
+          container.appendChild(el);
+        });
+      }
+
+      // --- COMMAND PALETTE DATA (sections + topics + presenters + pages) ---
+      const paletteItems = [
+        // Sections
+        {{ range $s, $_ := site.Sections }}
+          {
+            type: 'section',
+            label: '{{ $s | title | js }}',
+            url: '{{ .RelPermalink | relURL | js }}'
+          },
+        {{ end }}
+
+        // Topics
+        {{ range site.Taxonomies.topics }}
+          {
+            type: 'topic',
+            label: '{{ .Page.Title | js }}',
+            url: '{{ .Page.RelPermalink | relURL | js }}'
+          },
+        {{ end }}
+
+        // Presenters
+        {{ range site.Taxonomies.presenters }}
+          {
+            type: 'presenter',
+            label: '{{ .Page.Title | js }}',
+            url: '{{ .Page.RelPermalink | relURL | js }}'
+          },
+        {{ end }}
+
+        // Articles
+        {{ range site.RegularPages }}
+          {
+            type: 'article',
+            label: '{{ .Title | js }}',
+            url: '{{ .RelPermalink | relURL | js }}',
+            section: '{{ .Section | js }}'
+          },
+        {{ end }}
+      ];
+
+      function fuzzyMatch(query, text) {
+        query = query.toLowerCase();
+        text = text.toLowerCase();
+        let qi = 0;
+        for (let ti = 0; ti < text.length && qi < query.length; ti++) {
+          if (text[ti] === query[qi]) qi++;
+        }
+        return qi === query.length;
+      }
+
+      function renderPaletteResults(query) {
+        const container = document.getElementById('search-results');
+        if (!container) return;
+        container.innerHTML = '';
+
+        if (!query) {
+          container.innerHTML = '<div class="px-4 py-3 text-white/50 text-xs">Type to search sections, topics, presenters, or articles.</div>';
+          return;
+        }
+
+        const matches = paletteItems.filter(item => fuzzyMatch(query, item.label)).slice(0, 30);
+
+        if (!matches.length) {
+          container.innerHTML = '<div class="px-4 py-3 text-white/50 text-xs">No matches.</div>';
+          return;
+        }
+
+        matches.forEach(item => {
+          const el = document.createElement('a');
+          el.href = item.url;
+          el.className = 'flex items-center gap-2 px-4 py-2 text-sm text-white/80 hover:bg-slate-800 hover:text-purple-300';
+          const badge = document.createElement('span');
+		  badge.className = 'text-[10px] px-1.5 py-0.5 rounded-full';
+		  badge.style.borderColor = '{{ $sectionColor }}';
+		  badge.style.color = '{{ $sectionColor }}';
+          badge.textContent = item.type;
+          const label = document.createElement('span');
+          label.textContent = item.label;
+          el.appendChild(badge);
+          el.appendChild(label);
+          container.appendChild(el);
+        });
+      }
+
+      // --- COMMAND PALETTE OPEN/CLOSE ---
+      function openCommandPalette() {
+        const modal = document.getElementById('search-modal');
+        if (!modal) return;
+        modal.classList.remove('hidden');
+        const input = document.getElementById('search-input');
+        if (input) {
+          input.value = '';
+          renderPaletteResults('');
+          setTimeout(() => input.focus(), 10);
+        }
+      }
+      function closeCommandPalette() {
+        const modal = document.getElementById('search-modal');
+        if (!modal) return;
+        modal.classList.add('hidden');
+      }
+
+      // --- KEYBOARD SHORTCUTS ---
+      document.addEventListener('keydown', (e) => {
+        // Ctrl+K / Cmd+K
+        if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+          e.preventDefault();
+          openCommandPalette();
+        }
+         // Esc closes palette
+        if (e.key === 'Escape') {
+          closeCommandPalette();
+        }
+        // Shift+S — quick jump to sections (focus search with "section " prefill)
+        if (e.shiftKey && e.key.toLowerCase() === 's') {
+          e.preventDefault();
+          openCommandPalette();
+          const input = document.getElementById('search-input');
+          if (input) {
+            input.value = 'section ';
+            renderPaletteResults(input.value);
+          }
+        }
+      });
+
+      // --- SEARCH INPUT HANDLER ---
+      document.addEventListener('input', (e) => {
+        if (e.target && e.target.id === 'search-input') {
+          renderPaletteResults(e.target.value);
+        }
+      });
+
+      // --- INITIALIZE ON LOAD ---
+      document.addEventListener('DOMContentLoaded', () => {
+        trackRecent();
+        renderPinnedMenu();
+        renderRecentMenu();
+      });
+
+      // OPTIONAL: expose pin toggle for a future "Pin" button in article layout
+      window.a4tTogglePin = togglePinCurrent;
+    </script>
+
   </body>
 </html>

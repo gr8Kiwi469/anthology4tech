@@ -1,5 +1,15 @@
 {{ define "main" }}
 <section class="section">
+  {{ $sectionColors := dict
+    "devops"        "#0078D4"
+    "security"      "#D13438"
+    "infrastructure" "#5D5A58"
+    "ai"            "#886CE4"
+    "tools"         "#0099BC"
+    "leadership"    "#C239B3"
+  }}
+  {{ $sectionColor := index $sectionColors .Section | default "#A855F7" }}
+
   <div class="container">
     <h1>{{ .Title }}</h1>
 

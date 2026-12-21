@@ -43,3 +43,17 @@ footer.footer .footer__content p:first-of-type {
     font-size: 0.92rem !important;
   }
 }
+
+/* PH5.0 — Desktop ToC summary clamp */
+.toc-summary-desktop {
+    margin-left: 2rem;
+    max-width: 60rem;
+    color: #666;
+    font-size: 0.9rem;
+    line-height: 1.3rem;
+
+    display: -webkit-box;
+    -webkit-line-clamp: 2;   /* limit to 2 lines */
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}

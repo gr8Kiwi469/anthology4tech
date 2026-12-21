@@ -1,23 +1,35 @@
 {{ define "main" }}
 
-<div class="hero">
-  <h1>Anthology4Tech</h1>
-  <p class="tagline">Technical insights. Clean architecture. Modern workflows.</p>
-</div>
+<div class="page">
 
-{{ partial "promo/latest.html" . }}
+  <!-- PH6.6 Hero -->
+  <section class="hero relative">
+    {{ partial "mesh.html" (dict "type" "hero") }}
 
-<div class="sections">
-  {{ range site.Params.mainSections }}
-    {{ $section := site.GetPage (printf "/%s" .) }}
-    {{ if $section }}
-      <div class="section-card">
-        <h2><a href="{{ $section.RelPermalink }}">{{ $section.Title }}</a></h2>
-        <p>{{ $section.Params.description }}</p>
-      </div>
-    {{ end }}
-  {{ end }}
+    <h1 class="hero-title">Anthology4Tech</h1>
+    <div class="hero-accent"></div>
+
+    <p class="hero-subtitle">
+      A curated anthology of IT, DevOps, Security, Infrastructure, and Engineering content — organized, enriched, and made readable.
+    </p>
+
+    <div class="flex gap-4 mt-6">
+      <a href="/articles/" class="btn-primary">Browse Latest Articles</a>
+      <a href="/toc/" class="btn-secondary">View Table of Contents</a>
+    </div>
+  </section>
+
+  <!-- Featured Sections -->
+  <section class="section-block mt-10">
+    <h2 class="section-title">Featured Sections</h2>
+
+    <div class="card-grid mt-6">
+      {{ range site.Sections }}
+        {{ partial "card.html" . }}
+      {{ end }}
+    </div>
+  </section>
+
 </div>
 
 {{ end }}
-

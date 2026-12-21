@@ -1,0 +1,27 @@
+{{ define "main" }}
+
+<div class="page">
+
+  <div class="relative">
+    {{ partial "mesh.html" (dict "type" .Section) }}
+  </div>
+  
+  <header class="topic-header relative">
+    {{ partial "mesh.html" (dict "type" "topic") }}
+
+    <h1 class="topic-title">{{ .Title }}</h1>
+
+    {{ with .Params.description }}
+      <p class="topic-description">{{ . }}</p>
+    {{ end }}
+  </header>
+
+  <section class="card-grid">
+    {{ range .Pages }}
+      {{ partial "card.html" . }}
+    {{ end }}
+  </section>
+
+</div>
+
+{{ end }}

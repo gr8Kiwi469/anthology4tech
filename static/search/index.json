@@ -1,0 +1,1975 @@
+[
+  {
+    "entryId": "20251209_084228_Kubernetes_Scaling_Strategies",
+    "headline": null,
+    "section": "ai",
+    "topic": "machine_learning",
+    "tags": [
+      "devops",
+      "aiops",
+      "product",
+      "cloud",
+      "architecture",
+      "leadership",
+      "ai"
+    ],
+    "presenter": "RAVI KUMAR B",
+    "date": "10/28/2026 12:26:26 AM",
+    "url": "/articles/ai/20251209_084228_Kubernetes_Scaling_Strategies/"
+  },
+  {
+    "entryId": "20251209_084518_Learn_Cloud_Computing",
+    "headline": "How to Learn Cloud Computing",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": [
+      "devops",
+      "data",
+      "aiops",
+      "security",
+      "product",
+      "cloud",
+      "ai"
+    ],
+    "presenter": "Sahn Lam",
+    "date": "10/28/2026 12:26:27 AM",
+    "url": "/articles/ai/20251209_084518_Learn_Cloud_Computing/"
+  },
+  {
+    "entryId": "20251210_145454_5_Agile_Models_for_Future_Ready_Leaders",
+    "headline": "✳️ 5 Agile Change Models Every Future-Ready Leader Needs to Master",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": [
+      "data",
+      "product",
+      "architecture",
+      "leadership",
+      "ai"
+    ],
+    "presenter": "Soraya Espejo",
+    "date": "10/28/2026 12:26:29 AM",
+    "url": "/articles/ai/20251210_145454_5_Agile_Models_for_Future_Ready_Leaders/"
+  },
+  {
+    "entryId": "20251210_151734_AI_What_Is_It_-_AI_Engineers_vs_Everyone_Else",
+    "headline": "“We need AI!” “Why?” “Because everyone else has it.”: This i",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": [
+      "devops",
+      "data",
+      "aiops",
+      "product",
+      "architecture",
+      "leadership",
+      "ai"
+    ],
+    "presenter": "Ashley Nicholson",
+    "date": "10/28/2026 12:26:31 AM",
+    "url": "/articles/ai/20251210_151734_AI_What_Is_It_-_AI_Engineers_vs_Everyone_Else/"
+  },
+  {
+    "entryId": "20251215_121817_Top_Free_AI_Courses_for_2025",
+    "headline": ">> Top Free AI Courses You Shouldn't Miss",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": [
+      "cloud",
+      "ai"
+    ],
+    "presenter": "Paul Storm",
+    "date": "10/28/2026 12:26:32 AM",
+    "url": "/articles/ai/20251215_121817_Top_Free_AI_Courses_for_2025/"
+  },
+  {
+    "entryId": "20251215_121938_8_AI-Powered_Assistants",
+    "headline": null,
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": "ai",
+    "presenter": null,
+    "date": "10/28/2026 12:26:33 AM",
+    "url": "/articles/ai/20251215_121938_8_AI-Powered_Assistants/"
+  },
+  {
+    "entryId": "20251215_121953_DevOps_Roadmap",
+    "headline": "One Post to Refer for DevOps Roadmap",
+    "section": "ai",
+    "topic": "machine_learning",
+    "tags": [
+      "devops",
+      "data",
+      "aiops",
+      "security",
+      "product",
+      "cloud",
+      "leadership",
+      "ai"
+    ],
+    "presenter": "Rocky Bhatia",
+    "date": "10/28/2026 12:26:34 AM",
+    "url": "/articles/ai/20251215_121953_DevOps_Roadmap/"
+  },
+  {
+    "entryId": "20251215_122313_DevOps_Tools",
+    "headline": "🚀 9 DevOps Tools Every Engineer Must Master in 2025",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": [
+      "devops",
+      "aiops",
+      "product",
+      "cloud",
+      "leadership",
+      "ai"
+    ],
+    "presenter": "HASSAN ALI",
+    "date": "10/28/2026 12:26:35 AM",
+    "url": "/articles/ai/20251215_122313_DevOps_Tools/"
+  },
+  {
+    "entryId": "20251215_122316_Agent_Starter_Pack_-_Google",
+    "headline": "Google dropped something BIG for anyone building AI Agents and you should check it out!",
+    "section": "ai",
+    "topic": "large_language_models",
+    "tags": [
+      "devops",
+      "data",
+      "aiops",
+      "product",
+      "cloud",
+      "architecture",
+      "leadership",
+      "ai"
+    ],
+    "presenter": "Greg Coquillo",
+    "date": "10/28/2026 12:26:36 AM",
+    "url": "/articles/ai/20251215_122316_Agent_Starter_Pack_-_Google/"
+  },
+  {
+    "entryId": "20251215_122504_Top_10_Free_AI_Courses",
+    "headline": "Top 10 Free AI Courses to Upgrade Your Skills.",
+    "section": "ai",
+    "topic": "machine_learning",
+    "tags": [
+      "data",
+      "product",
+      "cloud",
+      "ai"
+    ],
+    "presenter": "Bilal Khan",
+    "date": "10/28/2026 12:26:37 AM",
+    "url": "/articles/ai/20251215_122504_Top_10_Free_AI_Courses/"
+  },
+  {
+    "entryId": "20251215_124048_AI_Vocabulary",
+    "headline": null,
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": "ai",
+    "presenter": null,
+    "date": "10/28/2026 12:26:38 AM",
+    "url": "/articles/ai/20251215_124048_AI_Vocabulary/"
+  },
+  {
+    "entryId": "20251215_124558_What_is_DevOps__And_Why_Should_PM's_Care_",
+    "headline": "→ What if the future of your projects depends on a secret yo",
+    "section": "ai",
+    "topic": "machine_learning",
+    "tags": [
+      "devops",
+      "data",
+      "aiops",
+      "product",
+      "leadership",
+      "ai"
+    ],
+    "presenter": "Carlos Shoji",
+    "date": "10/28/2026 12:26:39 AM",
+    "url": "/articles/ai/20251215_124558_What_is_DevOps__And_Why_Should_PM's_Care_/"
+  },
+  {
+    "entryId": "20251215_125552_Terraform_CLI_Cheat_Sheet",
+    "headline": "𝐓𝐞𝐫𝐫𝐚𝐟𝐨𝐫𝐦 𝐂𝐡𝐞𝐚𝐭 𝐒𝐡𝐞𝐞𝐭 — The Commands Every Engineer Should Know",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": [
+      "devops",
+      "cloud",
+      "ai"
+    ],
+    "presenter": "Emmanuel Oluyemi",
+    "date": "10/28/2026 12:26:41 AM",
+    "url": "/articles/ai/20251215_125552_Terraform_CLI_Cheat_Sheet/"
+  },
+  {
+    "entryId": "20251219_135514_Semantic_Gaps",
+    "headline": "In my years working in Enterprise Architecture, I’ve repeatedly seen how semantic gaps - misaligned interpretations of core terms - can cause real damage to organizations, and even to people’s careers.",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": [
+      "architecture",
+      "ai"
+    ],
+    "presenter": "Igor Malik",
+    "date": "10/28/2026 12:26:44 AM",
+    "url": "/articles/ai/20251219_135514_Semantic_Gaps/"
+  },
+  {
+    "entryId": "20251219_135707_Cloud_Wars",
+    "headline": "🌐 Cloud Wars: AWS vs Azure vs Google Cloud vs Oracle 🚀",
+    "section": "ai",
+    "topic": "machine_learning",
+    "tags": [
+      "data",
+      "security",
+      "product",
+      "cloud",
+      "leadership",
+      "ai"
+    ],
+    "presenter": "Ahmed Ali",
+    "date": "10/28/2026 12:26:45 AM",
+    "url": "/articles/ai/20251219_135707_Cloud_Wars/"
+  },
+  {
+    "entryId": "20251219_141325_Last_call_for_Christmas__These_$199_AirPods_Pro_3_are_the_perfect_gift",
+    "headline": null,
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": "ai",
+    "presenter": null,
+    "date": "10/28/2026 12:26:45 AM",
+    "url": "/articles/ai/20251219_141325_Last_call_for_Christmas__These_$199_AirPods_Pro_3_are_the_perfect_gift/"
+  },
+  {
+    "entryId": "20251219_161343_Top_5_Mistakes_New_Scrum_Masters_Make",
+    "headline": "✅ 𝐓𝐎𝐏 𝟓 𝐌𝐈𝐒𝐓𝐀𝐊𝐄𝐒 𝐍𝐄𝐖 𝐒𝐂𝐑𝐔𝐌 𝐌𝐀𝐒𝐓𝐄𝐑𝐒 𝐌𝐀𝐊𝐄",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": [
+      "leadership",
+      "ai"
+    ],
+    "presenter": "Chandan Kumar",
+    "date": "10/28/2026 12:26:46 AM",
+    "url": "/articles/ai/20251219_161343_Top_5_Mistakes_New_Scrum_Masters_Make/"
+  },
+  {
+    "entryId": "20251219_161935_Scope_Creep_in_Agile",
+    "headline": "How to Master Scope Creep in Agile 🚀",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": [
+      "product",
+      "leadership",
+      "ai"
+    ],
+    "presenter": "Sathya Swamy",
+    "date": "10/28/2026 12:26:47 AM",
+    "url": "/articles/ai/20251219_161935_Scope_Creep_in_Agile/"
+  },
+  {
+    "entryId": "20251219_162838_Myth_Planning",
+    "headline": "Myth: Planning is analytical, not creative",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": [
+      "product",
+      "leadership",
+      "ai"
+    ],
+    "presenter": "Indispensable Planning",
+    "date": "10/28/2026 12:26:49 AM",
+    "url": "/articles/ai/20251219_162838_Myth_Planning/"
+  },
+  {
+    "entryId": "20251219_162915_10_Probability_Distributions_Every_Data_Scientist_Must_Know",
+    "headline": "𝟭𝟬 𝐏𝐫𝐨𝐛𝐚𝐛𝐢𝐥𝐢𝐭𝐲 𝐃𝐢𝐬𝐭𝐫𝐢𝐛𝐮𝐭𝐢𝐨𝐧𝐬 𝐄𝐯𝐞𝐫𝐲 𝐃𝐚𝐭𝐚 𝐒𝐜𝐢𝐞𝐧𝐭𝐢𝐬𝐭 𝐌𝐮𝐬𝐭 𝐊𝐧𝐨𝐰",
+    "section": "ai",
+    "topic": "machine_learning",
+    "tags": [
+      "data",
+      "product",
+      "ai"
+    ],
+    "presenter": "Arif Alam",
+    "date": "10/28/2026 12:26:50 AM",
+    "url": "/articles/ai/20251219_162915_10_Probability_Distributions_Every_Data_Scientist_Must_Know/"
+  },
+  {
+    "entryId": "20251220_191112_Top_6_AI_Skills_to_Master_in_2026",
+    "headline": null,
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": "ai",
+    "presenter": null,
+    "date": "10/28/2026 12:26:51 AM",
+    "url": "/articles/ai/20251220_191112_Top_6_AI_Skills_to_Master_in_2026/"
+  },
+  {
+    "entryId": "20251221_142239_GENIUS_-_A_Multimodal_Model_-_Amazon_Science",
+    "headline": "GENIUS is a multimodal model whose inputs and outputs can be any combination of images, texts, or image-text pairs.",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": "ai",
+    "presenter": "Amazon Science",
+    "date": "10/28/2026 12:26:52 AM",
+    "url": "/articles/ai/20251221_142239_GENIUS_-_A_Multimodal_Model_-_Amazon_Science/"
+  },
+  {
+    "entryId": "20251221_143120_MCP_Server_for_DevOps-Use_Case-CHANGES",
+    "headline": "→ The Hidden Backbone of Seamless DevOps: MCP Servers",
+    "section": "ai",
+    "topic": "machine_learning",
+    "tags": [
+      "devops",
+      "data",
+      "aiops",
+      "cloud",
+      "leadership",
+      "ai"
+    ],
+    "presenter": "Sandeep Bonagiri",
+    "date": "10/28/2026 12:26:53 AM",
+    "url": "/articles/ai/20251221_143120_MCP_Server_for_DevOps-Use_Case-CHANGES/"
+  },
+  {
+    "entryId": "20251221_143551_Principal_Architects_Progress_to_Chief_Architect_Roles",
+    "headline": "𝐇𝐨𝐰 𝐏𝐫𝐢𝐧𝐜𝐢𝐩𝐚𝐥 𝐀𝐫𝐜𝐡𝐢𝐭𝐞𝐜𝐭𝐬 𝐩𝐫𝐨𝐠𝐫𝐞𝐬𝐬 𝐭𝐨 𝐂𝐡𝐢𝐞𝐟 𝐀𝐫𝐜𝐡𝐢𝐭𝐞𝐜𝐭 𝐫𝐨𝐥𝐞𝐬📋",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": [
+      "product",
+      "architecture",
+      "leadership",
+      "ai"
+    ],
+    "presenter": "David Bassett",
+    "date": "10/28/2026 12:26:54 AM",
+    "url": "/articles/ai/20251221_143551_Principal_Architects_Progress_to_Chief_Architect_Roles/"
+  },
+  {
+    "entryId": "20251221_143816_Problem_Solving_Models_With_AI",
+    "headline": "You should be solving problems logically with AI, not emotionally.",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": "ai",
+    "presenter": "Tiana Zivkovic",
+    "date": "10/28/2026 12:26:55 AM",
+    "url": "/articles/ai/20251221_143816_Problem_Solving_Models_With_AI/"
+  },
+  {
+    "entryId": "20251221_144254_Understand_LLM_-Context_Windows",
+    "headline": "Most \"prompt failures\" aren't about the model being dumb.",
+    "section": "ai",
+    "topic": "machine_learning",
+    "tags": "ai",
+    "presenter": "Tim Warner",
+    "date": "10/28/2026 12:26:58 AM",
+    "url": "/articles/ai/20251221_144254_Understand_LLM_-Context_Windows/"
+  },
+  {
+    "entryId": "20251221_144335_New_Microsoft_AI_Certifications",
+    "headline": "⭐️ 4 NEW Microsoft AI Certifications to Future‑Proof Your Career ⭐️",
+    "section": "ai",
+    "topic": "machine_learning",
+    "tags": [
+      "product",
+      "cloud",
+      "leadership",
+      "ai"
+    ],
+    "presenter": "Andrew Bettany MCT former MVP AI",
+    "date": "10/28/2026 12:26:59 AM",
+    "url": "/articles/ai/20251221_144335_New_Microsoft_AI_Certifications/"
+  },
+  {
+    "entryId": "20251221_144555_NIST_Cybersecurity_Framework_as_Applied_to_AI",
+    "headline": "🔒 AI-Powered Cybersecurity: A Strategic Advantage 🔒",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": [
+      "data",
+      "aiops",
+      "security",
+      "product",
+      "leadership",
+      "ai"
+    ],
+    "presenter": "Bert Kash Blevins",
+    "date": "10/28/2026 12:27:00 AM",
+    "url": "/articles/ai/20251221_144555_NIST_Cybersecurity_Framework_as_Applied_to_AI/"
+  },
+  {
+    "entryId": "20251221_145028_Shaping_the_Travel_Ecosystem",
+    "headline": "Great opportunity to partner with Amadeus and bring AgenticAI to life to transform travel on #Azure.",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": [
+      "data",
+      "cloud",
+      "ai"
+    ],
+    "presenter": "Julie Shainock",
+    "date": "10/28/2026 12:27:00 AM",
+    "url": "/articles/ai/20251221_145028_Shaping_the_Travel_Ecosystem/"
+  },
+  {
+    "entryId": "20251221_145137_2025__State_of_Generative_AI_in_the,Enterprise",
+    "headline": "Most AI reports look at adoption from the inside out.",
+    "section": "ai",
+    "topic": "large_language_models",
+    "tags": [
+      "product",
+      "architecture",
+      "leadership",
+      "ai"
+    ],
+    "presenter": "Darlene Newman",
+    "date": "10/28/2026 12:27:01 AM",
+    "url": "/articles/ai/20251221_145137_2025__State_of_Generative_AI_in_the,Enterprise/"
+  },
+  {
+    "entryId": "20251221_145358_High-Level_Kubernetes_Cluster_Architecture",
+    "headline": "🚀 Mastering Kubernetes Architecture A DevOps/SRE Essential",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": [
+      "devops",
+      "aiops",
+      "security",
+      "cloud",
+      "architecture",
+      "leadership",
+      "ai"
+    ],
+    "presenter": "Fady Mohamed",
+    "date": "10/28/2026 12:27:03 AM",
+    "url": "/articles/ai/20251221_145358_High-Level_Kubernetes_Cluster_Architecture/"
+  },
+  {
+    "entryId": "20251221_145638_Mastering_Microsoft_Purview_Deployment_in_the_Era_of_AI",
+    "headline": "📘 Book Review: “Mastering Microsoft Purview Deployment in the Era of AI” by Ray Reyes",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": [
+      "data",
+      "security",
+      "product",
+      "leadership",
+      "ai"
+    ],
+    "presenter": "Ewelina Paczkowska",
+    "date": "10/28/2026 12:27:04 AM",
+    "url": "/articles/ai/20251221_145638_Mastering_Microsoft_Purview_Deployment_in_the_Era_of_AI/"
+  },
+  {
+    "entryId": "20251221_150033_2025__(10)_Essential_AI_Reading_List",
+    "headline": "Discover our curated list of essential AI books for researchers.",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": [
+      "product",
+      "ai"
+    ],
+    "presenter": "Qualtrics",
+    "date": "10/28/2026 12:27:05 AM",
+    "url": "/articles/ai/20251221_150033_2025__(10)_Essential_AI_Reading_List/"
+  },
+  {
+    "entryId": "20251221_150035_When_to_Use_Each_AI_Tool",
+    "headline": "Most people try to make one AI tool do everything.",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": [
+      "data",
+      "leadership",
+      "ai"
+    ],
+    "presenter": "Gabriel Millien",
+    "date": "10/28/2026 12:27:06 AM",
+    "url": "/articles/ai/20251221_150035_When_to_Use_Each_AI_Tool/"
+  },
+  {
+    "entryId": "20251221_150109_AI-Expert_Certification_Roadmap",
+    "headline": "Your Complete Agent Expert Certification Roadmap for 2025",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": [
+      "product",
+      "ai"
+    ],
+    "presenter": "Mike Herrmann",
+    "date": "10/28/2026 12:27:07 AM",
+    "url": "/articles/ai/20251221_150109_AI-Expert_Certification_Roadmap/"
+  },
+  {
+    "entryId": "20251221_150310_Agent-Expert_Certification_Roadmap",
+    "headline": "Your Complete Agent Expert Certification Roadmap for 2025",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": [
+      "product",
+      "ai"
+    ],
+    "presenter": "Mike Herrmann",
+    "date": "10/28/2026 12:27:07 AM",
+    "url": "/articles/ai/20251221_150310_Agent-Expert_Certification_Roadmap/"
+  },
+  {
+    "entryId": "20251221_150608_19_Laws_of_Content_Design",
+    "headline": "Most people are doing designs wrong on LinkedIn.",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": [
+      "product",
+      "cloud",
+      "ai"
+    ],
+    "presenter": "Chris Donnelly",
+    "date": "10/28/2026 12:27:09 AM",
+    "url": "/articles/ai/20251221_150608_19_Laws_of_Content_Design/"
+  },
+  {
+    "entryId": "20251221_151115_CI-CD_for_Azure_DevOps",
+    "headline": "🚀 Azure DevOps CI/CD: Powering Faster & Reliable Deployments",
+    "section": "ai",
+    "topic": "machine_learning",
+    "tags": [
+      "devops",
+      "security",
+      "product",
+      "cloud",
+      "leadership",
+      "ai"
+    ],
+    "presenter": "Hemanth sai Tummalapalli",
+    "date": "10/28/2026 12:27:11 AM",
+    "url": "/articles/ai/20251221_151115_CI-CD_for_Azure_DevOps/"
+  },
+  {
+    "entryId": "20251222_133053_Tool_Intro__Prometheus_+_Grafana_(Metrics,_Alerting_&_Visualization",
+    "headline": "Most outages don’t start with a full system crash — they start with small signals that teams miss:",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": [
+      "leadership",
+      "ai"
+    ],
+    "presenter": "Vignesh Kumar",
+    "date": "10/28/2026 12:27:12 AM",
+    "url": "/articles/ai/20251222_133053_Tool_Intro__Prometheus_+_Grafana_(Metrics,_Alerting_&_Visualization/"
+  },
+  {
+    "entryId": "20251222_133336_Top_10_Tech_Skills_to_Master_in_2026",
+    "headline": "If you’re planning your 2026 tech skill roadmap",
+    "section": "ai",
+    "topic": "machine_learning",
+    "tags": [
+      "devops",
+      "data",
+      "security",
+      "product",
+      "cloud",
+      "architecture",
+      "leadership",
+      "ai"
+    ],
+    "presenter": "Gabriel Millien",
+    "date": "10/28/2026 12:27:13 AM",
+    "url": "/articles/ai/20251222_133336_Top_10_Tech_Skills_to_Master_in_2026/"
+  },
+  {
+    "entryId": "20251222_144857_Learn_Generative_AI_in_2026",
+    "headline": "If you're serious about working in AI in 2026, you don’t need to learn “everything.”",
+    "section": "ai",
+    "topic": "large_language_models",
+    "tags": [
+      "data",
+      "product",
+      "leadership",
+      "ai"
+    ],
+    "presenter": "Rathnakumar Udayakumar",
+    "date": "10/28/2026 12:27:14 AM",
+    "url": "/articles/ai/20251222_144857_Learn_Generative_AI_in_2026/"
+  },
+  {
+    "entryId": "20251222_145248_Mastering_AI_Agents",
+    "headline": null,
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": "ai",
+    "presenter": null,
+    "date": "10/28/2026 12:27:15 AM",
+    "url": "/articles/ai/20251222_145248_Mastering_AI_Agents/"
+  },
+  {
+    "entryId": "20251222_145444_AWS_EC2_-_Azure_VM_-_GCE_-_OCI_VM",
+    "headline": "Cloud isn’t really multi‑cloud until you can “translate” it in your head.",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": [
+      "devops",
+      "security",
+      "product",
+      "cloud",
+      "architecture",
+      "ai"
+    ],
+    "presenter": "ABDUL AZIZ MOHAMMED NAYEEM",
+    "date": "10/28/2026 12:27:16 AM",
+    "url": "/articles/ai/20251222_145444_AWS_EC2_-_Azure_VM_-_GCE_-_OCI_VM/"
+  },
+  {
+    "entryId": "20251222_145622_Microsoft_CoPilot_Studio_Labs",
+    "headline": "🚀 Sharing a great resource for Copilot Studio learning - Microsoft Copilot Studio Labs",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": [
+      "product",
+      "ai"
+    ],
+    "presenter": "Stephen Zeng",
+    "date": "10/28/2026 12:27:17 AM",
+    "url": "/articles/ai/20251222_145622_Microsoft_CoPilot_Studio_Labs/"
+  },
+  {
+    "entryId": "20251222_145904_Kubernetes_ConfigMap_&_Secrets",
+    "headline": "⚙️ 𝐊𝐮𝐛𝐞𝐫𝐧𝐞𝐭𝐞𝐬 𝐂𝐨𝐧𝐟𝐢𝐠𝐌𝐚𝐩𝐬 & 𝐒𝐞𝐜𝐫𝐞𝐭𝐬 𝐒𝐢𝐦𝐩𝐥𝐢𝐟𝐢𝐞𝐝 🔒",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": [
+      "data",
+      "security",
+      "cloud",
+      "leadership",
+      "ai"
+    ],
+    "presenter": "Hemanth sai Tummalapalli",
+    "date": "10/28/2026 12:27:17 AM",
+    "url": "/articles/ai/20251222_145904_Kubernetes_ConfigMap_&_Secrets/"
+  },
+  {
+    "entryId": "20251222_145918_Step-by-Step_Guide_to_Build_AI_Agents",
+    "headline": "AI Agents are no longer “experiments.”",
+    "section": "ai",
+    "topic": "large_language_models",
+    "tags": [
+      "data",
+      "aiops",
+      "product",
+      "cloud",
+      "architecture",
+      "leadership",
+      "ai"
+    ],
+    "presenter": "Omkar S.",
+    "date": "10/28/2026 12:27:18 AM",
+    "url": "/articles/ai/20251222_145918_Step-by-Step_Guide_to_Build_AI_Agents/"
+  },
+  {
+    "entryId": "20251222_150007_85_AI_Terms_Explained",
+    "headline": "You use AI daily.",
+    "section": "ai",
+    "topic": "machine_learning",
+    "tags": [
+      "data",
+      "cloud",
+      "architecture",
+      "leadership",
+      "ai"
+    ],
+    "presenter": "Basia Kubicka",
+    "date": "10/28/2026 12:27:19 AM",
+    "url": "/articles/ai/20251222_150007_85_AI_Terms_Explained/"
+  },
+  {
+    "entryId": "20251222_150313_Claude_Code_Tutorials",
+    "headline": null,
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": "ai",
+    "presenter": null,
+    "date": "10/28/2026 12:27:20 AM",
+    "url": "/articles/ai/20251222_150313_Claude_Code_Tutorials/"
+  },
+  {
+    "entryId": "20251222_150641_AMADEUS_-_Shaping_the_Travelling_Ecosystem",
+    "headline": "Thrilled to be part of the \"Shaping the Travel Ecosystem with Amadeus and Cyril TETAZ and #Travolution.",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": [
+      "data",
+      "cloud",
+      "ai"
+    ],
+    "presenter": "Julie Shainock",
+    "date": "10/28/2026 12:27:21 AM",
+    "url": "/articles/ai/20251222_150641_AMADEUS_-_Shaping_the_Travelling_Ecosystem/"
+  },
+  {
+    "entryId": "20251222_150644_12_AI_Prompts_to_Land_Your_Dream_Job",
+    "headline": null,
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": "ai",
+    "presenter": null,
+    "date": "10/28/2026 12:27:22 AM",
+    "url": "/articles/ai/20251222_150644_12_AI_Prompts_to_Land_Your_Dream_Job/"
+  },
+  {
+    "entryId": "20251222_150709_Core_Skills_in_2030",
+    "headline": "Core Skills 2030",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": [
+      "data",
+      "security",
+      "architecture",
+      "leadership",
+      "ai"
+    ],
+    "presenter": "Arif Malik",
+    "date": "10/28/2026 12:27:23 AM",
+    "url": "/articles/ai/20251222_150709_Core_Skills_in_2030/"
+  },
+  {
+    "entryId": "20251222_150906_DevOps_Cheatsheet",
+    "headline": "Learning DevOps made me realise one simple truth you can’t escape Linux.",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": [
+      "devops",
+      "product",
+      "cloud",
+      "ai"
+    ],
+    "presenter": "Hemanth sai Tummalapalli",
+    "date": "10/28/2026 12:27:24 AM",
+    "url": "/articles/ai/20251222_150906_DevOps_Cheatsheet/"
+  },
+  {
+    "entryId": "20251222_150927_Microsoft_AI_Infographic",
+    "headline": "Have You Seen This Microsoft #AI Infographic?",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": [
+      "security",
+      "product",
+      "ai"
+    ],
+    "presenter": "Trinh Tran",
+    "date": "10/28/2026 12:27:25 AM",
+    "url": "/articles/ai/20251222_150927_Microsoft_AI_Infographic/"
+  },
+  {
+    "entryId": "20251222_151314_Building_Enterprise_AI_Agents",
+    "headline": "Private agents cut 40 percent cost.",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": [
+      "data",
+      "aiops",
+      "security",
+      "leadership",
+      "ai"
+    ],
+    "presenter": "Leon Jose",
+    "date": "10/28/2026 12:27:26 AM",
+    "url": "/articles/ai/20251222_151314_Building_Enterprise_AI_Agents/"
+  },
+  {
+    "entryId": "20251222_151430_You're_One_of_Us",
+    "headline": "No replies.",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": [
+      "data",
+      "aiops",
+      "security",
+      "product",
+      "cloud",
+      "ai"
+    ],
+    "presenter": "Vishnu Sharma",
+    "date": "10/28/2026 12:27:26 AM",
+    "url": "/articles/ai/20251222_151430_You're_One_of_Us/"
+  },
+  {
+    "entryId": "20251222_151745_7_AI_Agents_for_Customer_Support",
+    "headline": "You didn't become a support leader to copy-paste the same answers or manually route tickets all day.",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": [
+      "product",
+      "leadership",
+      "ai"
+    ],
+    "presenter": "EverWorker",
+    "date": "10/28/2026 12:27:27 AM",
+    "url": "/articles/ai/20251222_151745_7_AI_Agents_for_Customer_Support/"
+  },
+  {
+    "entryId": "20251222_151800_Why_Exam_AZ-104_Is_So_Difficult",
+    "headline": "Just dropped a new video breaking down why Exam AZ-104 is the most difficult Microsoft certification exam in my nearly 30 years of experience.",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": [
+      "data",
+      "cloud",
+      "ai"
+    ],
+    "presenter": "Tim Warner",
+    "date": "10/28/2026 12:27:28 AM",
+    "url": "/articles/ai/20251222_151800_Why_Exam_AZ-104_Is_So_Difficult/"
+  },
+  {
+    "entryId": "20251222_152127_Cloud_Load_Balancer_Cheat_Sheet",
+    "headline": "🚀 Cloud Load Balancers Made Simple (AWS | Azure | GCP)",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": [
+      "devops",
+      "security",
+      "cloud",
+      "architecture",
+      "ai"
+    ],
+    "presenter": "PAVAN H",
+    "date": "10/28/2026 12:27:30 AM",
+    "url": "/articles/ai/20251222_152127_Cloud_Load_Balancer_Cheat_Sheet/"
+  },
+  {
+    "entryId": "20251222_152136_Kubernetes_Autoscaling",
+    "headline": "Autoscaling in Kubernetes: What I Learned the Hard Way",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": [
+      "devops",
+      "product",
+      "cloud",
+      "architecture",
+      "leadership",
+      "ai"
+    ],
+    "presenter": "Tharunkumar Gutha",
+    "date": "10/28/2026 12:27:31 AM",
+    "url": "/articles/ai/20251222_152136_Kubernetes_Autoscaling/"
+  },
+  {
+    "entryId": "20251222_152603_9_Lethal_Business_Mistakes_to_Avoid",
+    "headline": "Starting a business is easy.",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": [
+      "aiops",
+      "product",
+      "architecture",
+      "ai"
+    ],
+    "presenter": "Francis Wolff",
+    "date": "10/28/2026 12:27:32 AM",
+    "url": "/articles/ai/20251222_152603_9_Lethal_Business_Mistakes_to_Avoid/"
+  },
+  {
+    "entryId": "20251222_152617_Master_Git_&_GitHub",
+    "headline": "🚀Master Git & GitHub – The Must-Have Skills for Every Developer",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": "ai",
+    "presenter": "Hemanth sai Tummalapalli",
+    "date": "10/28/2026 12:27:34 AM",
+    "url": "/articles/ai/20251222_152617_Master_Git_&_GitHub/"
+  },
+  {
+    "entryId": "20251222_153119_Project__CloudDevOpsProject",
+    "headline": "Want to level up your devops skills with a real-world cloud project?",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": [
+      "devops",
+      "aiops",
+      "product",
+      "cloud",
+      "ai"
+    ],
+    "presenter": "Abdullateef Lawal",
+    "date": "10/28/2026 12:27:35 AM",
+    "url": "/articles/ai/20251222_153119_Project__CloudDevOpsProject/"
+  },
+  {
+    "entryId": "20251222_153310_Components_of_a_High-Performing_CoPilot_Studio_Agent",
+    "headline": "The real challenge isn’t building Copilot Studio agents…",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": [
+      "leadership",
+      "ai"
+    ],
+    "presenter": "Zsolt Kovacs",
+    "date": "10/28/2026 12:27:36 AM",
+    "url": "/articles/ai/20251222_153310_Components_of_a_High-Performing_CoPilot_Studio_Agent/"
+  },
+  {
+    "entryId": "20251222_153434_AI_Survival_Guide_(2026)",
+    "headline": "AI will not replace you.",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": [
+      "data",
+      "product",
+      "leadership",
+      "ai"
+    ],
+    "presenter": "Julia Danyal",
+    "date": "10/28/2026 12:27:37 AM",
+    "url": "/articles/ai/20251222_153434_AI_Survival_Guide_(2026)/"
+  },
+  {
+    "entryId": "20251222_153603_Azure_OpenAI_Project_Blueprint",
+    "headline": "🚧 Most Azure OpenAI projects don’t fail because of the model.",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": [
+      "product",
+      "cloud",
+      "architecture",
+      "ai"
+    ],
+    "presenter": "Aiswarya Venkitesh",
+    "date": "10/28/2026 12:27:38 AM",
+    "url": "/articles/ai/20251222_153603_Azure_OpenAI_Project_Blueprint/"
+  },
+  {
+    "entryId": "20251222_153956_ChatGPT_Job_Hunt_Cheatsheet",
+    "headline": "You can't out-apply the crowd.",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": [
+      "leadership",
+      "ai"
+    ],
+    "presenter": "Jonathan Whipple",
+    "date": "10/28/2026 12:27:39 AM",
+    "url": "/articles/ai/20251222_153956_ChatGPT_Job_Hunt_Cheatsheet/"
+  },
+  {
+    "entryId": "20251222_154305_Kubernetes_Containers__Fargate-ECS_-_ECS_-_EKS",
+    "headline": "𝐑𝐮𝐧𝐧𝐢𝐧𝐠 𝐜𝐨𝐧𝐭𝐚𝐢𝐧𝐞𝐫𝐬 𝐨𝐧 𝐀𝐖𝐒?",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": [
+      "devops",
+      "security",
+      "product",
+      "cloud",
+      "architecture",
+      "leadership",
+      "ai"
+    ],
+    "presenter": "Riyaz Sayyad",
+    "date": "10/28/2026 12:27:41 AM",
+    "url": "/articles/ai/20251222_154305_Kubernetes_Containers__Fargate-ECS_-_ECS_-_EKS/"
+  },
+  {
+    "entryId": "20251222_154613_17_ChatGPT_Features",
+    "headline": null,
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": "ai",
+    "presenter": null,
+    "date": "10/28/2026 12:27:43 AM",
+    "url": "/articles/ai/20251222_154613_17_ChatGPT_Features/"
+  },
+  {
+    "entryId": "20251223_132617_Copilot_Cheatsheet",
+    "headline": "The Microsoft Copilot Operations Cheat Sheet (2026)",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": [
+      "product",
+      "leadership",
+      "ai"
+    ],
+    "presenter": "Zsolt Kovacs",
+    "date": "10/28/2026 12:27:44 AM",
+    "url": "/articles/ai/20251223_132617_Copilot_Cheatsheet/"
+  },
+  {
+    "entryId": "20251225_201149_Agent_Expert_Certification_Roadmap",
+    "headline": "Your Complete Agent Expert Certification Roadmap for 2025",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": [
+      "product",
+      "cloud",
+      "architecture",
+      "ai"
+    ],
+    "presenter": "Atharv Gujar",
+    "date": "10/28/2026 12:27:45 AM",
+    "url": "/articles/ai/20251225_201149_Agent_Expert_Certification_Roadmap/"
+  },
+  {
+    "entryId": "20251225_201416_DevOps_Cheatsheet",
+    "headline": "🚀 Stop Googe DevOps Commands Mid-Incident",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": [
+      "devops",
+      "aiops",
+      "product",
+      "cloud",
+      "architecture",
+      "leadership",
+      "ai"
+    ],
+    "presenter": "Tejpal S.",
+    "date": "10/28/2026 12:27:45 AM",
+    "url": "/articles/ai/20251225_201416_DevOps_Cheatsheet/"
+  },
+  {
+    "entryId": "20251225_201508_Best_AI_Agent_Frameworks_of_2025",
+    "headline": "Most build AI agents, but only a few understand the frameworks",
+    "section": "ai",
+    "topic": "large_language_models",
+    "tags": [
+      "devops",
+      "data",
+      "product",
+      "cloud",
+      "architecture",
+      "leadership",
+      "ai"
+    ],
+    "presenter": "Rakesh Gohel",
+    "date": "10/28/2026 12:27:47 AM",
+    "url": "/articles/ai/20251225_201508_Best_AI_Agent_Frameworks_of_2025/"
+  },
+  {
+    "entryId": "20251225_201700_AWS_in_Plain_English",
+    "headline": "AWS in Plain English (After building on AWS for over 7+ years):",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": [
+      "data",
+      "aiops",
+      "security",
+      "cloud",
+      "leadership",
+      "ai"
+    ],
+    "presenter": "Arvind Telharkar",
+    "date": "10/28/2026 12:27:49 AM",
+    "url": "/articles/ai/20251225_201700_AWS_in_Plain_English/"
+  },
+  {
+    "entryId": "20251225_202006_2025_-_10_Can't_Miss_AI_Reads",
+    "headline": "The Essential AI Reading List For Researchers",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": [
+      "product",
+      "ai"
+    ],
+    "presenter": "Qualtrics",
+    "date": "10/28/2026 12:27:51 AM",
+    "url": "/articles/ai/20251225_202006_2025_-_10_Can't_Miss_AI_Reads/"
+  },
+  {
+    "entryId": "20251225_202034_AWS_AI_Ecosystem",
+    "headline": "Navigating the AWS AI Ecosystem: Your Guide to AI Services.",
+    "section": "ai",
+    "topic": "machine_learning",
+    "tags": [
+      "devops",
+      "data",
+      "aiops",
+      "security",
+      "cloud",
+      "leadership",
+      "ai"
+    ],
+    "presenter": "Prashant Rathi",
+    "date": "10/28/2026 12:27:52 AM",
+    "url": "/articles/ai/20251225_202034_AWS_AI_Ecosystem/"
+  },
+  {
+    "entryId": "20251225_203159_12_Signs_-_Project_Leader_vs_Project_Manager",
+    "headline": "Most project managers focus on managing tasks.",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": [
+      "data",
+      "leadership",
+      "ai"
+    ],
+    "presenter": "Daniel Hemhauser",
+    "date": "10/28/2026 12:27:54 AM",
+    "url": "/articles/ai/20251225_203159_12_Signs_-_Project_Leader_vs_Project_Manager/"
+  },
+  {
+    "entryId": "20251225_203201_Azure_in_Plain_English",
+    "headline": "𝐀𝐳𝐮𝐫𝐞 𝐢𝐧 𝐏𝐥𝐚𝐢𝐧 𝐄𝐧𝐠𝐥𝐢𝐬𝐡 The popular stuff",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": [
+      "data",
+      "aiops",
+      "cloud",
+      "architecture",
+      "leadership",
+      "ai"
+    ],
+    "presenter": "Vijaykumar Chavan Patil",
+    "date": "10/28/2026 12:27:55 AM",
+    "url": "/articles/ai/20251225_203201_Azure_in_Plain_English/"
+  },
+  {
+    "entryId": "20251225_203929_500_Commands_to_Master_DevOps",
+    "headline": "DevOps isn’t about tools.",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": [
+      "devops",
+      "aiops",
+      "security",
+      "product",
+      "cloud",
+      "ai"
+    ],
+    "presenter": "Doris Prathibha",
+    "date": "10/28/2026 12:27:59 AM",
+    "url": "/articles/ai/20251225_203929_500_Commands_to_Master_DevOps/"
+  },
+  {
+    "entryId": "20251225_204404_How_DevOps_Tools_Connect",
+    "headline": "How DevOps Tools Connect (In One Line)",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": [
+      "devops",
+      "aiops",
+      "product",
+      "cloud",
+      "leadership",
+      "ai"
+    ],
+    "presenter": "USMAN ABDULLAH",
+    "date": "10/28/2026 12:28:00 AM",
+    "url": "/articles/ai/20251225_204404_How_DevOps_Tools_Connect/"
+  },
+  {
+    "entryId": "20251225_204448_How_Terraform_Creates_Infra_at_Scale",
+    "headline": "One tool you'll see in almost every Cloud DevOps interview these days - Terraform.",
+    "section": "ai",
+    "topic": "machine_learning",
+    "tags": [
+      "devops",
+      "product",
+      "cloud",
+      "architecture",
+      "leadership",
+      "ai"
+    ],
+    "presenter": "Emmanuel Oluyemi",
+    "date": "10/28/2026 12:28:01 AM",
+    "url": "/articles/ai/20251225_204448_How_Terraform_Creates_Infra_at_Scale/"
+  },
+  {
+    "entryId": "20251225_204634_Cloud_Solution_Architect_Role",
+    "headline": "20 questions.",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": [
+      "data",
+      "product",
+      "cloud",
+      "architecture",
+      "ai"
+    ],
+    "presenter": "Mahshad Goharian",
+    "date": "10/28/2026 12:28:03 AM",
+    "url": "/articles/ai/20251225_204634_Cloud_Solution_Architect_Role/"
+  },
+  {
+    "entryId": "20251225_204744_Excel_Formulas_Cheatsheet",
+    "headline": "RIP Microsoft EXCEL ?",
+    "section": "ai",
+    "topic": "machine_learning",
+    "tags": [
+      "data",
+      "security",
+      "cloud",
+      "leadership",
+      "ai"
+    ],
+    "presenter": "Indu Pandey",
+    "date": "10/28/2026 12:28:04 AM",
+    "url": "/articles/ai/20251225_204744_Excel_Formulas_Cheatsheet/"
+  },
+  {
+    "entryId": "20251225_204904_Google's_End-to-End_AI_Stack",
+    "headline": "Google’s End-to-End AI Stack",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": [
+      "data",
+      "security",
+      "product",
+      "cloud",
+      "architecture",
+      "leadership",
+      "ai"
+    ],
+    "presenter": "Mark Minevich",
+    "date": "10/28/2026 12:28:05 AM",
+    "url": "/articles/ai/20251225_204904_Google's_End-to-End_AI_Stack/"
+  },
+  {
+    "entryId": "20251226_123030_8_Things_to_Fix_Before_Activating_CoPilot",
+    "headline": "8 things every Microsoft 365 leader must fix before activating Copilot",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": [
+      "data",
+      "leadership",
+      "ai"
+    ],
+    "presenter": "Zsolt Kovacs",
+    "date": "10/28/2026 12:28:06 AM",
+    "url": "/articles/ai/20251226_123030_8_Things_to_Fix_Before_Activating_CoPilot/"
+  },
+  {
+    "entryId": "20251226_123052_10_AI_Skills_to_Know_in_2026",
+    "headline": "AI isn’t replacing you.",
+    "section": "ai",
+    "topic": "large_language_models",
+    "tags": [
+      "data",
+      "product",
+      "ai"
+    ],
+    "presenter": "Sumit Gupta",
+    "date": "10/28/2026 12:28:08 AM",
+    "url": "/articles/ai/20251226_123052_10_AI_Skills_to_Know_in_2026/"
+  },
+  {
+    "entryId": "20251226_123459_Stanford's_Complete_LLM_Curriculum",
+    "headline": "https://lnkd.in/g_siAuyK",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": "ai",
+    "presenter": "Satish K Tatikonda Ph.D",
+    "date": "10/28/2026 12:28:09 AM",
+    "url": "/articles/ai/20251226_123459_Stanford's_Complete_LLM_Curriculum/"
+  },
+  {
+    "entryId": "20251226_124108_Deployment__Cloud_vs_Edge_vs_On-Device",
+    "headline": "The fastest AI apps aren’t using the cloud.",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": [
+      "data",
+      "cloud",
+      "ai"
+    ],
+    "presenter": "Rahul Agarwal",
+    "date": "10/28/2026 12:28:10 AM",
+    "url": "/articles/ai/20251226_124108_Deployment__Cloud_vs_Edge_vs_On-Device/"
+  },
+  {
+    "entryId": "20251226_124537_MCP_&_the_Bright_Future_of_DevOps",
+    "headline": "𝗠𝗖𝗣 𝗮𝗻𝗱 𝘁𝗵𝗲 𝗕𝗿𝗶𝗴𝗵𝘁 𝗙𝘂𝘁𝘂𝗿𝗲 𝗼𝗳 𝗗𝗲𝘃𝗢𝗽𝘀",
+    "section": "ai",
+    "topic": "machine_learning",
+    "tags": [
+      "devops",
+      "aiops",
+      "product",
+      "cloud",
+      "ai"
+    ],
+    "presenter": "Umair Ahmad",
+    "date": "10/28/2026 12:28:11 AM",
+    "url": "/articles/ai/20251226_124537_MCP_&_the_Bright_Future_of_DevOps/"
+  },
+  {
+    "entryId": "20251226_124538_50_Must-Know_DevOps_Tools",
+    "headline": "𝐌𝐨𝐬𝐭 𝐩𝐞𝐨𝐩𝐥𝐞 𝐭𝐡𝐢𝐧𝐤 𝐃𝐞𝐯𝐎𝐩𝐬 𝐢𝐬 𝐚𝐛𝐨𝐮𝐭 𝐭𝐨𝐨𝐥𝐬.",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": [
+      "devops",
+      "security",
+      "product",
+      "cloud",
+      "leadership",
+      "ai"
+    ],
+    "presenter": "Jaswindder Kummar",
+    "date": "10/28/2026 12:28:12 AM",
+    "url": "/articles/ai/20251226_124538_50_Must-Know_DevOps_Tools/"
+  },
+  {
+    "entryId": "20251226_125023_AWS'_10_Guides_for_Building_AI_Agents",
+    "headline": "Breaking: AWS just dropped 8 guides for building effective AI agents:",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": [
+      "data",
+      "cloud",
+      "architecture",
+      "leadership",
+      "ai"
+    ],
+    "presenter": "Ashley Nicholson",
+    "date": "10/28/2026 12:28:14 AM",
+    "url": "/articles/ai/20251226_125023_AWS'_10_Guides_for_Building_AI_Agents/"
+  },
+  {
+    "entryId": "20251228_162859_Production_Deployments",
+    "headline": "Kubernetes Deployment Strategies — Made Simple",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": [
+      "devops",
+      "aiops",
+      "product",
+      "cloud",
+      "leadership",
+      "ai"
+    ],
+    "presenter": "Bapi D.",
+    "date": "10/28/2026 12:28:16 AM",
+    "url": "/articles/ai/20251228_162859_Production_Deployments/"
+  },
+  {
+    "entryId": "20251228_163107_3_Types_of_AI_Workflows",
+    "headline": null,
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": "ai",
+    "presenter": null,
+    "date": "10/28/2026 12:28:17 AM",
+    "url": "/articles/ai/20251228_163107_3_Types_of_AI_Workflows/"
+  },
+  {
+    "entryId": "20251228_163143_Deloitte_Tech_Trends_for_2026",
+    "headline": "According to Deloitte, only 11% of your AI agents are in production",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": [
+      "data",
+      "security",
+      "product",
+      "architecture",
+      "leadership",
+      "ai"
+    ],
+    "presenter": "Rakesh Gohel",
+    "date": "10/28/2026 12:28:18 AM",
+    "url": "/articles/ai/20251228_163143_Deloitte_Tech_Trends_for_2026/"
+  },
+  {
+    "entryId": "20251228_163508_DevOps_Interview_Questions_Answers_Cheatsheet",
+    "headline": "Acing DevOps Interviews: From Panic to Preparedness 🎯",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": [
+      "devops",
+      "product",
+      "cloud",
+      "architecture",
+      "leadership",
+      "ai"
+    ],
+    "presenter": "Emmanuel Ezeuko",
+    "date": "10/28/2026 12:28:19 AM",
+    "url": "/articles/ai/20251228_163508_DevOps_Interview_Questions_Answers_Cheatsheet/"
+  },
+  {
+    "entryId": "20251228_163526_ChatGPT_vs_Gemini_vs_Claude",
+    "headline": null,
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": "ai",
+    "presenter": null,
+    "date": "10/28/2026 12:28:20 AM",
+    "url": "/articles/ai/20251228_163526_ChatGPT_vs_Gemini_vs_Claude/"
+  },
+  {
+    "entryId": "20251228_164121_E-to-E_CI-CD_Pipeline_w_Docker,_Kubernetes_&_Canary_Deployment",
+    "headline": "🚀 End-to-End CI/CD Pipeline with Docker, Kubernetes & Canary Deployment.",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": [
+      "devops",
+      "aiops",
+      "security",
+      "product",
+      "cloud",
+      "architecture",
+      "leadership",
+      "ai"
+    ],
+    "presenter": "Nilesh Palave",
+    "date": "10/28/2026 12:28:21 AM",
+    "url": "/articles/ai/20251228_164121_E-to-E_CI-CD_Pipeline_w_Docker,_Kubernetes_&_Canary_Deployment/"
+  },
+  {
+    "entryId": "20251228_164327_Right_AI_Partner_Doubles_Success_Rates",
+    "headline": "According to a recent study by MIT, organizations that form strategic partnerships for AI adoption are twice as successful as those who go it alone.",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": "ai",
+    "presenter": "Nextworld",
+    "date": "10/28/2026 12:28:22 AM",
+    "url": "/articles/ai/20251228_164327_Right_AI_Partner_Doubles_Success_Rates/"
+  },
+  {
+    "entryId": "20251228_164509_Demystifying_Kubernetes_Architecture",
+    "headline": "#Demystifying #Kubernetes #Architecture ☸️",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": [
+      "devops",
+      "aiops",
+      "security",
+      "cloud",
+      "architecture",
+      "ai"
+    ],
+    "presenter": "Abhilash Reddy Intha",
+    "date": "10/28/2026 12:28:22 AM",
+    "url": "/articles/ai/20251228_164509_Demystifying_Kubernetes_Architecture/"
+  },
+  {
+    "entryId": "20251228_164517_Modern_AI_Architecture",
+    "headline": "Most people talk about AI… but very few understand the system behind it.",
+    "section": "ai",
+    "topic": "large_language_models",
+    "tags": [
+      "devops",
+      "data",
+      "leadership",
+      "ai"
+    ],
+    "presenter": "Gabriel Millien",
+    "date": "10/28/2026 12:28:23 AM",
+    "url": "/articles/ai/20251228_164517_Modern_AI_Architecture/"
+  },
+  {
+    "entryId": "20251228_165125_10_AI_Tools_+_Good_Real_Use_Cases",
+    "headline": null,
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": "ai",
+    "presenter": null,
+    "date": "10/28/2026 12:28:24 AM",
+    "url": "/articles/ai/20251228_165125_10_AI_Tools_+_Good_Real_Use_Cases/"
+  },
+  {
+    "entryId": "20251228_165127_Agentic_AI__The_Big_Picture",
+    "headline": "This nails it.",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": "ai",
+    "presenter": "Jim Libby Ph.D.",
+    "date": "10/28/2026 12:28:25 AM",
+    "url": "/articles/ai/20251228_165127_Agentic_AI__The_Big_Picture/"
+  },
+  {
+    "entryId": "20251228_165639_Hallucination_Rates_of_AI_Models",
+    "headline": "AI is confident.",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": [
+      "data",
+      "cloud",
+      "architecture",
+      "ai"
+    ],
+    "presenter": "Julia Danyal",
+    "date": "10/28/2026 12:28:27 AM",
+    "url": "/articles/ai/20251228_165639_Hallucination_Rates_of_AI_Models/"
+  },
+  {
+    "entryId": "20251228_170051_Done_is_Better_Than_Perfect",
+    "headline": "Done is better than perfect\" doesn't mean do sloppy work.",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": "ai",
+    "presenter": "Cory Blumenfeld",
+    "date": "10/28/2026 12:28:29 AM",
+    "url": "/articles/ai/20251228_170051_Done_is_Better_Than_Perfect/"
+  },
+  {
+    "entryId": "20251228_170131_Agentic_AI__System_Design_Architecture",
+    "headline": null,
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": "ai",
+    "presenter": null,
+    "date": "10/28/2026 12:28:30 AM",
+    "url": "/articles/ai/20251228_170131_Agentic_AI__System_Design_Architecture/"
+  },
+  {
+    "entryId": "20251228_170922_7_Prompts_that_Actually_Work_to_Get_Someone_Hired",
+    "headline": "MY FRIEND WAS UNEMPLOYED FOR 7 MONTHS",
+    "section": "ai",
+    "topic": "machine_learning",
+    "tags": [
+      "data",
+      "security",
+      "product",
+      "leadership",
+      "ai"
+    ],
+    "presenter": "Raj Shekhar Yadav",
+    "date": "10/28/2026 12:28:32 AM",
+    "url": "/articles/ai/20251228_170922_7_Prompts_that_Actually_Work_to_Get_Someone_Hired/"
+  },
+  {
+    "entryId": "20251228_171100_Most_Expensive_AI_Degree_in_World_by_Harvard_-_FREE",
+    "headline": "Harvard’s elite AI training just went public for $0.",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": [
+      "data",
+      "leadership",
+      "ai"
+    ],
+    "presenter": "Adam Danyal",
+    "date": "10/28/2026 12:28:33 AM",
+    "url": "/articles/ai/20251228_171100_Most_Expensive_AI_Degree_in_World_by_Harvard_-_FREE/"
+  },
+  {
+    "entryId": "20251228_171158_Microsoft_Azure_Hand_Book_-_Dnld",
+    "headline": "Kick-start Your DevOps Journey with Microsoft Azure If you’r",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": [
+      "devops",
+      "aiops",
+      "security",
+      "cloud",
+      "architecture",
+      "ai"
+    ],
+    "presenter": "M Abdullah Asad",
+    "date": "10/28/2026 12:28:34 AM",
+    "url": "/articles/ai/20251228_171158_Microsoft_Azure_Hand_Book_-_Dnld/"
+  },
+  {
+    "entryId": "20251230_122001_Azure_in_Plain_English",
+    "headline": "The \"Azure Rapid-Fire Cheat Sheet\" Approach",
+    "section": "ai",
+    "topic": "machine_learning",
+    "tags": [
+      "devops",
+      "data",
+      "aiops",
+      "security",
+      "product",
+      "cloud",
+      "architecture",
+      "ai"
+    ],
+    "presenter": "Muhammad Hashim",
+    "date": "10/28/2026 12:28:35 AM",
+    "url": "/articles/ai/20251230_122001_Azure_in_Plain_English/"
+  },
+  {
+    "entryId": "20251230_122012_Common_AI_Interview_Questions",
+    "headline": "Refreshing ways to go into 2026 interviewing candidates with the right talent to offer your company!",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": "ai",
+    "presenter": "Tamara Swearingen",
+    "date": "10/28/2026 12:28:36 AM",
+    "url": "/articles/ai/20251230_122012_Common_AI_Interview_Questions/"
+  },
+  {
+    "entryId": "20251230_122245_Terraform_File_&_Folder_Structure",
+    "headline": "Without proper Infrastructure as Code, managing cloud infrastructure is chaos.",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": [
+      "devops",
+      "security",
+      "product",
+      "cloud",
+      "leadership",
+      "ai"
+    ],
+    "presenter": "MD Farrokhaali",
+    "date": "10/28/2026 12:28:37 AM",
+    "url": "/articles/ai/20251230_122245_Terraform_File_&_Folder_Structure/"
+  },
+  {
+    "entryId": "20251230_123003_Enterprise_Technical_Reference_Architecture",
+    "headline": "What to Ask Your Head of Enterprise Architecture in 30 Minutes?",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": [
+      "architecture",
+      "leadership",
+      "ai"
+    ],
+    "presenter": "Raj Grover",
+    "date": "10/28/2026 12:28:40 AM",
+    "url": "/articles/ai/20251230_123003_Enterprise_Technical_Reference_Architecture/"
+  },
+  {
+    "entryId": "20251230_123258_From_Manual_Deployment_to_CI-CD",
+    "headline": "Manual to CI/CD Automation | Docker Deployment",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": [
+      "devops",
+      "security",
+      "product",
+      "cloud",
+      "architecture",
+      "ai"
+    ],
+    "presenter": "Christian Tessa",
+    "date": "10/28/2026 12:28:40 AM",
+    "url": "/articles/ai/20251230_123258_From_Manual_Deployment_to_CI-CD/"
+  },
+  {
+    "entryId": "20251230_123409_Claude_-_Anthropic_Courses",
+    "headline": "Everyone's on ChatGPT.",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": [
+      "product",
+      "ai"
+    ],
+    "presenter": "Maria Zhanette Yap",
+    "date": "10/28/2026 12:28:41 AM",
+    "url": "/articles/ai/20251230_123409_Claude_-_Anthropic_Courses/"
+  },
+  {
+    "entryId": "20251230_123458_Azure_DevOps_Lifecycle",
+    "headline": "🔵 Azure DevOps Lifecycle🔵",
+    "section": "ai",
+    "topic": "machine_learning",
+    "tags": [
+      "devops",
+      "data",
+      "aiops",
+      "security",
+      "cloud",
+      "leadership",
+      "ai"
+    ],
+    "presenter": "Hardeep Wahi",
+    "date": "10/28/2026 12:28:43 AM",
+    "url": "/articles/ai/20251230_123458_Azure_DevOps_Lifecycle/"
+  },
+  {
+    "entryId": "20251230_145405_Create_a_CoPilot_Studio_Agent",
+    "headline": "Here's the thing about AI agents that nobody tells you: the building part is actually easy now.",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": "ai",
+    "presenter": "Tim Warner",
+    "date": "10/28/2026 12:28:44 AM",
+    "url": "/articles/ai/20251230_145405_Create_a_CoPilot_Studio_Agent/"
+  },
+  {
+    "entryId": "20251230_145437_12_Phrases_Thet_Build_a_Stronger_Culture",
+    "headline": "Your culture isn’t failing because of bad strategy.",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": [
+      "data",
+      "leadership",
+      "ai"
+    ],
+    "presenter": "Stuart Andrews",
+    "date": "10/28/2026 12:28:45 AM",
+    "url": "/articles/ai/20251230_145437_12_Phrases_Thet_Build_a_Stronger_Culture/"
+  },
+  {
+    "entryId": "20251230_145928_Introduction_to_DevOps",
+    "headline": "🚀 Demystifying DevOps: Your Essential Guide to Culture, Tools & Career Growth",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": [
+      "devops",
+      "data",
+      "aiops",
+      "cloud",
+      "leadership",
+      "ai"
+    ],
+    "presenter": "Conilius Aminkeng",
+    "date": "10/28/2026 12:28:46 AM",
+    "url": "/articles/ai/20251230_145928_Introduction_to_DevOps/"
+  },
+  {
+    "entryId": "20251230_150038_How_DevOps_Tools_Connect",
+    "headline": "How DevOps Tools Connect (In One Line)",
+    "section": "ai",
+    "topic": "ai_general",
+    "tags": [
+      "devops",
+      "aiops",
+      "product",
+      "cloud",
+      "leadership",
+      "ai"
+    ],
+    "presenter": "Ahmed Ali",
+    "date": "10/28/2026 12:28:46 AM",
+    "url": "/articles/ai/20251230_150038_How_DevOps_Tools_Connect/"
+  },
+  {
+    "entryId": "20251209_085210_Master_Terraform_in_14_Days_-Learning_Plan",
+    "headline": "🚀 𝐌𝐚𝐬𝐭𝐞𝐫 𝐓𝐞𝐫𝐫𝐚𝐟𝐨𝐫𝐦 𝐢𝐧 𝟏𝟒 𝐃𝐚𝐲𝐬!",
+    "section": "cloud",
+    "topic": "kubernetes",
+    "tags": [
+      "devops",
+      "security",
+      "cloud"
+    ],
+    "presenter": "David Popoola",
+    "date": "10/28/2026 12:26:27 AM",
+    "url": "/articles/cloud/20251209_085210_Master_Terraform_in_14_Days_-Learning_Plan/"
+  },
+  {
+    "entryId": "20251215_125316_VMware_Cloud_Foundation_9.0_Latency_Diagram",
+    "headline": "This is absolute solid gold and one of the number one conversations I would often have surrounding architecture and designing VCF, e.g., What is the required latency between components.",
+    "section": "cloud",
+    "topic": "cloud_architecture",
+    "tags": [
+      "product",
+      "cloud",
+      "architecture"
+    ],
+    "presenter": "Christopher Kusek",
+    "date": "10/28/2026 12:26:40 AM",
+    "url": "/articles/cloud/20251215_125316_VMware_Cloud_Foundation_9.0_Latency_Diagram/"
+  },
+  {
+    "entryId": "20251222_152605_System_Design_Blueprint__The_Ultimate_Guide",
+    "headline": "Why do we need to get it right:",
+    "section": "cloud",
+    "topic": "cloud_architecture",
+    "tags": [
+      "data",
+      "aiops",
+      "security",
+      "product",
+      "cloud",
+      "architecture",
+      "leadership"
+    ],
+    "presenter": "Aashay Gupta CISM",
+    "date": "10/28/2026 12:27:32 AM",
+    "url": "/articles/cloud/20251222_152605_System_Design_Blueprint__The_Ultimate_Guide/"
+  },
+  {
+    "entryId": "20251225_203235_AWS_DevOps_Cheatsheet",
+    "headline": "Most AWS guides teach theory.",
+    "section": "cloud",
+    "topic": "cloud_architecture",
+    "tags": [
+      "devops",
+      "product",
+      "cloud"
+    ],
+    "presenter": "Mahshad Goharian",
+    "date": "10/28/2026 12:27:56 AM",
+    "url": "/articles/cloud/20251225_203235_AWS_DevOps_Cheatsheet/"
+  },
+  {
+    "entryId": "20251226_125122_Kubernetes_Blue-Green_Deployment",
+    "headline": "🚀 Zero-Downtime Deployments on Kubernetes: Blue-Green & Canary Strategies",
+    "section": "cloud",
+    "topic": "kubernetes",
+    "tags": [
+      "devops",
+      "product",
+      "cloud",
+      "architecture",
+      "leadership"
+    ],
+    "presenter": "Lohith I",
+    "date": "10/28/2026 12:28:15 AM",
+    "url": "/articles/cloud/20251226_125122_Kubernetes_Blue-Green_Deployment/"
+  },
+  {
+    "entryId": "20251228_170634_Terraform__From_Code_to_Cloud",
+    "headline": "Still Clicking in the Cloud?",
+    "section": "cloud",
+    "topic": "kubernetes",
+    "tags": [
+      "devops",
+      "product",
+      "cloud",
+      "leadership"
+    ],
+    "presenter": "Neel Shah",
+    "date": "10/28/2026 12:28:31 AM",
+    "url": "/articles/cloud/20251228_170634_Terraform__From_Code_to_Cloud/"
+  },
+  {
+    "entryId": "20251230_122755_CI-CD_DevSecOps_Docker_+_Jenkins_Project",
+    "headline": "End-to-End DevSecOps CI/CD Project",
+    "section": "cloud",
+    "topic": "cloud_architecture",
+    "tags": [
+      "devops",
+      "security",
+      "cloud",
+      "architecture"
+    ],
+    "presenter": "Suhel Sodanapalli",
+    "date": "10/28/2026 12:28:38 AM",
+    "url": "/articles/cloud/20251230_122755_CI-CD_DevSecOps_Docker_+_Jenkins_Project/"
+  },
+  {
+    "entryId": "20251230_155015_DevOps_&_Cloud_Projects",
+    "headline": "𝟒𝟓 𝐃𝐚𝐲𝐬 𝐨𝐟 𝐃𝐞𝐯𝐎𝐩𝐬 & 𝐂𝐥𝐨𝐮𝐝 𝐏𝐫𝐨𝐣𝐞𝐜𝐭𝐬 𝐟𝐨𝐫 𝐑𝐞𝐚𝐥-𝐖𝐨𝐫𝐥𝐝 𝐄𝐱𝐩𝐞𝐫𝐢𝐞𝐧𝐜𝐞",
+    "section": "cloud",
+    "topic": "kubernetes",
+    "tags": [
+      "devops",
+      "data",
+      "security",
+      "product",
+      "cloud"
+    ],
+    "presenter": "Raja Muhammad Mustansar Javaid",
+    "date": "10/28/2026 12:28:47 AM",
+    "url": "/articles/cloud/20251230_155015_DevOps_&_Cloud_Projects/"
+  },
+  {
+    "entryId": "20251219_135501_Do_It_Scared",
+    "headline": "You won't feel ready.",
+    "section": "leadership",
+    "topic": "tech_leadership",
+    "tags": "leadership",
+    "presenter": "Christine Carrillo",
+    "date": "10/28/2026 12:26:43 AM",
+    "url": "/articles/leadership/20251219_135501_Do_It_Scared/"
+  },
+  {
+    "entryId": "20251225_203907_Leading_-_Every_Generation_Wants_Differently",
+    "headline": "I've led teams with 40-year age gaps.",
+    "section": "leadership",
+    "topic": "tech_leadership",
+    "tags": "leadership",
+    "presenter": "Amy Gibson",
+    "date": "10/28/2026 12:27:58 AM",
+    "url": "/articles/leadership/20251225_203907_Leading_-_Every_Generation_Wants_Differently/"
+  },
+  {
+    "entryId": "20251215_125602_IaC_Landscape",
+    "headline": null,
+    "section": "misc",
+    "topic": null,
+    "tags": null,
+    "presenter": null,
+    "date": "10/28/2026 12:26:42 AM",
+    "url": "/articles/misc/20251215_125602_IaC_Landscape/"
+  },
+  {
+    "entryId": "20251221_144034_Outcome_Intelligence-The_Future_of_Value-Driven_Agility",
+    "headline": null,
+    "section": "misc",
+    "topic": null,
+    "tags": null,
+    "presenter": null,
+    "date": "10/28/2026 12:26:57 AM",
+    "url": "/articles/misc/20251221_144034_Outcome_Intelligence-The_Future_of_Value-Driven_Agility/"
+  },
+  {
+    "entryId": "20251221_150823_Uncommon_Job_Resources",
+    "headline": "Look everywhere others don't to find opportunities!",
+    "section": "misc",
+    "topic": null,
+    "tags": null,
+    "presenter": "Michael Crouse",
+    "date": "10/28/2026 12:27:10 AM",
+    "url": "/articles/misc/20251221_150823_Uncommon_Job_Resources/"
+  },
+  {
+    "entryId": "20251225_202244_Entra_ID_vs_OKTA_ID_vs_Active_Directory",
+    "headline": "Here is an interesting comparison.",
+    "section": "misc",
+    "topic": null,
+    "tags": null,
+    "presenter": "Steven R. OShea",
+    "date": "10/28/2026 12:27:53 AM",
+    "url": "/articles/misc/20251225_202244_Entra_ID_vs_OKTA_ID_vs_Active_Directory/"
+  },
+  {
+    "entryId": "20251225_204405_Agent_365",
+    "headline": "Great explanation of Agent 365 by Jeremy here…",
+    "section": "misc",
+    "topic": null,
+    "tags": null,
+    "presenter": "Jeremy Chapman",
+    "date": "10/28/2026 12:28:00 AM",
+    "url": "/articles/misc/20251225_204405_Agent_365/"
+  },
+  {
+    "entryId": "20251226_124714_In_Warner_Bros,_Netflix_Bought_the_Future_of_AI-Generated_Video",
+    "headline": null,
+    "section": "misc",
+    "topic": null,
+    "tags": null,
+    "presenter": "Jaswindder Kummar",
+    "date": "10/28/2026 12:28:13 AM",
+    "url": "/articles/misc/20251226_124714_In_Warner_Bros,_Netflix_Bought_the_Future_of_AI-Generated_Video/"
+  },
+  {
+    "entryId": "20251228_165605_SoulfulGems.com",
+    "headline": "A gift sweeter than chocolates, more heartfelt than flowers.",
+    "section": "misc",
+    "topic": null,
+    "tags": "data",
+    "presenter": "SoulfulGems.com",
+    "date": "10/28/2026 12:28:26 AM",
+    "url": "/articles/misc/20251228_165605_SoulfulGems.com/"
+  },
+  {
+    "entryId": "20251230_122313_80_Resume_Keywords",
+    "headline": null,
+    "section": "misc",
+    "topic": null,
+    "tags": null,
+    "presenter": null,
+    "date": "10/28/2026 12:28:38 AM",
+    "url": "/articles/misc/20251230_122313_80_Resume_Keywords/"
+  },
+  {
+    "entryId": "20251219_162828_Now__QR_Code_Cyber_Attacks",
+    "headline": "Now we have QR code cyber attacks",
+    "section": "security",
+    "topic": "security_general",
+    "tags": "security",
+    "presenter": "Steven R. OShea",
+    "date": "10/28/2026 12:26:48 AM",
+    "url": "/articles/security/20251219_162828_Now__QR_Code_Cyber_Attacks/"
+  },
+  {
+    "entryId": "20251222_154454_Top_8_Cyberattacks_-_2025",
+    "headline": null,
+    "section": "security",
+    "topic": "security_general",
+    "tags": "security",
+    "presenter": "Cyber Security News",
+    "date": "10/28/2026 12:27:42 AM",
+    "url": "/articles/security/20251222_154454_Top_8_Cyberattacks_-_2025/"
+  }
+]

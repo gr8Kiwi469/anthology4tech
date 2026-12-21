@@ -1,0 +1,177 @@
+{{/* PH7 Part 9 – Full Version
+     Advanced layout injection + Fluent UI + Coming Attraction previews
+     Safe to include via: {{ partial "ph7/ph7-part9-full.html" . }}
+*/}}
+
+{{/* ---------- CONFIG & GUARDS ---------- */}}
+{{ $ctx := . }}
+{{ if not $ctx }}
+  {{/* No context – do nothing */}}
+  {{ return }}
+{{ end }}
+
+{{/* Optional: section key for Coming Attractions */}}
+{{ $comingSection := default "coming-attractions" (index $ctx.Site.Params "ph7ComingSection") }}
+
+{{/* ---------- FLUENT UI TOKENS ---------- */}}
+{{ $accentColorPrimary := default "#7C3AED" (index $ctx.Site.Params "ph7AccentPrimary") }}
+{{ $accentColorSecondary := default "#22C55E" (index $ctx.Site.Params "ph7AccentSecondary") }}
+{{ $bgSlate := default "#0F172A" (index $ctx.Site.Params "ph7BgSlate") }}
+{{ $textPrimary := default "#E5E7EB" (index $ctx.Site.Params "ph7TextPrimary") }}
+{{ $textSecondary := default "#9CA3AF" (index $ctx.Site.Params "ph7TextSecondary") }}
+
+<style>
+  .ph7-section-header {
+    padding: 1.5rem 0 1rem 0;
+    border-bottom: 1px solid rgba(148, 163, 184, 0.35);
+    margin-bottom: 1.5rem;
+  }
+  .ph7-section-title {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: {{ $textPrimary }};
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+  .ph7-section-accent {
+    width: 48px;
+    height: 3px;
+    border-radius: 999px;
+    background: linear-gradient(90deg, {{ $accentColorPrimary }}, {{ $accentColorSecondary }});
+    margin-top: 0.5rem;
+  }
+  .ph7-section-subtitle {
+    margin-top: 0.5rem;
+    font-size: 0.9rem;
+    color: {{ $textSecondary }};
+  }
+
+  .ph7-preview-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.25rem;
+    margin-top: 1rem;
+  }
+  .ph7-preview-card {
+    background-color: {{ $bgSlate }};
+    border-radius: 0.75rem;
+    border: 1px solid rgba(148, 163, 184, 0.35);
+    padding: 1rem 1.1rem;
+    box-shadow: 0 10px 25px rgba(15, 23, 42, 0.45);
+    transition: transform 0.12s ease-out, box-shadow 0.12s ease-out, border-color 0.12s ease-out;
+  }
+  .ph7-preview-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 16px 32px rgba(15, 23, 42, 0.65);
+    border-color: {{ $accentColorPrimary }};
+  }
+  .ph7-preview-title-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 0.75rem;
+  }
+  .ph7-preview-title {
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: {{ $textPrimary }};
+  }
+  .ph7-preview-badge {
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 0.25rem 0.55rem;
+    border-radius: 999px;
+    background-color: rgba(124, 58, 237, 0.18);
+    color: {{ $accentColorPrimary }};
+    border: 1px solid rgba(124, 58, 237, 0.45);
+    white-space: nowrap;
+  }
+  .ph7-preview-meta {
+    margin-top: 0.4rem;
+    font-size: 0.8rem;
+    color: {{ $textSecondary }};
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+  }
+  .ph7-preview-chip {
+    padding: 0.15rem 0.45rem;
+    border-radius: 999px;
+    border: 1px solid rgba(148, 163, 184, 0.45);
+    font-size: 0.75rem;
+  }
+  .ph7-preview-summary {
+    margin-top: 0.6rem;
+    font-size: 0.85rem;
+    color: {{ $textPrimary }};
+    opacity: 0.9;
+  }
+</style>
+
+{{/* ---------- SECTION HEADER (COMING ATTRACTIONS) ---------- */}}
+<div class="ph7-section-header">
+  <div class="ph7-section-title">
+    <span>Coming Attraction Articles</span>
+    <span style="font-size: 0.8rem; color: {{ $accentColorPrimary }};">
+      Fluent UI · PH7 Part 9
+    </span>
+  </div>
+  <div class="ph7-section-accent"></div>
+  <div class="ph7-section-subtitle">
+    Upcoming articles from your ingestion pipeline, surfaced as Fluent UI‑styled previews.
+  </div>
+</div>
+
+{{/* ---------- PREVIEW ORCHESTRATION ---------- */}}
+{{/* Strategy:
+     - Look for pages tagged/sectioned as "coming-attractions" (or configured key)
+     - Use front matter fields: title, presenter, eta, summary, tags
+*/}}
+
+{{ $comingPages := where $ctx.Site.RegularPages "Section" $comingSection }}
+
+{{ if not (len $comingPages) }}
+  <p style="font-size: 0.85rem; color: {{ $textSecondary }};">
+    No Coming Attraction Articles are currently registered. Once your pipeline emits
+    entries into the <code>{{ $comingSection }}</code> section, they will appear here
+    as preview cards.
+  </p>
+{{ else }}
+  <div class="ph7-preview-grid">
+    {{ range $comingPages }}
+      {{ $p := . }}
+      {{ $title := default $p.Title $p.Params.title }}
+      {{ $presenter := default "" $p.Params.presenter }}
+      {{ $eta := default "" $p.Params.eta }}
+      {{ $summary := default $p.Params.summary $p.Params.description }}
+      {{ $tags := default (slice) $p.Params.tags }}
+
+      <article class="ph7-preview-card">
+        <div class="ph7-preview-title-row">
+          <div class="ph7-preview-title">
+            {{ $title }}
+          </div>
+          <div class="ph7-preview-badge">
+            {{ if $eta }}Coming {{ $eta }}{{ else }}Coming Soon{{ end }}
+          </div>
+        </div>
+
+        <div class="ph7-preview-meta">
+          {{ if $presenter }}
+            <span class="ph7-preview-chip">Presenter: {{ $presenter }}</span>
+          {{ end }}
+          {{ range $tags }}
+            <span class="ph7-preview-chip">{{ . }}</span>
+          {{ end }}
+        </div>
+
+        {{ if $summary }}
+          <div class="ph7-preview-summary">
+            {{ $summary }}
+          </div>
+        {{ end }}
+      </article>
+    {{ end }}
+  </div>
+{{ end }}

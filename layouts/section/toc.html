@@ -1,0 +1,53 @@
+{{ define "main" }}
+
+<div class="page grid grid-cols-1 lg:grid-cols-3 gap-10">
+
+  <!-- Main ToC -->
+  <section class="lg:col-span-2">
+
+    <div class="relative">
+      {{ partial "mesh.html" (dict "type" .Section) }}
+    </div>
+	
+    <header class="mb-6">
+      <h1 class="toc-title">Anthology4Tech — Table of Contents</h1>
+      <div class="toc-accent"></div>
+      <p class="toc-description">
+        A structured view of all sections, topics, presenters, and articles in the Anthology4Tech collection.
+      </p>
+    </header>
+
+    <div class="toc-main">
+      {{ range site.Sections }}
+        <div class="section-block mb-8">
+          <div class="section-name">{{ .Title }}</div>
+
+          {{ range .Pages }}
+            <div class="topic-name">{{ .Title }}</div>
+
+            <ul class="article-list">
+              {{ range .Pages }}
+                <li>
+                  <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+                  {{ with .Params.presenter }}
+                    <span class="article-meta">Presenter: <a href="{{ (printf "/presenters/%s" .) | relURL }}">{{ . }}</a></span>
+                  {{ end }}
+                </li>
+              {{ end }}
+            </ul>
+
+          {{ end }}
+        </div>
+      {{ end }}
+    </div>
+
+  </section>
+
+  <!-- Sidebar -->
+  <aside>
+    {{ partial "toc-sidebar.html" . }}
+  </aside>
+
+</div>
+
+{{ end }}

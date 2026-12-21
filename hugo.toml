@@ -22,13 +22,18 @@ mainSections = ["posts", "it"]
   showCategories = true
   showSeries = true
 
+  ph7ComingSection = "coming-attractions"
+
 [params.assets]
 customCSS = ["css/custom.css"]
 
 [taxonomies]
-  tag = "tags"
-  category = "categories"
-  series = "series"
+  section   = "sections"
+  topic     = "topics"
+  presenter = "presenters"
+  tag       = "tags"
+  category  = "categories"
+  series    = "series"
 
 #🟦 Column 1 — Top‑Level Menus
 
@@ -53,10 +58,10 @@ customCSS = ["css/custom.css"]
     weight = 3 
 
  [[menu.main]]
-    name = "Improvement"
-    url = "/improvement/"
+    name = "Leadership"
+    url = "/leadership/"
     weight = 4
-    identifier = "improvement"
+    identifier = "leadership"
 
   [[menu.main]]
     name = "Posts / Blog"
@@ -70,7 +75,7 @@ customCSS = ["css/custom.css"]
     weight = 6
     identifier = "about"
 
-#🟦 Column 2 — Dropdowns Under IT - Info. Tech.
+#🟦 Menu Column 2 — Dropdowns Under IT - Info. Tech.
 
   [[menu.main]]
     name = "Environment"
@@ -142,7 +147,7 @@ customCSS = ["css/custom.css"]
     weight = 10
     identifier = "tutorials"
 
-#🟦 Column 2 — Dropdowns Under ALM Mag
+#🟦 Menu Column 3 — Dropdowns Under ALM Mag
 
   [[menu.main]]
     name = "Issue 1"
@@ -180,41 +185,41 @@ customCSS = ["css/custom.css"]
     weight = 5
     identifier = "issue-5"
 
-#🟦 Column 2 — Dropdowns Under Improvement
+#🟦 Menu Column 4 — Dropdowns Under Leadership
 
   [[menu.main]]
     name = "Personal Improvement"
-    url = "/improvement/personal/"
-    parent = "improvement"
+    url = "/leadership/personal/"
+    parent = "leadership"
     weight = 1
     identifier = "personal"
 
   [[menu.main]]
     name = "Resume"
-    url = "/improvement/resume/"
-    parent = "improvement"
+    url = "/leadership/resume/"
+    parent = "leadership"
     weight = 2
     identifier = "resume"
 
   [[menu.main]]
-    name = "LinkedIn"
-    url = "/improvement/linkedin/"
-    parent = "improvement"
+    name = "Career Development"
+    url = "/leadership/career/"
+    parent = "leadership"
     weight = 3
-    identifier = "linkedin"
+    identifier = "career"
 
   [[menu.main]]
-    name = "Managerial"
-    url = "/improvement/managerial/"
-    parent = "improvement"
+    name = "People Management"
+    url = "/leadership/people/"
+    parent = "leadership"
     weight = 4
-    identifier = "managerial"
+    identifier = "people"
 
-#🟦 Column 2 — Dropdowns Under Posts/Blogs
+#🟦 Menu Column 5 — Dropdowns Under Posts/Blogs
 
-#🟦 Column 2 — Dropdowns About
+#🟦 Menu Column 6 — Dropdowns About
 
-#🟦 Column 3 — Deep Dropdowns Under Environment
+#🟦 Column 2.1 — Deep Dropdowns Under Environment
 
   [[menu.main]]
     name = "Platform"
@@ -240,7 +245,7 @@ customCSS = ["css/custom.css"]
     parent = "environment"
     weight = 4
 
-#🟦 Column 3 — Deep Dropdowns Under OS
+#🟦 Column 2.2 — Deep Dropdowns Under OS
 
   [[menu.main]]
     name = "Windows"
@@ -260,7 +265,7 @@ customCSS = ["css/custom.css"]
     parent = "os"
     weight = 3
 
-#🟦 Column 3 — Deep Dropdowns Under AI
+#🟦 Column 2.3 — Deep Dropdowns Under AI
 
   [[menu.main]]
     name = "ChatBots"
@@ -280,7 +285,7 @@ customCSS = ["css/custom.css"]
     parent = "ai"
     weight = 3
 
-#🟦 Column 3 — Deep Dropdowns Under DevOps
+#🟦 Column 2.4 — Deep Dropdowns Under DevOps
 
   [[menu.main]]
     name = "CI/CD"
@@ -300,7 +305,7 @@ customCSS = ["css/custom.css"]
     parent = "devops"
     weight = 3
 
-#🟦 Column 3 — Deep Dropdowns Under Cloud
+#🟦 Column 2.5 — Deep Dropdowns Under Cloud
 
   [[menu.main]]
     name = "Azure"
@@ -326,7 +331,7 @@ customCSS = ["css/custom.css"]
     parent = "cloud"
     weight = 4
 
-#🟦 Column 3 — Deep Dropdowns Under Security
+#🟦 Column 2.6 — Deep Dropdowns Under Security
 
   [[menu.main]]
     name = "Code"
@@ -346,7 +351,7 @@ customCSS = ["css/custom.css"]
     parent = "security"
     weight = 3
 
-#🟦 Column 3 — Deep Dropdowns Under IaC
+#🟦 Column 2.7 — Deep Dropdowns Under IaC
 
   [[menu.main]]
     name = "Terraform"
@@ -366,7 +371,7 @@ customCSS = ["css/custom.css"]
     parent = "iac"
     weight = 3
 
-#🟦 Column 3 — Deep Dropdowns Under Containers
+#🟦 Column 2.8 — Deep Dropdowns Under Containers
 
   [[menu.main]]
     name = "Docker"
@@ -380,7 +385,7 @@ customCSS = ["css/custom.css"]
     parent = "containers"
     weight = 2
 
-#🟦 Column 3 — Deep Dropdowns Under Tools & Apps
+#🟦 Column 2.9 — Deep Dropdowns Under Tools & Apps
 
   [[menu.main]]
     name = "HUGO"
@@ -400,7 +405,7 @@ customCSS = ["css/custom.css"]
     parent = "tools-apps"
     weight = 3
 
-#🟦 Column 3 — Deep Dropdowns Under Tutorials
+#🟦 Column 2.10 — Deep Dropdowns Under Tutorials
 
   [[menu.main]]
     name = "[potentially many]"
@@ -408,12 +413,12 @@ customCSS = ["css/custom.css"]
     parent = "tutorials"
     weight = 1
 	
-#🟦 Column 3 — Deep Dropdowns Under Personal
+#🟦 Column 4 — Deep Dropdowns Under Personal
 
-#🟦 Column 3 — Deep Dropdowns Under Resume
+#🟦 Column 4 — Deep Dropdowns Under Resume
 
-#🟦 Column 3 — Deep Dropdowns Under LinkedIn
+#🟦 Column 4 — Deep Dropdowns Under Career
 
-#🟦 Column 3 — Deep Dropdowns Under Managerial
+#🟦 Column 4 — Deep Dropdowns Under People
 
-#🟦 Column 3 — Deep Dropdowns Under Opinion/research
+#🟦 Column 4 — Deep Dropdowns Under Opinion

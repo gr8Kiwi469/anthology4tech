@@ -1,0 +1,15 @@
+{{ define "main" }}
+
+  {{/* Optional PH7 mesh background */}}
+  <div class="relative">
+    <div class="absolute inset-0 opacity-[0.06] pointer-events-none">
+      {{ partial "mesh.html" (dict "type" "coming-attractions") }}
+    </div>
+
+    <div class="relative z-10">
+      {{ partial "ph7/ph7-part9-full.html" . }}
+    </div>
+  </div>
+
+{{ end }}
+

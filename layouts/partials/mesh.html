@@ -1,0 +1,77 @@
+{{ $type := .type | default "header" }}
+
+<div class="absolute inset-0 pointer-events-none">
+
+  <!-- PH6.6 Gradient Tint Layer -->
+  {{ if eq $type "devops" }}
+    <div class="absolute inset-0 opacity-[0.22]
+         bg-[radial-gradient(circle_at_25%_25%,rgba(0,120,212,0.45),transparent_60%),
+            radial-gradient(circle_at_75%_75%,rgba(0,153,188,0.45),transparent_60%)]">
+    </div>
+
+  {{ else if eq $type "security" }}
+    <div class="absolute inset-0 opacity-[0.22]
+         bg-[radial-gradient(circle_at_25%_25%,rgba(209,52,56,0.45),transparent_60%),
+            radial-gradient(circle_at_75%_75%,rgba(194,57,179,0.45),transparent_60%)]">
+    </div>
+
+  {{ else if eq $type "infrastructure" }}
+    <div class="absolute inset-0 opacity-[0.22]
+         bg-[radial-gradient(circle_at_25%_25%,rgba(93,90,88,0.45),transparent_60%),
+            radial-gradient(circle_at_75%_75%,rgba(0,120,212,0.45),transparent_60%)]">
+    </div>
+
+  {{ else if eq $type "ai" }}
+    <div class="absolute inset-0 opacity-[0.22]
+         bg-[radial-gradient(circle_at_25%_25%,rgba(136,108,228,0.45),transparent_60%),
+            radial-gradient(circle_at_75%_75%,rgba(227,0,140,0.45),transparent_60%)]">
+    </div>
+
+  {{ else if eq $type "tools" }}
+    <div class="absolute inset-0 opacity-[0.22]
+         bg-[radial-gradient(circle_at_25%_25%,rgba(0,153,188,0.45),transparent_60%),
+            radial-gradient(circle_at_75%_75%,rgba(0,120,212,0.45),transparent_60%)]">
+    </div>
+
+  {{ else if eq $type "leadership" }}
+    <div class="absolute inset-0 opacity-[0.22]
+         bg-[radial-gradient(circle_at_25%_25%,rgba(194,57,179,0.45),transparent_60%),
+            radial-gradient(circle_at_75%_75%,rgba(168,85,247,0.45),transparent_60%)]">
+    </div>
+
+  {{ else if eq $type "coming-attractions" }}
+    <div class="absolute inset-0 opacity-[0.22]
+         bg-[radial-gradient(circle_at_25%_25%,rgba(124,58,237,0.45),transparent_60%),
+            radial-gradient(circle_at_75%_75%,rgba(34,197,94,0.45),transparent_60%)]">
+    </div>
+
+  {{ else if eq $type "article" }}
+    <div class="absolute inset-0 opacity-[0.16]
+         bg-[radial-gradient(circle_at_30%_20%,rgba(168,85,247,0.35),transparent_60%),
+            radial-gradient(circle_at_70%_80%,rgba(59,130,246,0.35),transparent_60%)]">
+    </div>
+
+  {{ else }}
+    <div class="absolute inset-0 opacity-[0.18]
+         bg-[radial-gradient(circle_at_30%_20%,rgba(168,85,247,0.45),transparent_60%),
+            radial-gradient(circle_at_70%_80%,rgba(59,130,246,0.45),transparent_60%)]">
+    </div>
+  {{ end }}
+
+  <!-- Node-Link Mesh Geometry -->
+  <div class="absolute inset-0 opacity-[0.20]">
+    <svg viewBox="0 0 1200 400" class="w-full h-full stroke-white/20 fill-white/10">
+      <circle cx="120" cy="80" r="6" />
+      <circle cx="320" cy="140" r="6" />
+      <circle cx="540" cy="60" r="6" />
+      <circle cx="760" cy="130" r="6" />
+      <circle cx="980" cy="90" r="6" />
+
+      <line x1="120" y1="80" x2="320" y2="140" stroke-width="2"/>
+      <line x1="320" y1="140" x2="540" y1="60" stroke-width="2"/>
+      <line x1="540" y1="60" x2="760" y1="130" stroke-width="2"/>
+      <line x1="760" y1="130" x2="980" y1="90" stroke-width="2"/>
+    </svg>
+  </div>
+
+</div>

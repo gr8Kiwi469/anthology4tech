@@ -1,0 +1,38 @@
+{{ define "main" }}
+
+<div class="page">
+
+  <div class="relative">
+    {{ partial "mesh.html" (dict "type" .Section) }}
+  </div>
+
+  <header>
+    <div class="meta-bar">
+      {{ with .Section }}
+        <span class="meta-label">Section:</span> {{ . }} &nbsp;•&nbsp;
+      {{ end }}
+
+      {{ with .Params.topic }}
+        <span class="meta-label">Topic:</span> {{ . }} &nbsp;•&nbsp;
+      {{ end }}
+
+      {{ with .Params.presenter }}
+        <span class="meta-label">Presenter:</span>
+        <a href="{{ (printf "/presenters/%s" .) | relURL }}">{{ . }}</a>
+        &nbsp;•&nbsp;
+      {{ end }}
+
+      <span class="meta-label">Published:</span> {{ .Date.Format "2006-01-02" }}
+    </div>
+
+    <h1 class="article-title">{{ .Title }}</h1>
+    <div class="article-accent"></div>
+  </header>
+
+  <article class="article-body prose prose-invert max-w-none">
+    {{ .Content }}
+  </article>
+
+</div>
+
+{{ end }}

@@ -1,0 +1,33 @@
+{{ define "main" }}
+
+{{ $sectionColors := dict
+  "devops"        "#0078D4"
+  "security"      "#D13438"
+  "infrastructure" "#5D5A58"
+  "ai"            "#886CE4"
+  "tools"         "#0099BC"
+  "leadership"    "#C239B3"
+}}
+{{ $sectionColor := index $sectionColors .Section | default "#A855F7" }}
+
+<div class="page">
+
+  <header class="section-header relative">
+    {{ partial "mesh.html" (dict "type" "section") }}
+
+    <h1 class="section-title">{{ .Title }}</h1>
+
+    {{ with .Params.description }}
+      <p class="section-description">{{ . }}</p>
+    {{ end }}
+  </header>
+
+  <section class="card-grid">
+    {{ range .Pages }}
+      {{ partial "card.html" . }}
+    {{ end }}
+  </section>
+
+</div>
+
+{{ end }}

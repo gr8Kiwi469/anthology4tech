@@ -1,0 +1,39 @@
+{{/* PH7 Part 9 – Diagnostic Skeleton
+     Minimal scaffolding, safe to inspect and extend.
+     Include via: {{ partial "ph7/ph7-part9-skeleton.html" . }}
+*/}}
+
+{{ $ctx := . }}
+{{ if not $ctx }}
+  {{/* No context – do nothing */}}
+  {{ return }}
+{{ end }}
+
+{{/* Basic Fluent UI‑style header only, no data binding */}}
+<style>
+  .ph7-part9-skeleton-header {
+    padding: 1rem 0;
+    border-bottom: 1px dashed rgba(148, 163, 184, 0.45);
+    margin-bottom: 1rem;
+  }
+  .ph7-part9-skeleton-title {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #E5E7EB;
+  }
+  .ph7-part9-skeleton-subtitle {
+    font-size: 0.85rem;
+    color: #9CA3AF;
+    margin-top: 0.35rem;
+  }
+</style>
+
+<div class="ph7-part9-skeleton-header">
+  <div class="ph7-part9-skeleton-title">
+    PH7 Part 9 · Diagnostic Skeleton
+  </div>
+  <div class="ph7-part9-skeleton-subtitle">
+    This skeleton confirms placement and rendering. No pipeline binding, no preview logic.
+    Swap to <code>ph7-part9-full.html</code> when ready.
+  </div>
+</div>
