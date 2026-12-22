@@ -20,7 +20,7 @@
 
   <!-- Summary -->
   <p class="relative z-10 text-white/70 text-sm mb-4">
-    {{ .Summary }}
+    {{ with .Description }}{{ . }}{{ else }}{{ .Summary }}{{ end }}
   </p>
 
   <!-- Footer -->
@@ -42,3 +42,4 @@
     </a>
   </div>
 </div>
+
