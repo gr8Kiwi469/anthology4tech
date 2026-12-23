@@ -30,7 +30,7 @@
     e.preventDefault();
     var url = a.pathname;
     if (cache[url]) return show(url, cache[url]);
-    fetch(url).then(function (r) { if (!r.ok) throw 0; return r.text(); }).then(function (html) {
+    fetch(url, { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw 0; return r.text(); }).then(function (html) {
       var doc = new DOMParser().parseFromString(html, 'text/html');
       var node = doc.querySelector('.a4t-article .article-body') || doc.querySelector('main article') || doc.querySelector('main') || doc.body;
       node.querySelectorAll('script').forEach(function (s) { s.remove(); });

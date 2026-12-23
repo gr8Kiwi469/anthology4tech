@@ -1,5 +1,5 @@
 ---
-title: "Kubernetes Notes - From Basics to Practical Concepts"
+title: "Kubernetes Notes - From Basics to Practical Concepts (Updated Post)"
 EntryId: "20260729_225256_Kubernetes_Notes"
 BatchId: "26-07_e2e"
 Section: "cloud"
