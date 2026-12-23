@@ -68,3 +68,25 @@ footer.footer .footer__content p:first-of-type {
 .a4t-card { margin-bottom: 1.1rem; }
 .a4t-card h2 { font-size: 1.25rem; font-weight: 600; margin: 0; }
 .a4t-card p { margin: 0.15rem 0 0; font-size: 0.9rem; opacity: 0.7; }
+
+/* Article page: muted description under title */
+.a4t-article .article-summary {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  opacity: 0.6;
+  margin-top: 0.25rem;
+  margin-bottom: 1.5rem;
+}
+
+/* Article page: links in body look like links */
+.a4t-article .article-body a {
+  color: #7dd3fc;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  font-weight: 500;
+}
+.a4t-article .article-body a:hover {
+  color: #bae6fd;
+  text-decoration-thickness: 2px;
+}
