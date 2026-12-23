@@ -1,4 +1,4 @@
-﻿---
+---
 title: "25 Cloud Computing Terms to Know ex Day 1"
 slug: 25-cloud-computing-terms-to-know-ex-day-1
 date: "2025-12-21T14:27:24-07:00"
@@ -23,9 +23,3 @@ ical-pm-to-understand-activity-7407448909800927232-efL_?utm_source=share
 nical-pm-to-understand-activity-7407448909800927232-efL_?utm_source=share&
 utm_medium=member_android&rcm=ACoAAAHyN-gBAKJMkefc4iLPau4P0jmXe9XDXi8>
 &utm_medium=member_android&rcm=ACoAAAHyN-gBAKJMkefc4iLPau4P0jmXe9XDXi8 
-
-Sent from my T-Mobile 5G Device
-Get Outlook for Android <https://aka.ms/AAb9ysg> 
-
-
-

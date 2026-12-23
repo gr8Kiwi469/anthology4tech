@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Kubernetes vs Docker"
 slug: kubernetes-vs-docker
 date: "2025-12-09T08:42:12-07:00"
@@ -23,9 +23,3 @@ ivity-7401945969539485697-pI4p?utm_source=share
 tivity-7401945969539485697-pI4p?utm_source=share&utm_medium=member_android
 &rcm=ACoAAAHyN-gBAKJMkefc4iLPau4P0jmXe9XDXi8>
 &utm_medium=member_android&rcm=ACoAAAHyN-gBAKJMkefc4iLPau4P0jmXe9XDXi8 
-
-Sent from my T-Mobile 5G Device
-Get Outlook for Android <https://aka.ms/AAb9ysg> 
-
-
-

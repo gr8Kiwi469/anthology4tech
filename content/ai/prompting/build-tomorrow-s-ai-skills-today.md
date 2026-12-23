@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Build Tomorrow's AI Skills, Today"
 slug: build-tomorrow-s-ai-skills-today
 date: "2025-12-10T15:40:05-07:00"
@@ -23,9 +23,3 @@ i-learning-platform-activity-7404116781105106967-BdBL?utm_source=share
 ai-learning-platform-activity-7404116781105106967-BdBL?utm_source=share&ut
 m_medium=member_android&rcm=ACoAAAHyN-gBAKJMkefc4iLPau4P0jmXe9XDXi8>
 &utm_medium=member_android&rcm=ACoAAAHyN-gBAKJMkefc4iLPau4P0jmXe9XDXi8 
-
-Sent from my T-Mobile 5G Device
-Get Outlook for Android <https://aka.ms/AAb9ysg> 
-
-
-

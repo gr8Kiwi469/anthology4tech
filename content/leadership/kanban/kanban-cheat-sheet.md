@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Kanban Cheat Sheet"
 slug: kanban-cheat-sheet
 date: "2025-12-15T12:28:58-07:00"
@@ -23,9 +23,3 @@ he-true-power-of-kanban-activity-7401467095974395904-bhKB?utm_source=share
 the-true-power-of-kanban-activity-7401467095974395904-bhKB?utm_source=shar
 e&utm_medium=member_android&rcm=ACoAAAHyN-gBAKJMkefc4iLPau4P0jmXe9XDXi8>
 &utm_medium=member_android&rcm=ACoAAAHyN-gBAKJMkefc4iLPau4P0jmXe9XDXi8 
-
-Sent from my T-Mobile 5G Device
-Get Outlook for Android <https://aka.ms/AAb9ysg> 
-
-
-

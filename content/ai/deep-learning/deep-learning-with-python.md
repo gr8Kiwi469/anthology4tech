@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Deep Learning With Python"
 slug: deep-learning-with-python
 date: "2025-12-21T14:37:27-07:00"
@@ -23,9 +23,3 @@ jASt?utm_source=share
 -jASt?utm_source=share&utm_medium=member_android&rcm=ACoAAAHyN-gBAKJMkefc4
 iLPau4P0jmXe9XDXi8>
 &utm_medium=member_android&rcm=ACoAAAHyN-gBAKJMkefc4iLPau4P0jmXe9XDXi8 
-
-Sent from my T-Mobile 5G Device
-Get Outlook for Android <https://aka.ms/AAb9ysg> 
-
-
-

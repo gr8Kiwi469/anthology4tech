@@ -1,4 +1,4 @@
-﻿---
+---
 title: "DevOps Roadmap"
 slug: devops-roadmap
 date: "2025-12-09T08:45:05-07:00"
@@ -23,9 +23,3 @@ oud-activity-7403288994882707457-MVd5?utm_source=share
 loud-activity-7403288994882707457-MVd5?utm_source=share&utm_medium=member_
 android&rcm=ACoAAAHyN-gBAKJMkefc4iLPau4P0jmXe9XDXi8>
 &utm_medium=member_android&rcm=ACoAAAHyN-gBAKJMkefc4iLPau4P0jmXe9XDXi8 
-
-Sent from my T-Mobile 5G Device
-Get Outlook for Android <https://aka.ms/AAb9ysg> 
-
-
-

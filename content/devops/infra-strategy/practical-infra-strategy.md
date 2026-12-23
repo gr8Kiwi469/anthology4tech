@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Practical Infra Strategy"
 slug: practical-infra-strategy
 date: "2025-12-15T12:53:42-07:00"
@@ -23,9 +23,3 @@ orm-azuredevops-activity-7404957492096589825-gkdk?utm_source=share
 form-azuredevops-activity-7404957492096589825-gkdk?utm_source=share&utm_me
 dium=member_android&rcm=ACoAAAHyN-gBAKJMkefc4iLPau4P0jmXe9XDXi8>
 &utm_medium=member_android&rcm=ACoAAAHyN-gBAKJMkefc4iLPau4P0jmXe9XDXi8 
-
-Sent from my T-Mobile 5G Device
-Get Outlook for Android <https://aka.ms/AAb9ysg> 
-
-
-

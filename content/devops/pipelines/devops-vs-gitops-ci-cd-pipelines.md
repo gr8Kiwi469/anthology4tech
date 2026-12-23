@@ -1,4 +1,4 @@
-﻿---
+---
 title: "DevOps vs GitOps CI-CD Pipelines"
 slug: devops-vs-gitops-ci-cd-pipelines
 date: "2025-12-21T14:27:22-07:00"
@@ -23,9 +23,3 @@ s-devops-activity-7407745393242984448-hMVu?utm_source=share
 ps-devops-activity-7407745393242984448-hMVu?utm_source=share&utm_medium=me
 mber_android&rcm=ACoAAAHyN-gBAKJMkefc4iLPau4P0jmXe9XDXi8>
 &utm_medium=member_android&rcm=ACoAAAHyN-gBAKJMkefc4iLPau4P0jmXe9XDXi8 
-
-Sent from my T-Mobile 5G Device
-Get Outlook for Android <https://aka.ms/AAb9ysg> 
-
-
-
