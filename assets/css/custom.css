@@ -57,3 +57,14 @@ footer.footer .footer__content p:first-of-type {
     -webkit-box-orient: vertical;
     overflow: hidden;
 }
+
+/* Home page (Atelier-style) */
+.a4t-hero { text-align: center; padding: 2.5rem 0 1rem; }
+.a4t-hero h1 { font-size: 2.8rem; font-weight: 800; margin: 0; }
+.a4t-tagline { font-size: 1.15rem; margin: 0.5rem auto 0; max-width: 46rem; opacity: 0.85; }
+.a4t-intro { max-width: 46rem; margin: 2rem auto; }
+.a4t-links { margin-top: 0.75rem; }
+.a4t-sections { max-width: 46rem; margin: 0 auto 3rem; }
+.a4t-card { margin-bottom: 1.1rem; }
+.a4t-card h2 { font-size: 1.25rem; font-weight: 600; margin: 0; }
+.a4t-card p { margin: 0.15rem 0 0; font-size: 0.9rem; opacity: 0.7; }
