@@ -90,3 +90,59 @@ footer.footer .footer__content p:first-of-type {
   color: #bae6fd;
   text-decoration-thickness: 2px;
 }
+
+/* Footer popup (Disclaimer / How it works / Contact) */
+#a4t-modal {
+  width: min(720px, 92vw);
+  max-height: 85vh;
+  overflow-y: auto;
+  padding: 1.25rem 1.5rem;
+  border: 1px solid rgba(255,255,255,.15);
+  border-radius: 12px;
+  background: #0f172a;
+  color: #e2e8f0;
+}
+#a4t-modal::backdrop { background: rgba(0,0,0,.6); }
+#a4t-modal .a4t-modal-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem; }
+#a4t-modal h2 { font-size: 1.4rem; margin: 0; }
+#a4t-modal-close { background: none; border: 0; color: inherit; font-size: 1.8rem; line-height: 1; cursor: pointer; }
+#a4t-modal-body { line-height: 1.7; }
+#a4t-modal-body h1 { display: none; }
+#a4t-modal-body a, #a4t-modal .a4t-modal-foot a { color: #7dd3fc; text-decoration: underline; text-underline-offset: 3px; }
+#a4t-modal .a4t-modal-foot { margin-top: 1.25rem; font-size: .85rem; opacity: .7; }
+
+/* Footer link styling */
+#site-footer .legal-links a {
+  color: #7dd3fc;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+#site-footer .legal-links a:hover { color: #bae6fd; text-decoration-thickness: 2px; }
+#site-footer .legal-links strong { color: #e2e8f0; letter-spacing: .02em; }
+
+/* Popup content formatting */
+#a4t-modal .a4t-modal-head { border-bottom: 1px solid rgba(255,255,255,.15); padding-bottom: .75rem; }
+#a4t-modal .a4t-modal-head h2 { font-size: 1.6rem; font-weight: 700; }
+#a4t-modal #a4t-modal-body h2 {
+  font-size: 1.3rem; font-weight: 700; margin: 1.75rem 0 .6rem;
+  padding-bottom: .3rem; border-bottom: 1px solid rgba(255,255,255,.1); color: #f1f5f9;
+}
+#a4t-modal #a4t-modal-body h3 { font-size: 1.1rem; font-weight: 650; margin: 1.25rem 0 .4rem; color: #f1f5f9; }
+#a4t-modal #a4t-modal-body p { margin: 0 0 .85rem; }
+#a4t-modal #a4t-modal-body ul { list-style: disc; padding-left: 1.4rem; margin: 0 0 1rem; }
+#a4t-modal #a4t-modal-body ol { list-style: decimal; padding-left: 1.4rem; margin: 0 0 1rem; }
+#a4t-modal #a4t-modal-body li { margin-bottom: .35rem; }
+#a4t-modal #a4t-modal-body strong { font-weight: 700; color: #f1f5f9; }
+
+/* Full-page article/legal typography */
+.a4t-article .article-header h1 { font-size: 2.2rem; font-weight: 700; margin-bottom: .5rem; }
+.a4t-article .article-body h2 {
+  font-size: 1.4rem; font-weight: 700; margin: 2rem 0 .6rem;
+  padding-bottom: .3rem; border-bottom: 1px solid rgba(255,255,255,.12);
+}
+.a4t-article .article-body h3 { font-size: 1.15rem; font-weight: 650; margin: 1.4rem 0 .4rem; }
+.a4t-article .article-body p { margin: 0 0 1rem; }
+.a4t-article .article-body ul { list-style: disc; padding-left: 1.5rem; margin: 0 0 1rem; }
+.a4t-article .article-body ol { list-style: decimal; padding-left: 1.5rem; margin: 0 0 1rem; }
+.a4t-article .article-body li { margin-bottom: .35rem; }
+.a4t-article .article-body strong { font-weight: 700; }
