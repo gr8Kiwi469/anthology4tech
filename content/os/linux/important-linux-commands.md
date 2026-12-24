@@ -2,12 +2,13 @@
 title: "Important Linux Commands"
 slug: important-linux-commands
 date: "2025-12-21T14:23:05-07:00"
-presenter: ""
+presenter: "Aamir Tamuri"
 source: "Email"
-source_url: ""
+source_url: "https://www.linkedin.com/posts/aamir-tamuri-491244349_if-you-work-in-cloud-or-devops-and-dont-activity-7407433713648603136-3xyh"
 tags: []
-summary: "https://www.linkedin.com/posts/aamir-tamuri-491244349_if-you-work-in-cloud"
+summary: "Aamir Tamuri says Linux underpins cloud and DevOps work, and lists the important commands to know."
 draft: false
+link_only: true
 toc: true
 image_urls: []
 animated_image_urls: []
@@ -17,9 +18,5 @@ other_media_urls: []
 section: os
 topic: linux
 ---
-https://www.linkedin.com/posts/aamir-tamuri-491244349_if-you-work-in-cloud
--or-devops-and-dont-activity-7407433713648603136-3xyh?utm_source=share
-<https://www.linkedin.com/posts/aamir-tamuri-491244349_if-you-work-in-clou
-d-or-devops-and-dont-activity-7407433713648603136-3xyh?utm_source=share&ut
-m_medium=member_android&rcm=ACoAAAHyN-gBAKJMkefc4iLPau4P0jmXe9XDXi8>
-&utm_medium=member_android&rcm=ACoAAAHyN-gBAKJMkefc4iLPau4P0jmXe9XDXi8 
+
+Original post: [View on LinkedIn](https://www.linkedin.com/posts/aamir-tamuri-491244349_if-you-work-in-cloud-or-devops-and-dont-activity-7407433713648603136-3xyh)

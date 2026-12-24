@@ -8,6 +8,7 @@ source_url: "https://www.linkedin.com/posts/lisa-crosbie_i-am-very-pleased-to-an
 tags: []
 summary: "Lisa Crosbie announces her book on building agents with Microsoft Copilot Studio."
 draft: false
+link_only: true
 toc: true
 image_urls: []
 animated_image_urls: []

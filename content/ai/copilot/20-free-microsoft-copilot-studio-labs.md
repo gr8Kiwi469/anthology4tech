@@ -2,12 +2,13 @@
 title: "20+ FREE Microsoft CoPilot Studio Labs"
 slug: 20-free-microsoft-copilot-studio-labs
 date: "2025-12-21T14:18:53-07:00"
-presenter: ""
+presenter: "Jack Rowbotham"
 source: "Email"
-source_url: ""
+source_url: "https://www.linkedin.com/posts/jackrowbotham_ai-microsoft-copilotstudio-activity-7407473272499474433-IzVf"
 tags: []
-summary: "https://www.linkedin.com/posts/jackrowbotham_ai-microsoft-copilotstudio-ac"
+summary: "Jack Rowbotham points to 20+ free hands-on Microsoft Copilot Studio labs, organized into learning journeys by role and skill level."
 draft: false
+link_only: true
 toc: true
 image_urls: []
 animated_image_urls: []
@@ -17,9 +18,5 @@ other_media_urls: []
 section: ai
 topic: copilot
 ---
-https://www.linkedin.com/posts/jackrowbotham_ai-microsoft-copilotstudio-ac
-tivity-7407473272499474433-IzVf?utm_source=share
-<https://www.linkedin.com/posts/jackrowbotham_ai-microsoft-copilotstudio-a
-ctivity-7407473272499474433-IzVf?utm_source=share&utm_medium=member_androi
-d&rcm=ACoAAAHyN-gBAKJMkefc4iLPau4P0jmXe9XDXi8>
-&utm_medium=member_android&rcm=ACoAAAHyN-gBAKJMkefc4iLPau4P0jmXe9XDXi8 
+
+Original post: [View on LinkedIn](https://www.linkedin.com/posts/jackrowbotham_ai-microsoft-copilotstudio-activity-7407473272499474433-IzVf)

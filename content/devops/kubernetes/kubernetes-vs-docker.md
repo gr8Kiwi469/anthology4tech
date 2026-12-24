@@ -2,12 +2,13 @@
 title: "Kubernetes vs Docker"
 slug: kubernetes-vs-docker
 date: "2025-12-09T08:42:12-07:00"
-presenter: ""
+presenter: "Ahmed Fakhfakh"
 source: "Email"
-source_url: ""
+source_url: "https://www.linkedin.com/posts/ahmed-fakhfakh_kubernetes-docker-devops-activity-7401945969539485697-pI4p"
 tags: []
-summary: "https://www.linkedin.com/posts/ahmed-fakhfakh_kubernetes-docker-devops-act"
+summary: "Ahmed Fakhfakh illustrates Kubernetes vs Docker: how containers are built and how Kubernetes schedules and manages them across a cluster."
 draft: false
+link_only: true
 toc: true
 image_urls: []
 animated_image_urls: []
@@ -17,9 +18,5 @@ other_media_urls: []
 section: devops
 topic: kubernetes
 ---
-https://www.linkedin.com/posts/ahmed-fakhfakh_kubernetes-docker-devops-act
-ivity-7401945969539485697-pI4p?utm_source=share
-<https://www.linkedin.com/posts/ahmed-fakhfakh_kubernetes-docker-devops-ac
-tivity-7401945969539485697-pI4p?utm_source=share&utm_medium=member_android
-&rcm=ACoAAAHyN-gBAKJMkefc4iLPau4P0jmXe9XDXi8>
-&utm_medium=member_android&rcm=ACoAAAHyN-gBAKJMkefc4iLPau4P0jmXe9XDXi8 
+
+Original post: [View on LinkedIn](https://www.linkedin.com/posts/ahmed-fakhfakh_kubernetes-docker-devops-activity-7401945969539485697-pI4p)

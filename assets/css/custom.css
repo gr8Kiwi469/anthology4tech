@@ -146,3 +146,26 @@ footer.footer .footer__content p:first-of-type {
 .a4t-article .article-body ol { list-style: decimal; padding-left: 1.5rem; margin: 0 0 1rem; }
 .a4t-article .article-body li { margin-bottom: .35rem; }
 .a4t-article .article-body strong { font-weight: 700; }
+
+/* Section card footer: link left, tags flush right */
+.a4t-card-foot {
+  position: relative; z-index: 10;
+  display: flex; align-items: center; justify-content: space-between;
+  flex-wrap: wrap; gap: .5rem .75rem; font-size: .75rem;
+}
+.a4t-card-tags { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: .4rem; margin-left: auto; }
+.a4t-tag { padding: .1rem .6rem; border: 1px solid rgba(255,255,255,.25); border-radius: 999px; color: rgba(255,255,255,.75); }
+.a4t-card-orig a, .a4t-card-more { color: #7dd3fc; text-decoration: underline; text-underline-offset: 3px; }
+.a4t-card-orig a:hover, .a4t-card-more:hover { color: #bae6fd; }
+
+/* Card bottom row: original line spacing restored */
+.a4t-card .a4t-card-foot { line-height: normal; row-gap: .5rem; }
+
+/* Remove mesh dots from cards */
+.a4t-card > div.absolute { display: none; }
+
+/* Remove mesh node/line dots everywhere (colored glow gradients stay) */
+.mesh svg { display: none !important; }
+
+/* Remove node-link mesh dots (svg inside mesh.html) */
+.absolute.inset-0 > svg.w-full.h-full { display: none !important; }

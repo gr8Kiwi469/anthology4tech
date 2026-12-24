@@ -2,12 +2,13 @@
 title: "How to Create an M365 CoPilot Agent"
 slug: how-to-create-an-m365-copilot-agent
 date: "2025-12-21T14:31:19-07:00"
-presenter: ""
+presenter: "Tim Warner"
 source: "Email"
-source_url: ""
+source_url: "https://www.linkedin.com/posts/timothywarner_m365copilot-copilotstudio-aiagents-activity-7407808227460952064-jxX0"
 tags: []
-summary: "https://www.linkedin.com/posts/timothywarner_m365copilot-copilotstudio-aia"
+summary: "Tim Warner on why M365 Copilot agents are really custom GPTs, and what Copilot Studio adds: tool calling, MCP and sub-agent orchestration."
 draft: false
+link_only: true
 toc: true
 image_urls: []
 animated_image_urls: []
@@ -17,9 +18,5 @@ other_media_urls: []
 section: ai
 topic: copilot
 ---
-https://www.linkedin.com/posts/timothywarner_m365copilot-copilotstudio-aia
-gents-activity-7407808227460952064-jxX0?utm_source=share
-<https://www.linkedin.com/posts/timothywarner_m365copilot-copilotstudio-ai
-agents-activity-7407808227460952064-jxX0?utm_source=share&utm_medium=membe
-r_android&rcm=ACoAAAHyN-gBAKJMkefc4iLPau4P0jmXe9XDXi8>
-&utm_medium=member_android&rcm=ACoAAAHyN-gBAKJMkefc4iLPau4P0jmXe9XDXi8 
+
+Original post: [View on LinkedIn](https://www.linkedin.com/posts/timothywarner_m365copilot-copilotstudio-aiagents-activity-7407808227460952064-jxX0)

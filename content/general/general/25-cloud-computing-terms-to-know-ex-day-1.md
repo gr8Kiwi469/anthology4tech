@@ -2,12 +2,13 @@
 title: "25 Cloud Computing Terms to Know ex Day 1"
 slug: 25-cloud-computing-terms-to-know-ex-day-1
 date: "2025-12-21T14:27:24-07:00"
-presenter: ""
+presenter: "Jesus Romero"
 source: "Email"
-source_url: ""
+source_url: "https://www.linkedin.com/posts/jesus-romero-pm_you-dont-need-to-be-a-technical-pm-to-understand-activity-7407448909800927232-efL_"
 tags: []
-summary: "https://www.linkedin.com/posts/jesus-romero-pm_you-dont-need-to-be-a-techn"
+summary: "Jesus Romero says project managers do not need to be technical but do need cloud literacy, and shares 25 cloud terms to know."
 draft: false
+link_only: true
 toc: true
 image_urls: []
 animated_image_urls: []
@@ -17,9 +18,5 @@ other_media_urls: []
 section: general
 topic: general
 ---
-https://www.linkedin.com/posts/jesus-romero-pm_you-dont-need-to-be-a-techn
-ical-pm-to-understand-activity-7407448909800927232-efL_?utm_source=share
-<https://www.linkedin.com/posts/jesus-romero-pm_you-dont-need-to-be-a-tech
-nical-pm-to-understand-activity-7407448909800927232-efL_?utm_source=share&
-utm_medium=member_android&rcm=ACoAAAHyN-gBAKJMkefc4iLPau4P0jmXe9XDXi8>
-&utm_medium=member_android&rcm=ACoAAAHyN-gBAKJMkefc4iLPau4P0jmXe9XDXi8 
+
+Original post: [View on LinkedIn](https://www.linkedin.com/posts/jesus-romero-pm_you-dont-need-to-be-a-technical-pm-to-understand-activity-7407448909800927232-efL_)

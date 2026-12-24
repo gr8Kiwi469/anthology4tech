@@ -4,10 +4,11 @@ slug: ai-prompting-is-broken
 date: "2025-12-21T14:31:41-07:00"
 presenter: ""
 source: "Email"
-source_url: ""
+source_url: "https://www.linkedin.com/posts/not-the-f1-driver-liam-lawson_ai-prompting-is-broken-ugcPost-7406687198663639040-O4RK"
 tags: []
-summary: "https://www.linkedin.com/posts/not-the-f1-driver-liam-lawson_ai-prompting-"
+summary: ""
 draft: false
+link_only: true
 toc: true
 image_urls: []
 animated_image_urls: []
@@ -17,9 +18,5 @@ other_media_urls: []
 section: ai
 topic: prompting
 ---
-https://www.linkedin.com/posts/not-the-f1-driver-liam-lawson_ai-prompting-
-is-broken-ugcPost-7406687198663639040-O4RK?utm_source=share
-<https://www.linkedin.com/posts/not-the-f1-driver-liam-lawson_ai-prompting
--is-broken-ugcPost-7406687198663639040-O4RK?utm_source=share&utm_medium=me
-mber_android&rcm=ACoAAAHyN-gBAKJMkefc4iLPau4P0jmXe9XDXi8>
-&utm_medium=member_android&rcm=ACoAAAHyN-gBAKJMkefc4iLPau4P0jmXe9XDXi8 
+
+Original post: [View on LinkedIn](https://www.linkedin.com/posts/not-the-f1-driver-liam-lawson_ai-prompting-is-broken-ugcPost-7406687198663639040-O4RK)

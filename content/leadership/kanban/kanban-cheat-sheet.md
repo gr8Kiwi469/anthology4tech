@@ -2,12 +2,13 @@
 title: "Kanban Cheat Sheet"
 slug: kanban-cheat-sheet
 date: "2025-12-15T12:28:58-07:00"
-presenter: ""
+presenter: "Shraddha Sahu"
 source: "Email"
-source_url: ""
+source_url: "https://www.linkedin.com/posts/shraddha-sahu-5b99b8142_have-you-unlocked-the-true-power-of-kanban-activity-7401467095974395904-bhKB"
 tags: []
-summary: "https://www.linkedin.com/posts/shraddha-sahu-5b99b8142_have-you-unlocked-t"
+summary: "Shraddha Sahu explains Kanban as a visual, flow-focused system: visualize work, limit work in progress and keep improving."
 draft: false
+link_only: true
 toc: true
 image_urls: []
 animated_image_urls: []
@@ -17,9 +18,5 @@ other_media_urls: []
 section: leadership
 topic: kanban
 ---
-https://www.linkedin.com/posts/shraddha-sahu-5b99b8142_have-you-unlocked-t
-he-true-power-of-kanban-activity-7401467095974395904-bhKB?utm_source=share
-<https://www.linkedin.com/posts/shraddha-sahu-5b99b8142_have-you-unlocked-
-the-true-power-of-kanban-activity-7401467095974395904-bhKB?utm_source=shar
-e&utm_medium=member_android&rcm=ACoAAAHyN-gBAKJMkefc4iLPau4P0jmXe9XDXi8>
-&utm_medium=member_android&rcm=ACoAAAHyN-gBAKJMkefc4iLPau4P0jmXe9XDXi8 
+
+Original post: [View on LinkedIn](https://www.linkedin.com/posts/shraddha-sahu-5b99b8142_have-you-unlocked-the-true-power-of-kanban-activity-7401467095974395904-bhKB)

@@ -2,12 +2,13 @@
 title: "DevOps Roadmap"
 slug: devops-roadmap
 date: "2025-12-09T08:45:05-07:00"
-presenter: ""
+presenter: "Amanisai Pokala"
 source: "Email"
-source_url: ""
+source_url: "https://www.linkedin.com/posts/amanisai-pokala-503b89351_devops-roadmap-cloud-activity-7403288994882707457-MVd5"
 tags: []
-summary: "https://www.linkedin.com/posts/amanisai-pokala-503b89351_devops-roadmap-cl"
+summary: "Amanisai Pokala maps a DevOps learning roadmap, from cloud, AWS, Docker and Kubernetes to CI/CD, finishing with hands-on projects."
 draft: false
+link_only: true
 toc: true
 image_urls: []
 animated_image_urls: []
@@ -17,9 +18,5 @@ other_media_urls: []
 section: general
 topic: general
 ---
-https://www.linkedin.com/posts/amanisai-pokala-503b89351_devops-roadmap-cl
-oud-activity-7403288994882707457-MVd5?utm_source=share
-<https://www.linkedin.com/posts/amanisai-pokala-503b89351_devops-roadmap-c
-loud-activity-7403288994882707457-MVd5?utm_source=share&utm_medium=member_
-android&rcm=ACoAAAHyN-gBAKJMkefc4iLPau4P0jmXe9XDXi8>
-&utm_medium=member_android&rcm=ACoAAAHyN-gBAKJMkefc4iLPau4P0jmXe9XDXi8 
+
+Original post: [View on LinkedIn](https://www.linkedin.com/posts/amanisai-pokala-503b89351_devops-roadmap-cloud-activity-7403288994882707457-MVd5)

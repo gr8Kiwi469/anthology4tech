@@ -2,6 +2,11 @@
 {{ $section := .Section | default "default" }}
 {{ $sectionColors := partial "ph7/ph7-section-colors.html" . }}
 {{ $sectionColor := index $sectionColors $section | default "#7C3AED" }}
+{{ $ext := and .Params.link_only .Params.source_url }}
+{{ $tags := slice }}
+{{ with .Params.topic }}{{ $tags = $tags | append . }}{{ end }}
+{{ range .Params.tags }}{{ $tags = $tags | append . }}{{ end }}
+{{ $tags = first 5 ($tags | uniq) }}
 <div class="group relative p-5 rounded-xl border bg-slate-800/40 backdrop-blur-sm
             transition-all duration-300
             hover:shadow-[0_0_12px_{{ $sectionColor }}]
@@ -15,31 +20,26 @@
   <!-- Title -->
   <h2 class="relative z-10 text-lg font-semibold text-white mb-2
              group-hover:text-[{{ $sectionColor }}]">
-    <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+    {{ if $ext }}<a href="{{ .Params.source_url }}" target="_blank" rel="noopener noreferrer">{{ .Title }}</a>
+    {{ else }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}
   </h2>
 
   <!-- Summary -->
-  <p class="relative z-10 text-white/70 text-sm mb-4">
-    {{ with .Description }}{{ . }}{{ else }}{{ .Summary }}{{ end }}
-  </p>
+  {{ if $ext }}
+    {{ with or .Description .Params.summary }}<p class="relative z-10 text-white/70 text-sm mb-4">{{ . }}</p>{{ end }}
+  {{ else }}
+    <p class="relative z-10 text-white/70 text-sm mb-4">{{ with .Description }}{{ . }}{{ else }}{{ .Summary }}{{ end }}</p>
+  {{ end }}
 
-  <!-- Footer -->
-  <div class="relative z-10 flex items-center justify-between text-xs text-white/60">
-
-    <!-- Tags -->
-    <div class="flex gap-2">
-      {{ with .Params.topic }}
-        <span class="px-2 py-0.5 rounded-full border border-[{{ $sectionColor }}]/40 text-white/70">
-          {{ . }}
-        </span>
-      {{ end }}
+  <!-- Footer: link left, tags flush right -->
+  <div class="a4t-card-foot">
+    {{ if $ext }}
+      <span class="a4t-card-orig">Original post: <a href="{{ .Params.source_url }}" target="_blank" rel="noopener noreferrer">View on LinkedIn</a></span>
+    {{ else }}
+      <a href="{{ .RelPermalink }}" class="a4t-card-more">Read more →</a>
+    {{ end }}
+    <div class="a4t-card-tags">
+      {{ range $tags }}<span class="a4t-tag" style="border-color: {{ $sectionColor }}66">{{ . }}</span>{{ end }}
     </div>
-
-    <!-- Read More -->
-    <a href="{{ .RelPermalink }}"
-       class="text-white/80 hover:text-[{{ $sectionColor }}] transition">
-      Read more →
-    </a>
   </div>
 </div>
-
