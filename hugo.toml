@@ -12,6 +12,8 @@ unsafe = true
 mainSections = ["posts", "it"]
 
 [params]
+defaultAppearance = "dark"
+autoSwitchAppearance = false
   toc = true
   tocOpen = true
 
@@ -22,13 +24,18 @@ mainSections = ["posts", "it"]
   showCategories = true
   showSeries = true
 
+  ph7ComingSection = "coming-attractions"
+
 [params.assets]
 customCSS = ["css/custom.css"]
 
 [taxonomies]
-  tag = "tags"
-  category = "categories"
-  series = "series"
+  section   = "sections"
+  topic     = "topics"
+  presenter = "presenters"
+  tag       = "tags"
+  category  = "categories"
+  series    = "series"
 
 #🟦 Column 1 — Top‑Level Menus
 
@@ -42,7 +49,7 @@ customCSS = ["css/custom.css"]
 
   [[menu.main]]
     name = "IT - Info. Tech."
-    url = "/it/"
+    url = "#"
     weight = 2
     identifier = "it"
 
@@ -53,14 +60,14 @@ customCSS = ["css/custom.css"]
     weight = 3 
 
  [[menu.main]]
-    name = "Improvement"
-    url = "/improvement/"
+    name = "Leadership"
+    url = "/leadership/"
     weight = 4
-    identifier = "improvement"
+    identifier = "leadership"
 
   [[menu.main]]
     name = "Posts / Blog"
-    url = "/posts/"
+    url = "/posts-blog/"
     weight = 5
     identifier = "posts"
 
@@ -70,79 +77,43 @@ customCSS = ["css/custom.css"]
     weight = 6
     identifier = "about"
 
-#🟦 Column 2 — Dropdowns Under IT - Info. Tech.
+#🟦 Menu Column 2 — Dropdowns Under IT - Info. Tech.
 
-  [[menu.main]]
-    name = "Environment"
-    url = "/it/environment/"
-    parent = "it"
-    weight = 1
-    identifier = "environment"
 
   [[menu.main]]
     name = "OS"
-    url = "/it/os/"
+    url = "/os/"
     parent = "it"
     weight = 2
     identifier = "os"
 
   [[menu.main]]
     name = "AI"
-    url = "/it/ai/"
+    url = "/ai/"
     parent = "it"
     weight = 3
     identifier = "ai"
 
   [[menu.main]]
     name = "DevOps / ALM"
-    url = "/it/devops/"
+    url = "/devops/"
     parent = "it"
     weight = 4
     identifier = "devops"
 
   [[menu.main]]
     name = "Cloud"
-    url = "/it/cloud/"
+    url = "/cloud/"
     parent = "it"
     weight = 5
     identifier = "cloud"
 
-  [[menu.main]]
-    name = "Security"
-    url = "/it/security/"
-    parent = "it"
-    weight = 6
-    identifier = "security"
 
-  [[menu.main]]
-    name = "IaC"
-    url = "/it/iac/"
-    parent = "it"
-    weight = 7
-    identifier = "iac"
 
-  [[menu.main]]
-    name = "Containers"
-    url = "/it/containers/"
-    parent = "it"
-    weight = 8
-    identifier = "containers"
 
-  [[menu.main]]
-    name = "Tools & Apps"
-    url = "/it/tools-apps/"
-    parent = "it"
-    weight = 9
-    identifier = "tools-apps"
 	
-  [[menu.main]]
-    name = "Tutorials"
-    url = "/it/tutorials/"
-    parent = "it"
-    weight = 10
-    identifier = "tutorials"
 
-#🟦 Column 2 — Dropdowns Under ALM Mag
+#🟦 Menu Column 3 — Dropdowns Under ALM Mag
 
   [[menu.main]]
     name = "Issue 1"
@@ -180,240 +151,158 @@ customCSS = ["css/custom.css"]
     weight = 5
     identifier = "issue-5"
 
-#🟦 Column 2 — Dropdowns Under Improvement
-
   [[menu.main]]
-    name = "Personal Improvement"
-    url = "/improvement/personal/"
-    parent = "improvement"
-    weight = 1
-    identifier = "personal"
-
-  [[menu.main]]
-    name = "Resume"
-    url = "/improvement/resume/"
-    parent = "improvement"
-    weight = 2
-    identifier = "resume"
-
-  [[menu.main]]
-    name = "LinkedIn"
-    url = "/improvement/linkedin/"
-    parent = "improvement"
-    weight = 3
-    identifier = "linkedin"
-
-  [[menu.main]]
-    name = "Managerial"
-    url = "/improvement/managerial/"
-    parent = "improvement"
-    weight = 4
-    identifier = "managerial"
-
-#🟦 Column 2 — Dropdowns Under Posts/Blogs
-
-#🟦 Column 2 — Dropdowns About
-
-#🟦 Column 3 — Deep Dropdowns Under Environment
-
-  [[menu.main]]
-    name = "Platform"
-    url = "/it/environment/Platform/"
-    parent = "environment"
-    weight = 1
-
-  [[menu.main]]
-    name = "Networks/VMs"
-    url = "/it/environment/networks/"
-    parent = "environment"
+    name = "Generational Leadership"
+    url = "/leadership/generational-leadership/"
+    parent = "leadership"
     weight = 2
 
   [[menu.main]]
-    name = "GitHub"
-    url = "/it/environment/github/"
-    parent = "environment"
+    name = "Kanban"
+    url = "/devops/kanban/"
+    parent = "devops"
     weight = 3
 
   [[menu.main]]
-    name = "Cloudflare Pages"
-    url = "/it/environment/cloudflare/"
-    parent = "environment"
+    name = "Mindset"
+    url = "/leadership/mindset/"
+    parent = "leadership"
     weight = 4
 
-#🟦 Column 3 — Deep Dropdowns Under OS
-
   [[menu.main]]
-    name = "Windows"
-    url = "/it/os/windows/"
-    parent = "os"
-    weight = 1
-
-  [[menu.main]]
-    name = "Mac"
-    url = "/it/os/mac/"
-    parent = "os"
-    weight = 2
-
-  [[menu.main]]
-    name = "Linux"
-    url = "/it/os/linux/"
-    parent = "os"
-    weight = 3
-
-#🟦 Column 3 — Deep Dropdowns Under AI
-
-  [[menu.main]]
-    name = "ChatBots"
-    url = "/it/ai/chatbots/"
+    name = "Copilot"
+    url = "/ai/copilot/"
     parent = "ai"
     weight = 1
 
   [[menu.main]]
-    name = "Agents"
-    url = "/it/ai/agents/"
+    name = "Deep Learning"
+    url = "/ai/deep-learning/"
     parent = "ai"
     weight = 2
 
   [[menu.main]]
-    name = "LLMs"
-    url = "/it/ai/llms/"
+    name = "Google AI"
+    url = "/ai/google-ai/"
     parent = "ai"
     weight = 3
 
-#🟦 Column 3 — Deep Dropdowns Under DevOps
+  [[menu.main]]
+    name = "Prompting"
+    url = "/ai/prompting/"
+    parent = "ai"
+    weight = 4
 
   [[menu.main]]
-    name = "CI/CD"
-    url = "/it/devops/cicd/"
+    name = "Infra Strategy"
+    url = "/devops/infra-strategy/"
     parent = "devops"
     weight = 1
 
   [[menu.main]]
-    name = "GitOps"
-    url = "/it/devops/gitops/"
+    name = "Kubernetes"
+    url = "/devops/kubernetes/"
     parent = "devops"
     weight = 2
 
   [[menu.main]]
-    name = "Infrastructure as Code"
-    url = "/it/devops/iac/"
+    name = "Pipelines"
+    url = "/devops/pipelines/"
     parent = "devops"
     weight = 3
 
-#🟦 Column 3 — Deep Dropdowns Under Cloud
-
   [[menu.main]]
-    name = "Azure"
-    url = "/it/cloud/azure/"
+    name = "Architecture"
+    url = "/cloud/architecture/"
     parent = "cloud"
     weight = 1
 
   [[menu.main]]
     name = "AWS"
-    url = "/it/cloud/aws/"
+    url = "/cloud/aws/"
     parent = "cloud"
     weight = 2
 
   [[menu.main]]
-    name = "GCP"
-    url = "/it/cloud/gcp/"
+    name = "Azure"
+    url = "/cloud/azure/"
     parent = "cloud"
     weight = 3
 
   [[menu.main]]
-    name = "Oracle"
-    url = "/it/cloud/oracle/"
-    parent = "cloud"
-    weight = 4
-
-#🟦 Column 3 — Deep Dropdowns Under Security
-
-  [[menu.main]]
-    name = "Code"
-    url = "/it/security/code/"
-    parent = "security"
+    name = "Linux"
+    url = "/os/linux/"
+    parent = "os"
     weight = 1
 
-  [[menu.main]]
-    name = "Platform"
-    url = "/it/security/platform/"
-    parent = "security"
-    weight = 2
+#🟦 Menu Column 4 — Dropdowns Under Leadership
 
-  [[menu.main]]
-    name = "AI"
-    url = "/it/security/ai/"
-    parent = "security"
-    weight = 3
 
-#🟦 Column 3 — Deep Dropdowns Under IaC
 
-  [[menu.main]]
-    name = "Terraform"
-    url = "/it/iac/terraform/"
-    parent = "iac"
-    weight = 1
 
-  [[menu.main]]
-    name = "ARM"
-    url = "/it/iac/arm/"
-    parent = "iac"
-    weight = 2
 
-  [[menu.main]]
-    name = "Bicep"
-    url = "/it/iac/bicep/"
-    parent = "iac"
-    weight = 3
+#🟦 Menu Column 5 — Dropdowns Under Posts/Blogs
 
-#🟦 Column 3 — Deep Dropdowns Under Containers
+#🟦 Menu Column 6 — Dropdowns About
 
-  [[menu.main]]
-    name = "Docker"
-    url = "/it/containers/docker/"
-    parent = "containers"
-    weight = 1
+#🟦 Column 2.1 — Deep Dropdowns Under Environment
 
-  [[menu.main]]
-    name = "Kubernetes"
-    url = "/it/containers/kubernetes/"
-    parent = "containers"
-    weight = 2
 
-#🟦 Column 3 — Deep Dropdowns Under Tools & Apps
 
-  [[menu.main]]
-    name = "HUGO"
-    url = "/it/tools-apps/hugo/"
-    parent = "tools-apps"
-    weight = 1
 
-  [[menu.main]]
-    name = "TiddlyWiki"
-    url = "/it/tools-apps/tiddlywiki/"
-    parent = "tools-apps"
-    weight = 2
 
-  [[menu.main]]
-    name = "[potentially many]"
-    url = "/it/tools-apps/many/"
-    parent = "tools-apps"
-    weight = 3
+#🟦 Column 2.2 — Deep Dropdowns Under OS
 
-#🟦 Column 3 — Deep Dropdowns Under Tutorials
 
-  [[menu.main]]
-    name = "[potentially many]"
-    url = "/it/tutorials/many/"
-    parent = "tutorials"
-    weight = 1
+
+
+#🟦 Column 2.3 — Deep Dropdowns Under AI
+
+
+
+
+#🟦 Column 2.4 — Deep Dropdowns Under DevOps
+
+
+
+
+#🟦 Column 2.5 — Deep Dropdowns Under Cloud
+
+
+
+
+
+#🟦 Column 2.6 — Deep Dropdowns Under Security
+
+
+
+
+#🟦 Column 2.7 — Deep Dropdowns Under IaC
+
+
+
+
+#🟦 Column 2.8 — Deep Dropdowns Under Containers
+
+
+
+#🟦 Column 2.9 — Deep Dropdowns Under Tools & Apps
+
+
+
+
+#🟦 Column 2.10 — Deep Dropdowns Under Tutorials
+
 	
-#🟦 Column 3 — Deep Dropdowns Under Personal
+#🟦 Column 4 — Deep Dropdowns Under Personal
 
-#🟦 Column 3 — Deep Dropdowns Under Resume
+#🟦 Column 4 — Deep Dropdowns Under Resume
 
-#🟦 Column 3 — Deep Dropdowns Under LinkedIn
+#🟦 Column 4 — Deep Dropdowns Under Career
 
-#🟦 Column 3 — Deep Dropdowns Under Managerial
+#🟦 Column 4 — Deep Dropdowns Under People
 
-#🟦 Column 3 — Deep Dropdowns Under Opinion/research
+#🟦 Column 4 — Deep Dropdowns Under Opinion
+
+
+

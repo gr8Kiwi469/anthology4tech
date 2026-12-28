@@ -1,0 +1,29 @@
+.mesh {
+  position: absolute;
+  inset: 0;
+  opacity: 0.24;
+  pointer-events: none;
+}
+
+.mesh svg {
+  width: 100%;
+  height: 100%;
+}
+
+/* PH6.6 mesh‑scale: larger nodes + thicker lines */
+
+.mesh circle {
+  r: 6;
+  fill: var(--purple);
+}
+
+.mesh line {
+  stroke: var(--mesh-line);
+  stroke-width: 2;
+}
+
+/* Tech section variant */
+
+.mesh--tech circle {
+  fill: var(--neon-green);
+}

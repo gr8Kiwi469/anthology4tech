@@ -1,0 +1,47 @@
+{{/* A4T compact ToC row: title + presenter / Summary + Read more + tags. Popup uses the native Popover API (no JS). */}}
+{{ $section := .Section | default "default" }}
+{{ $sectionColors := partial "ph7/ph7-section-colors.html" . }}
+{{ $sectionColor := index $sectionColors $section | default "#7C3AED" }}
+{{ $id := printf "a4t-%s" (md5 .RelPermalink) }}
+{{ $presenter := or .Params.presentername .Params.presenter }}
+{{ $presenterUrl := .Params.presenterurl }}
+{{ $href := or .Params.linkedinurl .Params.articleurl .Params.source_url .RelPermalink }}
+{{ $tags := slice }}
+{{ with .Params.topic }}{{ $tags = $tags | append . }}{{ end }}
+{{ range .Params.tags }}{{ $tags = $tags | append . }}{{ end }}
+{{ $tags = first 5 ($tags | uniq) }}
+
+<article class="a4t-row" style="--a4t-c: {{ $sectionColor }}">
+  <div class="a4t-row-top">
+    <button type="button" class="a4t-row-title" popovertarget="{{ $id }}">{{ .Title | truncate 110 }}</button>
+    {{ with $presenter }}<span class="a4t-row-presenter">{{ . }}</span>{{ end }}
+  </div>
+  <div class="a4t-row-bot">
+    <span class="a4t-row-links">
+      <button type="button" class="a4t-row-sum" popovertarget="{{ $id }}">Summary</button>
+      <a class="a4t-row-more" href="{{ $href }}" target="_blank" rel="noopener noreferrer">Read more &rarr;</a>
+    </span>
+    <span class="a4t-row-tags">
+      {{ range $tags }}<span class="a4t-tag">{{ . }}</span>{{ end }}
+    </span>
+  </div>
+
+  <div id="{{ $id }}" popover class="a4t-pop">
+    <div class="a4t-pop-top">
+      <h3 class="a4t-pop-title">{{ .Title | truncate 110 }}</h3>
+      {{ with $presenter }}
+        <span class="a4t-pop-presenter">{{ if $presenterUrl }}<a href="{{ $presenterUrl }}" target="_blank" rel="noopener noreferrer">{{ . }}</a>{{ else }}{{ . }}{{ end }}</span>
+      {{ end }}
+    </div>
+    <div class="a4t-pop-body">
+      {{ with or .Description .Params.summary }}<p>{{ . }}</p>{{ else }}{{ .Summary }}{{ end }}
+    </div>
+    <div class="a4t-pop-foot">
+      <a class="a4t-row-more" href="{{ $href }}" target="_blank" rel="noopener noreferrer">Read more &rarr;</a>
+      <span class="a4t-row-tags">
+        {{ range $tags }}<span class="a4t-tag">{{ . }}</span>{{ end }}
+      </span>
+      <button type="button" class="a4t-pop-close" popovertarget="{{ $id }}" popovertargetaction="hide">Close</button>
+    </div>
+  </div>
+</article>

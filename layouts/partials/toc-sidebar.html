@@ -1,0 +1,30 @@
+<aside class="toc-sidebar">
+  <div class="sidebar-title">Quick Jump</div>
+
+  <div class="sidebar-group">
+    <h3>Sections</h3>
+    <ul>
+      {{ range site.Taxonomies.sections }}
+        <li><a href="{{ .Page.RelPermalink }}">{{ .Page.Title }}</a></li>
+      {{ end }}
+    </ul>
+  </div>
+
+  <div class="sidebar-group">
+    <h3>Topics</h3>
+    <ul>
+      {{ range site.Taxonomies.topics }}
+        <li><a href="{{ .Page.RelPermalink }}">{{ .Page.Title }}</a></li>
+      {{ end }}
+    </ul>
+  </div>
+
+  <div class="sidebar-group">
+    <h3>Presenters</h3>
+    <ul>
+      {{ range site.Taxonomies.presenters }}
+        <li><a href="{{ .Page.RelPermalink }}">{{ .Page.Title }}</a></li>
+      {{ end }}
+    </ul>
+  </div>
+</aside>

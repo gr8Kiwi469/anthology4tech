@@ -1,23 +1,23 @@
 {{ define "main" }}
+<section class="a4t-hero">
+  <h1>{{ site.Title }}</h1>
+  <p class="a4t-tagline">A curated anthology of IT, DevOps, Security, Infrastructure, and Engineering content — organized, enriched, and made readable.</p>
+</section>
 
-<div class="hero">
-  <h1>Anthology4Tech</h1>
-  <p class="tagline">Technical insights. Clean architecture. Modern workflows.</p>
-</div>
+<section class="a4t-intro">
+  <p>{{ site.Title }} curates collections of publicly shared technology content. Attribution, ownership, and accuracy are governed by the disclaimers on each sub-site.
+  {{ with site.GetPage "/disclaimer" }}<a href="{{ .RelPermalink }}">See full Disclaimer.</a>{{ end }}</p>
+  <p class="a4t-links"><a href="/articles/">Browse Latest Articles</a></p>
+</section>
 
-{{ partial "promo/latest.html" . }}
-
-<div class="sections">
-  {{ range site.Params.mainSections }}
-    {{ $section := site.GetPage (printf "/%s" .) }}
-    {{ if $section }}
-      <div class="section-card">
-        <h2><a href="{{ $section.RelPermalink }}">{{ $section.Title }}</a></h2>
-        <p>{{ $section.Params.description }}</p>
+<section class="a4t-sections">
+  {{ range slice "ai" "general" "devops" "os" "leadership" "cloud" }}
+    {{ with site.GetPage (printf "/%s" .) }}
+      <div class="a4t-card">
+        <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+        {{ with .Description }}<p>{{ . }}</p>{{ end }}
       </div>
     {{ end }}
   {{ end }}
-</div>
-
+</section>
 {{ end }}
-

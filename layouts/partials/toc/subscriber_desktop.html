@@ -1,0 +1,39 @@
+<div class="toc-desktop">
+
+  {{ range $section, $pagesBySection := .Site.RegularPages.GroupByParam "Section" }}
+
+    <h2 class="toc-section">{{ $section }}</h2>
+
+    {{ range $topic, $pagesByTopic := $pagesBySection.Pages.GroupByParam "Topic" }}
+
+      <h3 class="toc-topic">{{ $topic }}</h3>
+
+      <ul class="toc-articles">
+
+        {{ range $pagesByTopic.Pages }}
+          <li class="toc-article">
+
+            <a href="{{ .Params.articleUrl }}" class="toc-title">
+              {{ .Params.Headline }}
+            </a>
+
+            <span class="toc-presenter">{{ .Params.PresenterName }}</span>
+
+            <span class="toc-tags">
+              {{ with .Params.Tags }}{{ delimit . ", " }}{{ end }}
+            </span>
+
+            <div class="toc-summary-desktop">
+              {{ .Summary | truncate 200 }}
+            </div>
+
+          </li>
+        {{ end }}
+
+      </ul>
+
+    {{ end }}
+
+  {{ end }}
+
+</div>

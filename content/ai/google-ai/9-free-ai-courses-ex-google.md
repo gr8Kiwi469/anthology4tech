@@ -1,13 +1,14 @@
-﻿---
+---
 title: "9 Free AI Courses ex Google"
 slug: 9-free-ai-courses-ex-google
 date: "2025-12-09T08:46:30-07:00"
-presenter: ""
+presenter: "Lukas Stangl"
 source: "Email"
-source_url: ""
+source_url: "https://www.linkedin.com/posts/lukasstangl_lifeatgoogle-activity-7398739970548477952-ii7j"
 tags: []
-summary: "https://www.linkedin.com/posts/lukasstangl_lifeatgoogle-activity-739873997"
+summary: "Lukas Stangl lists nine free Google AI courses, from generative AI and LLM basics to Vertex AI Studio and prompt design."
 draft: false
+link_only: true
 toc: true
 image_urls: []
 animated_image_urls: []
@@ -17,15 +18,5 @@ other_media_urls: []
 section: ai
 topic: google-ai
 ---
-https://www.linkedin.com/posts/lukasstangl_lifeatgoogle-activity-739873997
-0548477952-ii7j?utm_source=share
-<https://www.linkedin.com/posts/lukasstangl_lifeatgoogle-activity-73987399
-70548477952-ii7j?utm_source=share&utm_medium=member_android&rcm=ACoAAAHyN-
-gBAKJMkefc4iLPau4P0jmXe9XDXi8>
-&utm_medium=member_android&rcm=ACoAAAHyN-gBAKJMkefc4iLPau4P0jmXe9XDXi8 
 
-Sent from my T-Mobile 5G Device
-Get Outlook for Android <https://aka.ms/AAb9ysg> 
-
-
-
+Original post: [View on LinkedIn](https://www.linkedin.com/posts/lukasstangl_lifeatgoogle-activity-7398739970548477952-ii7j)

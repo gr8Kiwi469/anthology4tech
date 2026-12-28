@@ -1,0 +1,6 @@
+<svg viewBox="0 0 20 20" fill="none">
+  <circle cx="6" cy="7" r="3" stroke="#107C10" stroke-width="2"/>
+  <circle cx="14" cy="7" r="3" stroke="#107C10" stroke-width="2"/>
+  <path d="M2 17c1-3 3-5 4-5s3 2 4 5M10 17c1-3 3-5 4-5s3 2 4 5"
+        stroke="#107C10" stroke-width="2" stroke-linecap="round"/>
+</svg>

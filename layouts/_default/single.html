@@ -2,8 +2,32 @@
 
 <article class="a4t-article">
 
+  <div class="relative">
+    {{ partial "mesh.html" (dict "type" "article") }}
+  </div>
+
   <header class="article-header">
     <h1>{{ .Title }}</h1>
+
+    <button id="pin-btn"
+            onclick="a4tTogglePin()"
+            class="text-xs px-2 py-1 rounded bg-slate-800 text-white/80
+                   hover:text-purple-300 hover:bg-slate-700 border border-white/10
+                   transition">
+      📌 Pin this article
+    </button>
+
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        const btn = document.getElementById('pin-btn');
+        const pinned = JSON.parse(localStorage.getItem('a4t_pinned') || '[]');
+        const exists = pinned.find(p => p.url === '{{ .RelPermalink | relURL | js }}');
+        if (exists) {
+          btn.textContent = '📌 Pinned';
+          btn.classList.add('text-purple-300');
+        }
+      });
+    </script>
 
     <div class="article-meta">
       {{ if .Params.showDate }}<span>{{ .Date.Format "Jan 2, 2006" }}</span>{{ end }}
