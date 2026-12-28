@@ -173,3 +173,30 @@ footer.footer .footer__content p:first-of-type {
 /* Dropdown panels: white outline */
 .nested-menu .menuhide > div { border: 1px solid rgba(255,255,255,.6) !important; }
 
+
+/* ===== A4T compact ToC rows (card.html) ===== */
+.a4t-row { padding: .55rem 0; border: 0; background: none; }
+.a4t-row-top, .a4t-row-bot { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; }
+.a4t-row-title { background: none; border: 0; padding: 0; margin: 0; font: inherit; font-size: 1.05rem; font-weight: 600; color: #fff; text-align: left; cursor: pointer; }
+.a4t-row-title:hover { color: var(--a4t-c); }
+.a4t-row-presenter { color: rgb(255 255 255 / .6); font-size: .85rem; white-space: nowrap; }
+.a4t-row-bot { margin-top: .15rem; font-size: .85rem; }
+.a4t-row-links { display: inline-flex; gap: 1rem; white-space: nowrap; }
+.a4t-row-sum, .a4t-row-more { background: none; border: 0; padding: 0; font: inherit; color: #7dd3fc; text-decoration: underline; cursor: pointer; }
+.a4t-row-sum:hover, .a4t-row-more:hover { color: #bae6fd; }
+.a4t-row-tags { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: .35rem; }
+.a4t-row .a4t-tag, .a4t-pop .a4t-tag { border: 1px solid var(--a4t-c); border-radius: 999px; padding: .05rem .55rem; font-size: .75rem; color: #e2e8f0; opacity: .9; }
+
+.a4t-pop { width: min(640px, 92vw); padding: 1.25rem 1.5rem; border: 1px solid var(--a4t-c); border-radius: .75rem; background: #1f2a3d; color: #f1f5f9; }
+.a4t-pop::backdrop { background: rgb(0 0 0 / .6); }
+.a4t-pop-top { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; margin-bottom: .75rem; }
+.a4t-pop-title { margin: 0; font-size: 1.15rem; font-weight: 700; }
+.a4t-pop-presenter { color: rgb(255 255 255 / .65); font-size: .85rem; white-space: nowrap; }
+.a4t-pop-presenter a { color: inherit; text-decoration: underline; }
+.a4t-pop-body { max-height: 50vh; overflow-y: auto; font-size: .95rem; line-height: 1.5; }
+.a4t-pop-foot { display: flex; justify-content: space-between; align-items: center; gap: 1rem; margin-top: 1rem; font-size: .85rem; }
+.a4t-pop-close { background: none; border: 1px solid rgb(255 255 255 / .35); border-radius: .4rem; padding: .15rem .6rem; color: inherit; cursor: pointer; }
+@media (max-width: 560px) {
+  .a4t-row-top, .a4t-row-bot, .a4t-pop-top, .a4t-pop-foot { flex-wrap: wrap; }
+  .a4t-row-tags { justify-content: flex-start; }
+}

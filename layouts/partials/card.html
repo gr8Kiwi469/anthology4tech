@@ -1,45 +1,47 @@
-{{/* PH7 Section Color Injection */}}
+{{/* A4T compact ToC row: title + presenter / Summary + Read more + tags. Popup uses the native Popover API (no JS). */}}
 {{ $section := .Section | default "default" }}
 {{ $sectionColors := partial "ph7/ph7-section-colors.html" . }}
 {{ $sectionColor := index $sectionColors $section | default "#7C3AED" }}
-{{ $ext := and .Params.link_only .Params.source_url }}
+{{ $id := printf "a4t-%s" (md5 .RelPermalink) }}
+{{ $presenter := or .Params.presentername .Params.presenter }}
+{{ $presenterUrl := .Params.presenterurl }}
+{{ $href := or .Params.linkedinurl .Params.articleurl .Params.source_url .RelPermalink }}
 {{ $tags := slice }}
 {{ with .Params.topic }}{{ $tags = $tags | append . }}{{ end }}
 {{ range .Params.tags }}{{ $tags = $tags | append . }}{{ end }}
 {{ $tags = first 5 ($tags | uniq) }}
-<div class="group relative p-5 rounded-xl border bg-slate-800/40 backdrop-blur-sm
-            transition-all duration-300
-            hover:shadow-[0_0_12px_{{ $sectionColor }}]
-            border-[{{ $sectionColor }}]/30">
 
-  <!-- Optional mesh tint -->
-  <div class="absolute inset-0 opacity-[0.08] pointer-events-none">
-    {{ partial "mesh.html" (dict "type" .Section) }}
+<article class="a4t-row" style="--a4t-c: {{ $sectionColor }}">
+  <div class="a4t-row-top">
+    <button type="button" class="a4t-row-title" popovertarget="{{ $id }}">{{ .Title }}</button>
+    {{ with $presenter }}<span class="a4t-row-presenter">{{ . }}</span>{{ end }}
+  </div>
+  <div class="a4t-row-bot">
+    <span class="a4t-row-links">
+      <button type="button" class="a4t-row-sum" popovertarget="{{ $id }}">Summary</button>
+      <a class="a4t-row-more" href="{{ $href }}" target="_blank" rel="noopener noreferrer">Read more &rarr;</a>
+    </span>
+    <span class="a4t-row-tags">
+      {{ range $tags }}<span class="a4t-tag">{{ . }}</span>{{ end }}
+    </span>
   </div>
 
-  <!-- Title -->
-  <h2 class="relative z-10 text-lg font-semibold text-white mb-2
-             group-hover:text-[{{ $sectionColor }}]">
-    {{ if $ext }}<a href="{{ .Params.source_url }}" target="_blank" rel="noopener noreferrer">{{ .Title }}</a>
-    {{ else }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}
-  </h2>
-
-  <!-- Summary -->
-  {{ if $ext }}
-    {{ with or .Description .Params.summary }}<p class="relative z-10 text-white/70 text-sm mb-4">{{ . }}</p>{{ end }}
-  {{ else }}
-    <p class="relative z-10 text-white/70 text-sm mb-4">{{ with .Description }}{{ . }}{{ else }}{{ .Summary }}{{ end }}</p>
-  {{ end }}
-
-  <!-- Footer: link left, tags flush right -->
-  <div class="a4t-card-foot">
-    {{ if $ext }}
-      <span class="a4t-card-orig">Original post: <a href="{{ .Params.source_url }}" target="_blank" rel="noopener noreferrer">View on LinkedIn</a></span>
-    {{ else }}
-      <a href="{{ .RelPermalink }}" class="a4t-card-more">Read more →</a>
-    {{ end }}
-    <div class="a4t-card-tags">
-      {{ range $tags }}<span class="a4t-tag" style="border-color: {{ $sectionColor }}66">{{ . }}</span>{{ end }}
+  <div id="{{ $id }}" popover class="a4t-pop">
+    <div class="a4t-pop-top">
+      <h3 class="a4t-pop-title">{{ .Title }}</h3>
+      {{ with $presenter }}
+        <span class="a4t-pop-presenter">{{ if $presenterUrl }}<a href="{{ $presenterUrl }}" target="_blank" rel="noopener noreferrer">{{ . }}</a>{{ else }}{{ . }}{{ end }}</span>
+      {{ end }}
+    </div>
+    <div class="a4t-pop-body">
+      {{ with or .Description .Params.summary }}<p>{{ . }}</p>{{ else }}{{ .Summary }}{{ end }}
+    </div>
+    <div class="a4t-pop-foot">
+      <a class="a4t-row-more" href="{{ $href }}" target="_blank" rel="noopener noreferrer">Read more &rarr;</a>
+      <span class="a4t-row-tags">
+        {{ range $tags }}<span class="a4t-tag">{{ . }}</span>{{ end }}
+      </span>
+      <button type="button" class="a4t-pop-close" popovertarget="{{ $id }}" popovertargetaction="hide">Close</button>
     </div>
   </div>
-</div>
+</article>

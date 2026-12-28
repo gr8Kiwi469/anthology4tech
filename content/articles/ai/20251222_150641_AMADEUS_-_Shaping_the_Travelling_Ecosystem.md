@@ -1,4 +1,5 @@
 ---
+draft: true
 EntryId: 20251222_150641_AMADEUS_-_Shaping_the_Travelling_Ecosystem
 BatchId: poc_20261012_01
 Section: ai
