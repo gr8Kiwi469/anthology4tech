@@ -13,7 +13,7 @@
 
 <article class="a4t-row" style="--a4t-c: {{ $sectionColor }}">
   <div class="a4t-row-top">
-    <button type="button" class="a4t-row-title" popovertarget="{{ $id }}">{{ .Title }}</button>
+    <button type="button" class="a4t-row-title" popovertarget="{{ $id }}">{{ .Title | truncate 110 }}</button>
     {{ with $presenter }}<span class="a4t-row-presenter">{{ . }}</span>{{ end }}
   </div>
   <div class="a4t-row-bot">
@@ -28,7 +28,7 @@
 
   <div id="{{ $id }}" popover class="a4t-pop">
     <div class="a4t-pop-top">
-      <h3 class="a4t-pop-title">{{ .Title }}</h3>
+      <h3 class="a4t-pop-title">{{ .Title | truncate 110 }}</h3>
       {{ with $presenter }}
         <span class="a4t-pop-presenter">{{ if $presenterUrl }}<a href="{{ $presenterUrl }}" target="_blank" rel="noopener noreferrer">{{ . }}</a>{{ else }}{{ . }}{{ end }}</span>
       {{ end }}
