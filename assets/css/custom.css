@@ -169,3 +169,7 @@ footer.footer .footer__content p:first-of-type {
 
 /* Remove node-link mesh dots (svg inside mesh.html) */
 .absolute.inset-0 > svg.w-full.h-full { display: none !important; }
+
+/* Dropdown panels: white outline */
+.nested-menu .menuhide > div { border: 1px solid rgba(255,255,255,.6) !important; }
+

@@ -29,12 +29,8 @@
     "tools"         "bg-[rgba(0,153,188,0.06)]"
     "leadership"    "bg-[rgba(194,57,179,0.06)]"
   }}
-  {{ $pageBgClass := index $pageBg .Section | default "bg-slate-900" }}
-  <body class="{{ $bodyLayout }} {{ $bodyColor }} {{ $pageBgClass }} {{ if site.Params.enableStyledScrollbar | default true }}bf-scrollbar{{ end }}">
-
-    <div class="absolute inset-0 pointer-events-none opacity-[0.10]"
-         style="background: linear-gradient(180deg, {{ $sectionColor }}11, transparent);">
-    </div>
+  {{ $pageBgClass := "" }}
+  <body style="background-color:#1e293b" class="{{ $bodyLayout }} {{ $bodyColor }} {{ $pageBgClass }} {{ if site.Params.enableStyledScrollbar | default true }}bf-scrollbar{{ end }}">
 
     <div class="absolute inset-0 pointer-events-none opacity-[0.12]">
       {{ partial "mesh.html" (dict "type" .Section) }}
@@ -342,3 +338,4 @@
 
   </body>
 </html>
+

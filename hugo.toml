@@ -12,6 +12,8 @@ unsafe = true
 mainSections = ["posts", "it"]
 
 [params]
+defaultAppearance = "dark"
+autoSwitchAppearance = false
   toc = true
   tocOpen = true
 
@@ -47,7 +49,7 @@ customCSS = ["css/custom.css"]
 
   [[menu.main]]
     name = "IT - Info. Tech."
-    url = "/it/"
+    url = "#"
     weight = 2
     identifier = "it"
 
@@ -65,7 +67,7 @@ customCSS = ["css/custom.css"]
 
   [[menu.main]]
     name = "Posts / Blog"
-    url = "/posts/"
+    url = "/posts-blog/"
     weight = 5
     identifier = "posts"
 
@@ -77,75 +79,39 @@ customCSS = ["css/custom.css"]
 
 #🟦 Menu Column 2 — Dropdowns Under IT - Info. Tech.
 
-  [[menu.main]]
-    name = "Environment"
-    url = "/it/environment/"
-    parent = "it"
-    weight = 1
-    identifier = "environment"
 
   [[menu.main]]
     name = "OS"
-    url = "/it/os/"
+    url = "/os/"
     parent = "it"
     weight = 2
     identifier = "os"
 
   [[menu.main]]
     name = "AI"
-    url = "/it/ai/"
+    url = "/ai/"
     parent = "it"
     weight = 3
     identifier = "ai"
 
   [[menu.main]]
     name = "DevOps / ALM"
-    url = "/it/devops/"
+    url = "/devops/"
     parent = "it"
     weight = 4
     identifier = "devops"
 
   [[menu.main]]
     name = "Cloud"
-    url = "/it/cloud/"
+    url = "/cloud/"
     parent = "it"
     weight = 5
     identifier = "cloud"
 
-  [[menu.main]]
-    name = "Security"
-    url = "/it/security/"
-    parent = "it"
-    weight = 6
-    identifier = "security"
 
-  [[menu.main]]
-    name = "IaC"
-    url = "/it/iac/"
-    parent = "it"
-    weight = 7
-    identifier = "iac"
 
-  [[menu.main]]
-    name = "Containers"
-    url = "/it/containers/"
-    parent = "it"
-    weight = 8
-    identifier = "containers"
 
-  [[menu.main]]
-    name = "Tools & Apps"
-    url = "/it/tools-apps/"
-    parent = "it"
-    weight = 9
-    identifier = "tools-apps"
 	
-  [[menu.main]]
-    name = "Tutorials"
-    url = "/it/tutorials/"
-    parent = "it"
-    weight = 10
-    identifier = "tutorials"
 
 #🟦 Menu Column 3 — Dropdowns Under ALM Mag
 
@@ -185,35 +151,95 @@ customCSS = ["css/custom.css"]
     weight = 5
     identifier = "issue-5"
 
-#🟦 Menu Column 4 — Dropdowns Under Leadership
-
   [[menu.main]]
-    name = "Personal Improvement"
-    url = "/leadership/personal/"
-    parent = "leadership"
-    weight = 1
-    identifier = "personal"
-
-  [[menu.main]]
-    name = "Resume"
-    url = "/leadership/resume/"
+    name = "Generational Leadership"
+    url = "/leadership/generational-leadership/"
     parent = "leadership"
     weight = 2
-    identifier = "resume"
 
   [[menu.main]]
-    name = "Career Development"
-    url = "/leadership/career/"
-    parent = "leadership"
+    name = "Kanban"
+    url = "/devops/kanban/"
+    parent = "devops"
     weight = 3
-    identifier = "career"
 
   [[menu.main]]
-    name = "People Management"
-    url = "/leadership/people/"
+    name = "Mindset"
+    url = "/leadership/mindset/"
     parent = "leadership"
     weight = 4
-    identifier = "people"
+
+  [[menu.main]]
+    name = "Copilot"
+    url = "/ai/copilot/"
+    parent = "ai"
+    weight = 1
+
+  [[menu.main]]
+    name = "Deep Learning"
+    url = "/ai/deep-learning/"
+    parent = "ai"
+    weight = 2
+
+  [[menu.main]]
+    name = "Google AI"
+    url = "/ai/google-ai/"
+    parent = "ai"
+    weight = 3
+
+  [[menu.main]]
+    name = "Prompting"
+    url = "/ai/prompting/"
+    parent = "ai"
+    weight = 4
+
+  [[menu.main]]
+    name = "Infra Strategy"
+    url = "/devops/infra-strategy/"
+    parent = "devops"
+    weight = 1
+
+  [[menu.main]]
+    name = "Kubernetes"
+    url = "/devops/kubernetes/"
+    parent = "devops"
+    weight = 2
+
+  [[menu.main]]
+    name = "Pipelines"
+    url = "/devops/pipelines/"
+    parent = "devops"
+    weight = 3
+
+  [[menu.main]]
+    name = "Architecture"
+    url = "/cloud/architecture/"
+    parent = "cloud"
+    weight = 1
+
+  [[menu.main]]
+    name = "AWS"
+    url = "/cloud/aws/"
+    parent = "cloud"
+    weight = 2
+
+  [[menu.main]]
+    name = "Azure"
+    url = "/cloud/azure/"
+    parent = "cloud"
+    weight = 3
+
+  [[menu.main]]
+    name = "Linux"
+    url = "/os/linux/"
+    parent = "os"
+    weight = 1
+
+#🟦 Menu Column 4 — Dropdowns Under Leadership
+
+
+
+
 
 #🟦 Menu Column 5 — Dropdowns Under Posts/Blogs
 
@@ -221,197 +247,52 @@ customCSS = ["css/custom.css"]
 
 #🟦 Column 2.1 — Deep Dropdowns Under Environment
 
-  [[menu.main]]
-    name = "Platform"
-    url = "/it/environment/Platform/"
-    parent = "environment"
-    weight = 1
 
-  [[menu.main]]
-    name = "Networks/VMs"
-    url = "/it/environment/networks/"
-    parent = "environment"
-    weight = 2
 
-  [[menu.main]]
-    name = "GitHub"
-    url = "/it/environment/github/"
-    parent = "environment"
-    weight = 3
 
-  [[menu.main]]
-    name = "Cloudflare Pages"
-    url = "/it/environment/cloudflare/"
-    parent = "environment"
-    weight = 4
 
 #🟦 Column 2.2 — Deep Dropdowns Under OS
 
-  [[menu.main]]
-    name = "Windows"
-    url = "/it/os/windows/"
-    parent = "os"
-    weight = 1
 
-  [[menu.main]]
-    name = "Mac"
-    url = "/it/os/mac/"
-    parent = "os"
-    weight = 2
 
-  [[menu.main]]
-    name = "Linux"
-    url = "/it/os/linux/"
-    parent = "os"
-    weight = 3
 
 #🟦 Column 2.3 — Deep Dropdowns Under AI
 
-  [[menu.main]]
-    name = "ChatBots"
-    url = "/it/ai/chatbots/"
-    parent = "ai"
-    weight = 1
 
-  [[menu.main]]
-    name = "Agents"
-    url = "/it/ai/agents/"
-    parent = "ai"
-    weight = 2
 
-  [[menu.main]]
-    name = "LLMs"
-    url = "/it/ai/llms/"
-    parent = "ai"
-    weight = 3
 
 #🟦 Column 2.4 — Deep Dropdowns Under DevOps
 
-  [[menu.main]]
-    name = "CI/CD"
-    url = "/it/devops/cicd/"
-    parent = "devops"
-    weight = 1
 
-  [[menu.main]]
-    name = "GitOps"
-    url = "/it/devops/gitops/"
-    parent = "devops"
-    weight = 2
 
-  [[menu.main]]
-    name = "Infrastructure as Code"
-    url = "/it/devops/iac/"
-    parent = "devops"
-    weight = 3
 
 #🟦 Column 2.5 — Deep Dropdowns Under Cloud
 
-  [[menu.main]]
-    name = "Azure"
-    url = "/it/cloud/azure/"
-    parent = "cloud"
-    weight = 1
 
-  [[menu.main]]
-    name = "AWS"
-    url = "/it/cloud/aws/"
-    parent = "cloud"
-    weight = 2
 
-  [[menu.main]]
-    name = "GCP"
-    url = "/it/cloud/gcp/"
-    parent = "cloud"
-    weight = 3
 
-  [[menu.main]]
-    name = "Oracle"
-    url = "/it/cloud/oracle/"
-    parent = "cloud"
-    weight = 4
 
 #🟦 Column 2.6 — Deep Dropdowns Under Security
 
-  [[menu.main]]
-    name = "Code"
-    url = "/it/security/code/"
-    parent = "security"
-    weight = 1
 
-  [[menu.main]]
-    name = "Platform"
-    url = "/it/security/platform/"
-    parent = "security"
-    weight = 2
 
-  [[menu.main]]
-    name = "AI"
-    url = "/it/security/ai/"
-    parent = "security"
-    weight = 3
 
 #🟦 Column 2.7 — Deep Dropdowns Under IaC
 
-  [[menu.main]]
-    name = "Terraform"
-    url = "/it/iac/terraform/"
-    parent = "iac"
-    weight = 1
 
-  [[menu.main]]
-    name = "ARM"
-    url = "/it/iac/arm/"
-    parent = "iac"
-    weight = 2
 
-  [[menu.main]]
-    name = "Bicep"
-    url = "/it/iac/bicep/"
-    parent = "iac"
-    weight = 3
 
 #🟦 Column 2.8 — Deep Dropdowns Under Containers
 
-  [[menu.main]]
-    name = "Docker"
-    url = "/it/containers/docker/"
-    parent = "containers"
-    weight = 1
 
-  [[menu.main]]
-    name = "Kubernetes"
-    url = "/it/containers/kubernetes/"
-    parent = "containers"
-    weight = 2
 
 #🟦 Column 2.9 — Deep Dropdowns Under Tools & Apps
 
-  [[menu.main]]
-    name = "HUGO"
-    url = "/it/tools-apps/hugo/"
-    parent = "tools-apps"
-    weight = 1
 
-  [[menu.main]]
-    name = "TiddlyWiki"
-    url = "/it/tools-apps/tiddlywiki/"
-    parent = "tools-apps"
-    weight = 2
 
-  [[menu.main]]
-    name = "[potentially many]"
-    url = "/it/tools-apps/many/"
-    parent = "tools-apps"
-    weight = 3
 
 #🟦 Column 2.10 — Deep Dropdowns Under Tutorials
 
-  [[menu.main]]
-    name = "[potentially many]"
-    url = "/it/tutorials/many/"
-    parent = "tutorials"
-    weight = 1
 	
 #🟦 Column 4 — Deep Dropdowns Under Personal
 
@@ -422,3 +303,6 @@ customCSS = ["css/custom.css"]
 #🟦 Column 4 — Deep Dropdowns Under People
 
 #🟦 Column 4 — Deep Dropdowns Under Opinion
+
+
+
