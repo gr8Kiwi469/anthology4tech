@@ -15,8 +15,9 @@ animated_image_urls: []
 slide_urls: []
 book_page_urls: []
 other_media_urls: []
-section: leadership
+section: devops
 topic: kanban
 ---
 
 Original post: [View on LinkedIn](https://www.linkedin.com/posts/shraddha-sahu-5b99b8142_have-you-unlocked-the-true-power-of-kanban-activity-7401467095974395904-bhKB)
+
