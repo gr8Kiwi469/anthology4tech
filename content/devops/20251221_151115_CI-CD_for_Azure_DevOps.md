@@ -1,4 +1,5 @@
 ---
+title: "🚀 Azure DevOps CI/CD: Powering Faster & Reliable Deployments"
 EntryId: 20251221_151115_CI-CD_for_Azure_DevOps
 BatchId: poc_20261012_01
 Section: "devops"

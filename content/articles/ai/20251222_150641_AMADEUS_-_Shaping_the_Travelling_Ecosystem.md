@@ -1,4 +1,5 @@
 ---
+title: "Thrilled to be part of the \"Shaping the Travel Ecosystem with Amadeus and Cyril TETAZ and #Travolution."
 draft: true
 EntryId: 20251222_150641_AMADEUS_-_Shaping_the_Travelling_Ecosystem
 BatchId: poc_20261012_01

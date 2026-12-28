@@ -1,4 +1,5 @@
 ---
+title: "Your culture isn’t failing because of bad strategy."
 EntryId: 20251230_145437_12_Phrases_Thet_Build_a_Stronger_Culture
 BatchId: poc_20261012_01
 Section: "leadership"

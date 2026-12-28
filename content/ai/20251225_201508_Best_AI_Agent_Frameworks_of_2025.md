@@ -1,4 +1,5 @@
 ---
+title: "Most build AI agents, but only a few understand the frameworks"
 EntryId: 20251225_201508_Best_AI_Agent_Frameworks_of_2025
 BatchId: poc_20261012_01
 Section: "ai"

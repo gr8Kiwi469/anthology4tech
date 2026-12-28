@@ -1,4 +1,5 @@
 ---
+title: "𝐓𝐞𝐫𝐫𝐚𝐟𝐨𝐫𝐦 𝐂𝐡𝐞𝐚𝐭 𝐒𝐡𝐞𝐞𝐭 — The Commands Every Engineer Should Know"
 EntryId: 20251215_125552_Terraform_CLI_Cheat_Sheet
 BatchId: poc_20261012_01
 Section: "iac"

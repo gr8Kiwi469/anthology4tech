@@ -1,4 +1,5 @@
 ---
+title: "The \"Azure Rapid-Fire Cheat Sheet\" Approach"
 EntryId: 20251230_122001_Azure_in_Plain_English
 BatchId: poc_20261012_01
 Section: "cloud"

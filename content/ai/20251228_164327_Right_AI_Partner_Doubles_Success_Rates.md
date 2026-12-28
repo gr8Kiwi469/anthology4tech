@@ -1,4 +1,5 @@
 ---
+title: "According to a recent study by MIT, organizations that form strategic partnerships for AI adoption are twice as successful as those who go it alone."
 EntryId: 20251228_164327_Right_AI_Partner_Doubles_Success_Rates
 BatchId: poc_20261012_01
 Section: "ai"

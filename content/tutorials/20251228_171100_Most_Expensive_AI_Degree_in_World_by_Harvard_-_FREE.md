@@ -1,4 +1,5 @@
 ---
+title: "Harvard’s elite AI training just went public for $0."
 EntryId: 20251228_171100_Most_Expensive_AI_Degree_in_World_by_Harvard_-_FREE
 BatchId: poc_20261012_01
 Section: "tutorials"

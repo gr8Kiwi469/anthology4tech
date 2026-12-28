@@ -1,4 +1,5 @@
 ---
+title: "Most AWS guides teach theory."
 EntryId: 20251225_203235_AWS_DevOps_Cheatsheet
 BatchId: poc_20261012_01
 Section: "cloud"

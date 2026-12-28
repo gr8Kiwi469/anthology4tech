@@ -1,4 +1,5 @@
 ---
+title: "Most people try to make one AI tool do everything."
 EntryId: 20251221_150035_When_to_Use_Each_AI_Tool
 BatchId: poc_20261012_01
 Section: "ai"

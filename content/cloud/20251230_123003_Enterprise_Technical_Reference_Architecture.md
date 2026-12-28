@@ -1,4 +1,5 @@
 ---
+title: "What to Ask Your Head of Enterprise Architecture in 30 Minutes?"
 EntryId: 20251230_123003_Enterprise_Technical_Reference_Architecture
 BatchId: poc_20261012_01
 Section: "cloud"

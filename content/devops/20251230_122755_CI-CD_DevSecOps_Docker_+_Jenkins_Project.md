@@ -1,4 +1,5 @@
 ---
+title: "End-to-End DevSecOps CI/CD Project"
 EntryId: 20251230_122755_CI-CD_DevSecOps_Docker_+_Jenkins_Project
 BatchId: poc_20261012_01
 Section: "devops"

@@ -1,4 +1,5 @@
 ---
+title: "🚀 Demystifying DevOps: Your Essential Guide to Culture, Tools & Career Growth"
 EntryId: 20251230_145928_Introduction_to_DevOps
 BatchId: poc_20261012_01
 Section: "devops"

@@ -1,4 +1,5 @@
 ---
+title: "Learning DevOps made me realise one simple truth you can’t escape Linux."
 EntryId: 20251222_150906_DevOps_Cheatsheet
 BatchId: poc_20261012_01
 Section: "devops"

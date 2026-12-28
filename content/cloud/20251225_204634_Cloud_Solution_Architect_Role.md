@@ -1,4 +1,5 @@
 ---
+title: "20 questions."
 EntryId: 20251225_204634_Cloud_Solution_Architect_Role
 BatchId: poc_20261012_01
 Section: "cloud"

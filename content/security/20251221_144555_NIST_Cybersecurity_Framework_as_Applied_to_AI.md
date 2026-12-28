@@ -1,4 +1,5 @@
 ---
+title: "🔒 AI-Powered Cybersecurity: A Strategic Advantage 🔒"
 EntryId: 20251221_144555_NIST_Cybersecurity_Framework_as_Applied_to_AI
 BatchId: poc_20261012_01
 Section: "security"

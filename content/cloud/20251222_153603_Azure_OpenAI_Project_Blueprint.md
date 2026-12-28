@@ -1,4 +1,5 @@
 ---
+title: "🚧 Most Azure OpenAI projects don’t fail because of the model."
 EntryId: 20251222_153603_Azure_OpenAI_Project_Blueprint
 BatchId: poc_20261012_01
 Section: "cloud"

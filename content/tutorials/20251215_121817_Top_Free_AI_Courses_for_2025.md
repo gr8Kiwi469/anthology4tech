@@ -1,4 +1,5 @@
 ---
+title: ">> Top Free AI Courses You Shouldn't Miss"
 EntryId: 20251215_121817_Top_Free_AI_Courses_for_2025
 BatchId: poc_20261012_01
 Section: "tutorials"

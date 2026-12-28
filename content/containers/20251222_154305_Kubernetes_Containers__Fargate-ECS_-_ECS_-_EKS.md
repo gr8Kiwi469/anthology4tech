@@ -1,4 +1,5 @@
 ---
+title: "𝐑𝐮𝐧𝐧𝐢𝐧𝐠 𝐜𝐨𝐧𝐭𝐚𝐢𝐧𝐞𝐫𝐬 𝐨𝐧 𝐀𝐖𝐒?"
 EntryId: 20251222_154305_Kubernetes_Containers__Fargate-ECS_-_ECS_-_EKS
 BatchId: poc_20261012_01
 Section: "containers"

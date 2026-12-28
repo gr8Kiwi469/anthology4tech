@@ -1,4 +1,5 @@
 ---
+title: "How to Master Scope Creep in Agile 🚀"
 EntryId: 20251219_161935_Scope_Creep_in_Agile
 BatchId: poc_20261012_01
 Section: "devops"

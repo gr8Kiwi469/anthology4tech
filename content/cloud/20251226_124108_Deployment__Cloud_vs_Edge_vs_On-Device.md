@@ -1,4 +1,5 @@
 ---
+title: "The fastest AI apps aren’t using the cloud. I've explained t"
 EntryId: 20251226_124108_Deployment__Cloud_vs_Edge_vs_On-Device
 BatchId: poc_20261012_01
 Section: "cloud"

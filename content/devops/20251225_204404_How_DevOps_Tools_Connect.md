@@ -1,4 +1,5 @@
 ---
+title: "How DevOps Tools Connect (In One Line)"
 EntryId: 20251225_204404_How_DevOps_Tools_Connect
 BatchId: poc_20261012_01
 Section: "devops"

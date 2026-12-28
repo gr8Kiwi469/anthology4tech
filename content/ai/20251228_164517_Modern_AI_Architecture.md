@@ -1,4 +1,5 @@
 ---
+title: "Most people talk about AI… but very few understand the system behind it."
 EntryId: 20251228_164517_Modern_AI_Architecture
 BatchId: poc_20261012_01
 Section: "ai"

@@ -1,4 +1,5 @@
 ---
+title: "Without proper Infrastructure as Code, managing cloud infrastructure is chaos."
 EntryId: 20251230_122245_Terraform_File_&_Folder_Structure
 BatchId: poc_20261012_01
 Section: "iac"

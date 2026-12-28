@@ -1,4 +1,5 @@
 ---
+title: "If you’re planning your 2026 tech skill roadmap"
 EntryId: 20251222_133336_Top_10_Tech_Skills_to_Master_in_2026
 BatchId: poc_20261012_01
 Section: "tutorials"

@@ -1,4 +1,5 @@
 ---
+title: "🚀Master Git & GitHub – The Must-Have Skills for Every Developer"
 EntryId: 20251222_152617_Master_Git_&_GitHub
 BatchId: poc_20261012_01
 Section: "devops"

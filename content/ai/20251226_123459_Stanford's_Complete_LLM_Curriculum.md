@@ -1,4 +1,5 @@
 ---
+title: "https://lnkd.in/g_siAuyK"
 EntryId: 20251226_123459_Stanford's_Complete_LLM_Curriculum
 BatchId: poc_20261012_01
 Section: "ai"

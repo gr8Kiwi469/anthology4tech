@@ -1,4 +1,5 @@
 ---
+title: "Autoscaling in Kubernetes: What I Learned the Hard Way"
 EntryId: 20251222_152136_Kubernetes_Autoscaling
 BatchId: poc_20261012_01
 Section: "containers"

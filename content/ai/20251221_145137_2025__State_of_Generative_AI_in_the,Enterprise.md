@@ -1,4 +1,5 @@
 ---
+title: "Most AI reports look at adoption from the inside out."
 EntryId: 20251221_145137_2025__State_of_Generative_AI_in_the,Enterprise
 BatchId: poc_20261012_01
 Section: "ai"

@@ -1,4 +1,5 @@
 ---
+title: "⭐️ 4 NEW Microsoft AI Certifications to Future‑Proof Your Career ⭐️"
 EntryId: 20251221_144335_New_Microsoft_AI_Certifications
 BatchId: poc_20261012_01
 Section: "tutorials"

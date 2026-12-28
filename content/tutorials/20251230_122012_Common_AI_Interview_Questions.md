@@ -1,4 +1,5 @@
 ---
+title: "Refreshing ways to go into 2026 interviewing candidates with the right talent to offer your company!"
 EntryId: 20251230_122012_Common_AI_Interview_Questions
 BatchId: poc_20261012_01
 Section: "tutorials"

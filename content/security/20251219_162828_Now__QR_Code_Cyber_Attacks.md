@@ -1,4 +1,5 @@
 ---
+title: "Now we have QR code cyber attacks"
 EntryId: 20251219_162828_Now__QR_Code_Cyber_Attacks
 BatchId: poc_20261012_01
 Section: "security"

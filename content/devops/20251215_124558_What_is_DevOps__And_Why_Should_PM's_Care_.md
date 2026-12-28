@@ -1,4 +1,5 @@
 ---
+title: "→ What if the future of your projects depends on a secret you haven’t unlocked yet?"
 EntryId: 20251215_124558_What_is_DevOps__And_Why_Should_PM's_Care_
 BatchId: poc_20261012_01
 Section: "devops"

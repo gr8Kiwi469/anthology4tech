@@ -1,4 +1,5 @@
 ---
+title: "Look everywhere others don't to find opportunities!"
 EntryId: 20251221_150823_Uncommon_Job_Resources
 BatchId: poc_20261012_01
 Section: "leadership"

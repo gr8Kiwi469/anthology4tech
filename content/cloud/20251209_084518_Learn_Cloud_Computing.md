@@ -1,4 +1,5 @@
 ---
+title: "How to Learn Cloud Computing"
 EntryId: 20251209_084518_Learn_Cloud_Computing
 BatchId: poc_20261012_01
 Section: "cloud"

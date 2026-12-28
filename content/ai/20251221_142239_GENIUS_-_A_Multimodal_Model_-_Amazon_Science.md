@@ -1,4 +1,5 @@
 ---
+title: "GENIUS is a multimodal model whose inputs and outputs can be any combination of images, texts, or image-text pairs."
 EntryId: 20251221_142239_GENIUS_-_A_Multimodal_Model_-_Amazon_Science
 BatchId: poc_20261012_01
 Section: "ai"

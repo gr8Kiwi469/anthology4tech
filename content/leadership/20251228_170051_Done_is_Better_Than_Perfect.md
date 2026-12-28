@@ -1,4 +1,5 @@
 ---
+title: "\"Done is better than perfect\" doesn't mean do sloppy work."
 EntryId: 20251228_170051_Done_is_Better_Than_Perfect
 BatchId: poc_20261012_01
 Section: "leadership"

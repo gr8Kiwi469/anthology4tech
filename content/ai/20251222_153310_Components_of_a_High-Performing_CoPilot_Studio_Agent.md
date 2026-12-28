@@ -1,4 +1,5 @@
 ---
+title: "The real challenge isn’t building Copilot Studio agents…"
 EntryId: 20251222_153310_Components_of_a_High-Performing_CoPilot_Studio_Agent
 BatchId: poc_20261012_01
 Section: "ai"

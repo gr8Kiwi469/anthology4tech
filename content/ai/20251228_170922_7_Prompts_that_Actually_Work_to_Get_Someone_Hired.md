@@ -1,4 +1,5 @@
 ---
+title: "MY FRIEND WAS UNEMPLOYED FOR 7 MONTHS"
 EntryId: 20251228_170922_7_Prompts_that_Actually_Work_to_Get_Someone_Hired
 BatchId: poc_20261012_01
 Section: "ai"

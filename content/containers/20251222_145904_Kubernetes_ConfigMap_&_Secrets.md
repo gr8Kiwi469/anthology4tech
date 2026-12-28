@@ -1,4 +1,5 @@
 ---
+title: "⚙️ 𝐊𝐮𝐛𝐞𝐫𝐧𝐞𝐭𝐞𝐬 𝐂𝐨𝐧𝐟𝐢𝐠𝐌𝐚𝐩𝐬 & 𝐒𝐞𝐜𝐫𝐞𝐭𝐬 𝐒𝐢𝐦𝐩𝐥𝐢𝐟𝐢𝐞𝐝 🔒"
 EntryId: 20251222_145904_Kubernetes_ConfigMap_&_Secrets
 BatchId: poc_20261012_01
 Section: "containers"

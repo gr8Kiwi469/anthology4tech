@@ -1,4 +1,5 @@
 ---
+title: "🚀 Sharing a great resource for Copilot Studio learning - Microsoft Copilot Studio Labs"
 EntryId: 20251222_145622_Microsoft_CoPilot_Studio_Labs
 BatchId: poc_20261012_01
 Section: "ai"

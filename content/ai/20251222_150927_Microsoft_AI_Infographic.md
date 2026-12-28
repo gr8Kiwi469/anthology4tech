@@ -1,4 +1,5 @@
 ---
+title: "Have You Seen This Microsoft #AI Infographic?"
 EntryId: 20251222_150927_Microsoft_AI_Infographic
 BatchId: poc_20261012_01
 Section: "ai"

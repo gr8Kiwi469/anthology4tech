@@ -1,4 +1,5 @@
 ---
+title: "🚀 Zero-Downtime Deployments on Kubernetes: Blue-Green & Canary Strategies"
 EntryId: 20251226_125122_Kubernetes_Blue-Green_Deployment
 BatchId: poc_20261012_01
 Section: "containers"

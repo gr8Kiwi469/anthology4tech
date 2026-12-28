@@ -1,4 +1,5 @@
 ---
+title: "🚀 𝐌𝐚𝐬𝐭𝐞𝐫 𝐓𝐞𝐫𝐫𝐚𝐟𝐨𝐫𝐦 𝐢𝐧 𝟏𝟒 𝐃𝐚𝐲𝐬!"
 EntryId: 20251209_085210_Master_Terraform_in_14_Days_-Learning_Plan
 BatchId: poc_20261012_01
 Section: "iac"

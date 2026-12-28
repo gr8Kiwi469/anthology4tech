@@ -1,4 +1,5 @@
 ---
+title: "Everyone's on ChatGPT."
 EntryId: 20251230_123409_Claude_-_Anthropic_Courses
 BatchId: poc_20261012_01
 Section: "ai"

@@ -1,4 +1,5 @@
 ---
+title: "DevOps isn’t about tools."
 EntryId: 20251225_203929_500_Commands_to_Master_DevOps
 BatchId: poc_20261012_01
 Section: "devops"

@@ -1,4 +1,5 @@
 ---
+title: "🚀 End-to-End CI/CD Pipeline with Docker, Kubernetes & Canary Deployment."
 EntryId: 20251228_164121_E-to-E_CI-CD_Pipeline_w_Docker,_Kubernetes_&_Canary_Deployment
 BatchId: poc_20261012_01
 Section: "devops"

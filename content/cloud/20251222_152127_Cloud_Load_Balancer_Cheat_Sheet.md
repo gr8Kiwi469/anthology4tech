@@ -1,4 +1,5 @@
 ---
+title: "🚀 Cloud Load Balancers Made Simple (AWS | Azure | GCP)"
 EntryId: 20251222_152127_Cloud_Load_Balancer_Cheat_Sheet
 BatchId: poc_20261012_01
 Section: "cloud"

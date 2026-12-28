@@ -1,4 +1,5 @@
 ---
+title: "🔵 Azure DevOps Lifecycle🔵"
 EntryId: 20251230_123458_Azure_DevOps_Lifecycle
 BatchId: poc_20261012_01
 Section: "devops"

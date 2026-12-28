@@ -1,4 +1,5 @@
 ---
+title: "Kubernetes Scaling Strategies"
 EntryId: 20251209_084228_Kubernetes_Scaling_Strategies
 BatchId: poc_20261012_01
 Section: "containers"

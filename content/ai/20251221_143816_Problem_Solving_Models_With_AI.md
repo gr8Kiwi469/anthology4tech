@@ -1,4 +1,5 @@
 ---
+title: "You should be solving problems logically with AI, not emotionally."
 EntryId: 20251221_143816_Problem_Solving_Models_With_AI
 BatchId: poc_20261012_01
 Section: "ai"

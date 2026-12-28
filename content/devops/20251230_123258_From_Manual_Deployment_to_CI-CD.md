@@ -1,4 +1,5 @@
 ---
+title: "Manual to CI/CD Automation | Docker Deployment"
 EntryId: 20251230_123258_From_Manual_Deployment_to_CI-CD
 BatchId: poc_20261012_01
 Section: "devops"

@@ -1,4 +1,5 @@
 ---
+title: "Cloud isn’t really multi‑cloud until you can “translate” it in your head."
 EntryId: 20251222_145444_AWS_EC2_-_Azure_VM_-_GCE_-_OCI_VM
 BatchId: poc_20261012_01
 Section: "cloud"

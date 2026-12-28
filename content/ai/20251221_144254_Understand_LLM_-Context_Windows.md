@@ -1,4 +1,5 @@
 ---
+title: "Most \"prompt failures\" aren't about the model being dumb."
 EntryId: 20251221_144254_Understand_LLM_-Context_Windows
 BatchId: poc_20261012_01
 Section: "ai"

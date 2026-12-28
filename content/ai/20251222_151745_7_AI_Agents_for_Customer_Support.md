@@ -1,4 +1,5 @@
 ---
+title: "You didn't become a support leader to copy-paste the same answers or manually route tickets all day."
 EntryId: 20251222_151745_7_AI_Agents_for_Customer_Support
 BatchId: poc_20261012_01
 Section: "ai"

@@ -1,4 +1,5 @@
 ---
+title: "You can't out-apply the crowd."
 EntryId: 20251222_153956_ChatGPT_Job_Hunt_Cheatsheet
 BatchId: poc_20261012_01
 Section: "leadership"

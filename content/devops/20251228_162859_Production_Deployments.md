@@ -1,4 +1,5 @@
 ---
+title: "Kubernetes Deployment Strategies — Made Simple"
 EntryId: 20251228_162859_Production_Deployments
 BatchId: poc_20261012_01
 Section: "devops"

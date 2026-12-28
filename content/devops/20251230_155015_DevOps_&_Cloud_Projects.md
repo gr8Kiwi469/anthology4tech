@@ -1,4 +1,5 @@
 ---
+title: "𝟒𝟓 𝐃𝐚𝐲𝐬 𝐨𝐟 𝐃𝐞𝐯𝐎𝐩𝐬 & 𝐂𝐥𝐨𝐮𝐝 𝐏𝐫𝐨𝐣𝐞𝐜𝐭?"
 EntryId: 20251230_155015_DevOps_&_Cloud_Projects
 BatchId: poc_20261012_01
 Section: "devops"

@@ -1,4 +1,5 @@
 ---
+title: "🚀 Stop Googe DevOps Commands Mid-Incident"
 EntryId: 20251225_201416_DevOps_Cheatsheet
 BatchId: poc_20261012_01
 Section: "devops"

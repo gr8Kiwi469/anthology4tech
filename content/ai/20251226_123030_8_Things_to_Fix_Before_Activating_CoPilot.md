@@ -1,4 +1,5 @@
 ---
+title: "8 things every Microsoft 365 leader must fix before activating Copilot"
 EntryId: 20251226_123030_8_Things_to_Fix_Before_Activating_CoPilot
 BatchId: poc_20261012_01
 Section: "ai"

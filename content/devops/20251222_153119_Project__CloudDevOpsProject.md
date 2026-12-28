@@ -1,4 +1,5 @@
 ---
+title: "Want to level up your devops skills with a real-world cloud project?"
 EntryId: 20251222_153119_Project__CloudDevOpsProject
 BatchId: poc_20261012_01
 Section: "devops"

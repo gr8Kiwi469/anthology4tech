@@ -1,4 +1,5 @@
 ---
+title: "Most outages don’t start with a full system crash — they start with small signals that teams miss:"
 EntryId: 20251222_133053_Tool_Intro__Prometheus_+_Grafana_(Metrics,_Alerting_&_Visualization
 BatchId: poc_20261012_01
 Section: "devops"

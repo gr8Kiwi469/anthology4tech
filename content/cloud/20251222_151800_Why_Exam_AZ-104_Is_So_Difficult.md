@@ -1,4 +1,5 @@
 ---
+title: "Just dropped a new video breaking down why Exam AZ-104 is th"
 EntryId: 20251222_151800_Why_Exam_AZ-104_Is_So_Difficult
 BatchId: poc_20261012_01
 Section: "cloud"

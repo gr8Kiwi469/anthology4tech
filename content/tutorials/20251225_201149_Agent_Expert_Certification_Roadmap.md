@@ -1,4 +1,5 @@
 ---
+title: "Your Complete Agent Expert Certification Roadmap for 2025"
 EntryId: 20251225_201149_Agent_Expert_Certification_Roadmap
 BatchId: poc_20261012_01
 Section: "tutorials"

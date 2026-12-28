@@ -1,4 +1,5 @@
 ---
+title: "Private agents cut 40 percent cost."
 EntryId: 20251222_151314_Building_Enterprise_AI_Agents
 BatchId: poc_20261012_01
 Section: "ai"

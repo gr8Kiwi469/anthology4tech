@@ -1,4 +1,5 @@
 ---
+title: "🚀 Mastering Kubernetes Architecture A DevOps/SRE Essential"
 EntryId: 20251221_145358_High-Level_Kubernetes_Cluster_Architecture
 BatchId: poc_20261012_01
 Section: "containers"

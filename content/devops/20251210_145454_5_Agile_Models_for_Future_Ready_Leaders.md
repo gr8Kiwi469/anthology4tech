@@ -1,4 +1,5 @@
 ---
+title: "✳️ 5 Agile Change Models Every Future-Ready Leader Needs to Master"
 EntryId: 20251210_145454_5_Agile_Models_for_Future_Ready_Leaders
 BatchId: poc_20261012_01
 Section: "devops"

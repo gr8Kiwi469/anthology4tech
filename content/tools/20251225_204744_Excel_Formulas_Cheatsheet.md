@@ -1,4 +1,5 @@
 ---
+title: "RIP Microsoft EXCEL ?"
 EntryId: 20251225_204744_Excel_Formulas_Cheatsheet
 BatchId: poc_20261012_01
 Section: "tools"

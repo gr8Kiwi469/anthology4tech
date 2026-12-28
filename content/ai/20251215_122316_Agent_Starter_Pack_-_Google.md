@@ -1,4 +1,5 @@
 ---
+title: "Google dropped something BIG for anyone building AI Agents and you should check it out!"
 EntryId: 20251215_122316_Agent_Starter_Pack_-_Google
 BatchId: poc_20261012_01
 Section: "ai"

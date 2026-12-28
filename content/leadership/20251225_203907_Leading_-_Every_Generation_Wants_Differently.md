@@ -1,4 +1,5 @@
 ---
+title: "I've led teams with 40-year age gaps."
 EntryId: 20251225_203907_Leading_-_Every_Generation_Wants_Differently
 BatchId: poc_20261012_01
 Section: "leadership"

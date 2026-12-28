@@ -1,4 +1,5 @@
 ---
+title: "If you're serious about working in AI in 2026, you don’t need to learn “everything.”"
 EntryId: 20251222_144857_Learn_Generative_AI_in_2026
 BatchId: poc_20261012_01
 Section: "ai"

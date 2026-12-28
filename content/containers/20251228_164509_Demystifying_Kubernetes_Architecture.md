@@ -1,4 +1,5 @@
 ---
+title: "#Demystifying #Kubernetes #Architecture ☸️"
 EntryId: 20251228_164509_Demystifying_Kubernetes_Architecture
 BatchId: poc_20261012_01
 Section: "containers"

@@ -1,4 +1,5 @@
 ---
+title: "Great opportunity to partner with Amadeus and bring AgenticAI to life to transform travel on #Azure."
 EntryId: 20251221_145028_Shaping_the_Travel_Ecosystem
 BatchId: poc_20261012_01
 Section: "cloud"

@@ -1,4 +1,5 @@
 ---
+title: "Discover our curated list of essential AI books for researchers."
 EntryId: 20251221_150033_2025__(10)_Essential_AI_Reading_List
 BatchId: poc_20261012_01
 Section: "ai"

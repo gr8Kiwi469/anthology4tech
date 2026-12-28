@@ -1,4 +1,5 @@
 ---
+title: "𝐇𝐨𝐰 𝐏𝐫𝐢𝐧𝐜𝐢𝐩𝐚𝐥 𝐀𝐫𝐜𝐡𝐢𝐭𝐞𝐜𝐭𝐬 𝐩𝐫𝐨𝐠𝐫𝐞?"
 EntryId: 20251221_143551_Principal_Architects_Progress_to_Chief_Architect_Roles
 BatchId: poc_20261012_01
 Section: "leadership"

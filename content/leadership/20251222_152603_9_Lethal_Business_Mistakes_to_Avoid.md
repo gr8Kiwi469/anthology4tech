@@ -1,4 +1,5 @@
 ---
+title: "Starting a business is easy."
 EntryId: 20251222_152603_9_Lethal_Business_Mistakes_to_Avoid
 BatchId: poc_20261012_01
 Section: "leadership"

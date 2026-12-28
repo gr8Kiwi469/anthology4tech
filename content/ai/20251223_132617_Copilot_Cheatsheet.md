@@ -1,4 +1,5 @@
 ---
+title: "The Microsoft Copilot Operations Cheat Sheet (2026)"
 EntryId: 20251223_132617_Copilot_Cheatsheet
 BatchId: poc_20261012_01
 Section: "ai"

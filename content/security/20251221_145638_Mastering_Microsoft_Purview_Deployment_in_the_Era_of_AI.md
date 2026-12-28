@@ -1,4 +1,5 @@
 ---
+title: "📘 Book Review: “Mastering Microsoft Purview Deployment in the Era of AI” by Ray Reyes"
 EntryId: 20251221_145638_Mastering_Microsoft_Purview_Deployment_in_the_Era_of_AI
 BatchId: poc_20261012_01
 Section: "security"

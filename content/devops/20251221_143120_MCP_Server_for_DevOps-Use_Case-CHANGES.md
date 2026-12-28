@@ -1,4 +1,5 @@
 ---
+title: "→ The Hidden Backbone of Seamless DevOps: MCP Servers"
 EntryId: 20251221_143120_MCP_Server_for_DevOps-Use_Case-CHANGES
 BatchId: poc_20261012_01
 Section: "devops"

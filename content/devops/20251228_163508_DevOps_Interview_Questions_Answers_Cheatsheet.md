@@ -1,4 +1,5 @@
 ---
+title: "Acing DevOps Interviews: From Panic to Preparedness 🎯"
 EntryId: 20251228_163508_DevOps_Interview_Questions_Answers_Cheatsheet
 BatchId: poc_20261012_01
 Section: "devops"
