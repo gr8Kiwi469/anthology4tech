@@ -1,5 +1,5 @@
 ---
-title: "✅ 𝗩𝗶𝗿𝘁𝘂𝗮𝗹𝗶𝘇𝗮𝘁𝗶𝗼𝗻 𝘃𝘀."
+title: "Virtualization vs Containerization"
 EntryId: "20251219_115350_Virtualization_vs_Containerization"
 BatchId: "26-07_e2e"
 Section: "environment"

@@ -1,5 +1,5 @@
 ---
-title: "Here's the thing about AI agents that nobody tells you: the building part is actually easy now."
+title: "Building AI agents is the easy part now"
 EntryId: 20251230_145405_Create_a_CoPilot_Studio_Agent
 BatchId: poc_20261012_01
 Section: "ai"

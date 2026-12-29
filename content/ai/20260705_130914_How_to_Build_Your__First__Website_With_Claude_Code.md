@@ -1,5 +1,5 @@
 ---
-title: "Save this setup before you write a single line:"
+title: "How to build your (first) website with Claude Code"
 EntryId: "20260705_130914_How_to_Build_Your_(First)_Website_With_Claude_Code"
 BatchId: "26-07_e2e"
 Section: "ai"

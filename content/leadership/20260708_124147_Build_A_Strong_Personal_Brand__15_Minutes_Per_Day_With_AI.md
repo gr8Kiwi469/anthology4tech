@@ -1,5 +1,5 @@
 ---
-title: "If you think you’re building a personal brand, but you’re still invisible…"
+title: "Why your personal brand is still invisible"
 EntryId: "20260708_124147_Build_A_Strong_Personal_Brand__15_Minutes_Per_Day_With_AI"
 BatchId: "26-07_e2e"
 Section: "leadership"

@@ -1,5 +1,5 @@
 ---
-title: "Most AI-generated content tends to sound very similar, often using words like \"leverage\" or \"unlock,\" favoring em-dashes, and frequently starting paragraphs with \"In today’s fast-paced world.\" To make your content stand out, it’s essential to teach AI to write in your unique voice rather than following a generic algorithm."
+title: "Teach AI to write in your voice with an Anti-AI Writing File"
 EntryId: "20260729_230550_Build_Your_Own_Anti-AI_Writing_File"
 BatchId: "26-07_e2e"
 Section: "ai"

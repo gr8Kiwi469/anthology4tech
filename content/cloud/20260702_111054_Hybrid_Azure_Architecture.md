@@ -1,5 +1,5 @@
 ---
-title: "Exploring the Hybrid Azure Architecture:"
+title: "Exploring the hybrid Azure architecture"
 EntryId: "20260702_111054_Hybrid_Azure_Architecture"
 BatchId: "26-07_e2e"
 Section: "cloud"

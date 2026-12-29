@@ -1,5 +1,5 @@
 ---
-title: "Here is the step-by-step roadmap for building an MCP-powered AI agent from scratch."
+title: "Roadmap for building an MCP-powered AI agent from scratch"
 EntryId: "20260713_212405_How_to_Build_MCP-Powered_AI_Agents_From_Scratch"
 BatchId: "26-07_e2e"
 Section: "ai"

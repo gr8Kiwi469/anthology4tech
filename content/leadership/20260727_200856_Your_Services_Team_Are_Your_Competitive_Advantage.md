@@ -1,5 +1,5 @@
 ---
-title: "Here's what I learned selling enterprise SaaS at Seismic, Introhive, and Qvidian:"
+title: "What I learned selling enterprise SaaS at Seismic, Introhive, and Qvidian"
 EntryId: "20260727_200856_Your_Services_Team_Are_Your_Competitive_Advantage"
 BatchId: "26-07_e2e"
 Section: "leadership"

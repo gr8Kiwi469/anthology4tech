@@ -1,5 +1,5 @@
 ---
-title: "📘 𝐑𝐞𝐜𝐞𝐧𝐭𝐥𝐲 𝐞𝐱𝐩𝐥𝐨𝐫𝐞𝐝 \"𝐋𝐞𝐚𝐫𝐧 𝐏𝐲𝐭𝐡𝐨𝐧 𝐰𝐢𝐭𝐡 𝐄𝐱𝐚𝐦𝐩𝐥𝐞𝐬\" 𝐛𝐲 𝐁𝐞𝐧 𝐆𝐨𝐨𝐝—𝐚𝐧𝐝 𝐢𝐭’𝐬 𝐨𝐧𝐞 𝐨𝐟 𝐭𝐡𝐨𝐬𝐞 𝐫𝐞𝐬𝐨𝐮𝐫𝐜𝐞𝐬 𝐭𝐡𝐚𝐭 𝐭𝐚𝐤𝐞𝐬 𝐲𝐨𝐮 𝐟𝐚𝐫 𝐛𝐞𝐲𝐨𝐧𝐝 𝐭𝐡𝐞 𝐛𝐚𝐬𝐢𝐜𝐬."
+title: "Learn Python with Examples by Ben Good"
 EntryId: "20260712_122941_Learn_Python_With_Examples"
 BatchId: "26-07_e2e"
 Section: "tutorials"

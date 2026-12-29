@@ -1,5 +1,5 @@
 ---
-title: "Here is an interesting comparison."
+title: "Entra ID vs Okta vs Active Directory"
 EntryId: 20251225_202244_Entra_ID_vs_OKTA_ID_vs_Active_Directory
 BatchId: poc_20261012_01
 Section: "security"

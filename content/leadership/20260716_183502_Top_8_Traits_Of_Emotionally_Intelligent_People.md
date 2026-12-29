@@ -1,5 +1,5 @@
 ---
-title: "Talent opens doors."
+title: "Top 8 Traits Of Emotionally Intelligent People"
 EntryId: "20260716_183502_Top_8_Traits_Of_Emotionally_Intelligent_People"
 BatchId: "26-07_e2e"
 Section: "leadership"

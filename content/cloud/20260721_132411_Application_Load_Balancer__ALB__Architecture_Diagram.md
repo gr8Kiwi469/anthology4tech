@@ -1,5 +1,5 @@
 ---
-title: "ALB architecture diagram"
+title: "Application Load Balancer ALB Architecture Diagram"
 EntryId: "20260721_132411_Application_Load_Balancer_(ALB)_Architecture_Diagram"
 BatchId: "26-07_e2e"
 Section: "cloud"

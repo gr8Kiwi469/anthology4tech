@@ -1,5 +1,5 @@
 ---
-title: "Breaking: AWS just dropped 8 guides for building effective AI agents:"
+title: "AWS: 8 guides for building effective AI agents"
 EntryId: 20251226_125023_AWS'_10_Guides_for_Building_AI_Agents
 BatchId: poc_20261012_01
 Section: "ai"

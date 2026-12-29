@@ -1,5 +1,5 @@
 ---
-title: "James Clear once said:"
+title: "How to build systems to run a company on autopilot"
 EntryId: "20260712_122055_How_To_Build_Systems_to_Run_A_Company_On_Autopilot"
 BatchId: "26-07_e2e"
 Section: "leadership"

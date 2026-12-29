@@ -1,5 +1,5 @@
 ---
-title: "This framework is why Microsoft executives sound different in meetings:"
+title: "The framework behind how Microsoft executives speak in meetings"
 EntryId: "20260716_100100_Ask_Smarter_Questions"
 BatchId: "26-07_e2e"
 Section: "leadership"
