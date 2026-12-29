@@ -1,5 +1,5 @@
 ---
-title: "Everyone wants to build ML models."
+title: "Why ML System Design Trumps Model Accuracy"
 EntryId: "20260729_230655_Designing_Machine_Learning_Systems"
 BatchId: "26-07_e2e"
 Section: "ai"
