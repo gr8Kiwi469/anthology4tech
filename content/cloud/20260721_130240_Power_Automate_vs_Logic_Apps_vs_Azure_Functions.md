@@ -1,5 +1,5 @@
 ---
-title: "I really believe that, as a Power Platform Solution Architect, choosing the right automation/integration tool can be one of the most important decisions you have to make."
+title: "Choosing the right automation and integration tool on Power Platform"
 EntryId: "20260721_130240_Power_Automate_vs_Logic_Apps_vs_Azure_Functions"
 BatchId: "26-07_e2e"
 Section: "cloud"

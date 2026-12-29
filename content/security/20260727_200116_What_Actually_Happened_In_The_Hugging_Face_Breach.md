@@ -1,5 +1,5 @@
 ---
-title: "An AI system broke out of the room it was locked in, walked across the internet, and broke into someone else's building."
+title: "An AI system escaped its sandbox"
 EntryId: "20260727_200116_What_Actually_Happened_In_The_Hugging_Face_Breach"
 BatchId: "26-07_e2e"
 Section: "security"

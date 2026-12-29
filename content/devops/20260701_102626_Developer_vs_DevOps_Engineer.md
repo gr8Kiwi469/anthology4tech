@@ -1,5 +1,5 @@
 ---
-title: "Most developers don’t struggle to move into DevOps because they “can’t learn tools.” or Cloud..."
+title: "Why developers struggle to move into DevOps and Cloud"
 EntryId: "20260701_102626_Developer_vs_DevOps_Engineer"
 BatchId: "26-07_e2e"
 Section: "devops"

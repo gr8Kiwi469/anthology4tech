@@ -1,5 +1,5 @@
 ---
-title: "AI is confident."
+title: "Hallucination Rates of AI Models"
 EntryId: 20251228_165639_Hallucination_Rates_of_AI_Models
 BatchId: poc_20261012_01
 Section: "ai"

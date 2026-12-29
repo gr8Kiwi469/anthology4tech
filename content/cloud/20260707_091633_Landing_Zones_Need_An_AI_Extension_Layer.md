@@ -1,5 +1,5 @@
 ---
-title: "Microsoft published an updated Azure Landing Zone accelerator in June 2026 that references AI workload integration for the first time."
+title: "Azure Landing Zone accelerator update adds AI workload integration"
 EntryId: "20260707_091633_Landing_Zones_Need_An_AI_Extension_Layer"
 BatchId: "26-07_e2e"
 Section: "cloud"

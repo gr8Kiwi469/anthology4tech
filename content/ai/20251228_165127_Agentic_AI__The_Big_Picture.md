@@ -1,5 +1,5 @@
 ---
-title: "This nails it."
+title: "Agentic AI The Big Picture"
 EntryId: 20251228_165127_Agentic_AI__The_Big_Picture
 BatchId: poc_20261012_01
 Section: "ai"

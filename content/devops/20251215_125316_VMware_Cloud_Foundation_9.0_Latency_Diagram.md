@@ -1,5 +1,5 @@
 ---
-title: "This is absolute solid gold and one of the number one conversations I would often have surrounding architecture and designing VCF, e.g., What is the required latency between components."
+title: "Designing VCF: required latency between components"
 EntryId: 20251215_125316_VMware_Cloud_Foundation_9.0_Latency_Diagram
 BatchId: poc_20261012_01
 Section: "devops"

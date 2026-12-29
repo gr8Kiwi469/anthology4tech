@@ -1,5 +1,5 @@
 ---
-title: "Hub-and-spoke architecture is a strategic framework for enterprise and hybrid cloud environments that optimizes connectivity and management."
+title: "Hub-and-spoke architecture for enterprise and hybrid cloud"
 EntryId: "20260708_191348_Hub_and_Spoke_Architecture"
 BatchId: "26-07_e2e"
 Section: "cloud"

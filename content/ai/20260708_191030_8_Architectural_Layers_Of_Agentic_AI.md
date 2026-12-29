@@ -1,5 +1,5 @@
 ---
-title: "→ 𝐓𝐡𝐞 𝐇𝐢𝐝𝐝𝐞𝐧 𝐁𝐥𝐮𝐞𝐩𝐫𝐢𝐧𝐭 𝐁𝐞𝐡𝐢𝐧𝐝 𝐀𝐠𝐞𝐧𝐭𝐢𝐜 𝐀𝐈 - 𝐀𝐫𝐞 𝐘𝐨𝐮 𝐑𝐞𝐚𝐝𝐲 𝐭𝐨 𝐃𝐢𝐬𝐜𝐨𝐯𝐞𝐫 𝐈𝐭?"
+title: "The hidden blueprint behind agentic AI"
 EntryId: "20260708_191030_8_Architectural_Layers_Of_Agentic_AI"
 BatchId: "26-07_e2e"
 Section: "ai"

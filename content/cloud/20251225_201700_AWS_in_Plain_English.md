@@ -1,5 +1,5 @@
 ---
-title: "AWS in Plain English (After building on AWS for over 7+ years):"
+title: "AWS in Plain English"
 EntryId: 20251225_201700_AWS_in_Plain_English
 BatchId: poc_20261012_01
 Section: "cloud"

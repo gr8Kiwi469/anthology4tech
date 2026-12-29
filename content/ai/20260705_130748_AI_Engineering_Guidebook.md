@@ -1,5 +1,5 @@
 ---
-title: "This is one of the most popular AI learning resources on LinkedIn right now."
+title: "AI Engineering Guidebook"
 EntryId: "20260705_130748_AI_Engineering_Guidebook"
 BatchId: "26-07_e2e"
 Section: "ai"

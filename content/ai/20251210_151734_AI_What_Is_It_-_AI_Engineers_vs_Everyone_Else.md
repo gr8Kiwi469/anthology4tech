@@ -1,5 +1,5 @@
 ---
-title: "“We need AI!”"
+title: "AI What Is It - AI Engineers vs Everyone Else"
 EntryId: 20251210_151734_AI_What_Is_It_-_AI_Engineers_vs_Everyone_Else
 BatchId: poc_20261012_01
 Section: "ai"

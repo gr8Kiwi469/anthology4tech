@@ -1,5 +1,5 @@
 ---
-title: "If you want to build AI systems that actually work, master these 10 patterns:"
+title: "10 patterns for building AI systems that work"
 EntryId: "20251219_115829_10_AI_System_Design_Patterns,_that_Actually_Work"
 BatchId: "26-07_e2e"
 Section: "ai"

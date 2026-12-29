@@ -1,5 +1,5 @@
 ---
-title: "𝐖𝐡𝐲 𝐝𝐨 𝐜𝐨𝐦𝐩𝐚𝐧𝐢𝐞𝐬 𝐜𝐡𝐨𝐨𝐬𝐞 𝐂𝐥𝐨𝐮𝐝𝐟𝐥𝐚𝐫𝐞 𝐨𝐯𝐞𝐫 𝐀𝗪𝗦 𝐨𝐫 𝐀𝐳𝐮𝐫𝐞… 𝐞𝐯𝐞𝐧 𝐭𝐡𝐨𝐮𝐠𝐡 𝐭𝐡𝐞𝐲’𝐫𝐞 𝐧𝐨𝐭 𝐚 𝐜𝐥𝐨𝐮𝐝?"
+title: "Why companies choose Cloudflare over AWS or Azure"
 EntryId: "20251127_142541_CloudFlare_vs_AWS_vs_Azure"
 BatchId: "26-07_e2e"
 Section: "cloud"

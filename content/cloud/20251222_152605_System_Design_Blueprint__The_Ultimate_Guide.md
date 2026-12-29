@@ -1,5 +1,5 @@
 ---
-title: "Why do we need to get it right:"
+title: "System design blueprint: the ultimate guide"
 EntryId: 20251222_152605_System_Design_Blueprint__The_Ultimate_Guide
 BatchId: poc_20261012_01
 Section: "cloud"

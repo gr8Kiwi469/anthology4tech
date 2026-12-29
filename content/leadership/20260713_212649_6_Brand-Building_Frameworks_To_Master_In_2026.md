@@ -1,5 +1,5 @@
 ---
-title: "The most expensive brand decision you'll make in business right now..."
+title: "The most expensive brand decision in business right now"
 EntryId: "20260713_212649_6_Brand-Building_Frameworks_To_Master_In_2026"
 BatchId: "26-07_e2e"
 Section: "leadership"

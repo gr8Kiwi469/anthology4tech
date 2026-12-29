@@ -1,5 +1,5 @@
 ---
-title: "Production AI systems now depend on loops, tool access, orchestration, cost controls, evaluation, safety, observability, and the environment that keeps the entire system reliable."
+title: "What production AI systems depend on to stay reliable"
 EntryId: "20260708_191743_9_AI_Concepts_That_Put_You_Ahead_Of_99%_In_2026"
 BatchId: "26-07_e2e"
 Section: "devops"

@@ -1,5 +1,5 @@
 ---
-title: "Architected a framework for a customizable migration narrative, following a structured approach across several key steps:"
+title: "A framework for a customizable migration narrative"
 EntryId: "20260721_130626_Migration_Framework__Customizable_Narrative"
 BatchId: "26-07_e2e"
 Section: "devops"

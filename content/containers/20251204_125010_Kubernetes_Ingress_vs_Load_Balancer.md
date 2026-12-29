@@ -1,5 +1,5 @@
 ---
-title: "Day165:-"
+title: "Kubernetes Ingress vs Load Balancer"
 EntryId: "20251204_125010_Kubernetes_Ingress_vs_Load_Balancer"
 BatchId: "26-07_e2e"
 Section: "containers"
