@@ -1,5 +1,5 @@
 ---
-title: "Most people are doing designs wrong on LinkedIn."
+title: "19 Laws of Viral LinkedIn Content Design with Chris Donnelly"
 EntryId: 20251221_150608_19_Laws_of_Content_Design
 BatchId: poc_20261012_01
 Section: "leadership"
