@@ -200,3 +200,5 @@ footer.footer .footer__content p:first-of-type {
   .a4t-row-top, .a4t-row-bot, .a4t-pop-top, .a4t-pop-foot { flex-wrap: wrap; }
   .a4t-row-tags { justify-content: flex-start; }
 }
+
+.section-count { opacity: .75; font-size: .95rem; margin-top: .5rem; }

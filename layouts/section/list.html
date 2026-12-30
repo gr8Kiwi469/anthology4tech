@@ -2,6 +2,7 @@
 
 <div class="section-hero">
   <h1>{{ .Title }}</h1>
+  <p class="section-count">{{ len .RegularPagesRecursive }} articles</p>
   {{ with .Params.description }}
     <p class="section-desc">{{ . }}</p>
   {{ end }}

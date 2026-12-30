@@ -11,10 +11,10 @@
 </section>
 
 <section class="a4t-sections">
-  {{ range slice "ai" "general" "devops" "os" "leadership" "cloud" }}
+{{ range slice "ai" "devops" "cloud" "leadership" "containers" "tutorials" "security" "data" "iac" "os" "general" "environment" "tools" }}
     {{ with site.GetPage (printf "/%s" .) }}
       <div class="a4t-card">
-        <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+        <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a> <small>({{ len .RegularPagesRecursive }})</small></h2>
         {{ with .Description }}<p>{{ . }}</p>{{ end }}
       </div>
     {{ end }}

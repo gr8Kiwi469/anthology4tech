@@ -9,7 +9,8 @@ unsafe = true
 
 ###mainSections = ["posts"]
 ###mainSections = ["posts", "it", "environment", "os", "ai", "devops", "cloud", "security", "iac", "containers", "tools-apps", "tutorials"]
-mainSections = ["posts", "it"]
+###mainSections = ["posts", "it"]
+mainSections = ["posts", "ai", "devops", "cloud", "leadership", "containers", "tutorials", "security", "data", "iac", "os", "environment", "tools"]
 
 [params]
 defaultAppearance = "dark"
