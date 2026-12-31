@@ -1,12 +1,27 @@
 {{ define "main" }}
 <section class="mx-auto max-w-3xl px-4">
-  <h1 class="text-3xl font-bold mb-6">{{ .Title }}</h1>
+  <h1 class="text-3xl font-bold mb-4">{{ .Title }}</h1>
   {{ $pages := where site.RegularPages "Params.topic" "ne" nil }}
+  <p class="mb-6"><a href="#by-section">By section</a> &middot; <a href="#by-topic">By topic</a> &middot; {{ len $pages }} articles</p>
+
+  <h2 id="by-section" class="text-2xl font-bold mt-8">By section</h2>
+  {{ range $pages.GroupBy "Section" }}
+    <details class="mt-3">
+      <summary class="cursor-pointer text-lg font-semibold">{{ .Key | humanize | title }} ({{ len .Pages }})</summary>
+      <ul class="list-disc ml-6 mt-2">
+        {{ range .Pages.ByTitle }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}
+      </ul>
+    </details>
+  {{ end }}
+
+  <h2 id="by-topic" class="text-2xl font-bold mt-10">By topic</h2>
   {{ range $pages.GroupByParam "topic" }}
-    <h2 id="{{ .Key | urlize }}" class="text-xl font-semibold mt-8">{{ .Key | humanize | title }} ({{ len .Pages }})</h2>
-    <ul class="list-disc ml-6">
-      {{ range .Pages.ByTitle }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}
-    </ul>
+    <details class="mt-3">
+      <summary class="cursor-pointer text-lg font-semibold">{{ .Key | humanize | title }} ({{ len .Pages }})</summary>
+      <ul class="list-disc ml-6 mt-2">
+        {{ range .Pages.ByTitle }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}
+      </ul>
+    </details>
   {{ end }}
 </section>
 {{ end }}
