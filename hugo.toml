@@ -78,6 +78,11 @@ customCSS = ["css/custom.css"]
     weight = 6
     identifier = "about"
 
+  [[menu.main]]
+    name = "Browse"
+    url = "/browse/"
+    weight = 7
+    identifier = "browse"
 #🟦 Menu Column 2 — Dropdowns Under IT - Info. Tech.
 
 
