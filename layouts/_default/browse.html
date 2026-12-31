@@ -1,0 +1,12 @@
+{{ define "main" }}
+<section class="mx-auto max-w-3xl px-4">
+  <h1 class="text-3xl font-bold mb-6">{{ .Title }}</h1>
+  {{ $pages := where site.RegularPages "Params.topic" "ne" nil }}
+  {{ range $pages.GroupByParam "topic" }}
+    <h2 id="{{ .Key | urlize }}" class="text-xl font-semibold mt-8">{{ .Key | humanize | title }} ({{ len .Pages }})</h2>
+    <ul class="list-disc ml-6">
+      {{ range .Pages.ByTitle }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}
+    </ul>
+  {{ end }}
+</section>
+{{ end }}
